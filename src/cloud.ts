@@ -62,7 +62,10 @@ export async function getAlbum(): Promise<Album> {
 }
 
 export async function getAccess(): Promise<'visitor' | 'reader' | 'owner'> {
-  const { data, error } = await service().auth.getSession()
+  const auth = service().auth
+  const initialization = await auth.initialize()
+  if (initialization.error) throw explain(initialization.error, 'Não foi possível concluir a entrada pelo GitHub.')
+  const { data, error } = await auth.getSession()
   if (error) throw explain(error, 'Não foi possível conferir sua sessão.')
   if (!data.session) return 'visitor'
   return await rpc<boolean>('album_is_owner') ? 'owner' : 'reader'
@@ -79,7 +82,10 @@ export function onAuthChange(callback: () => void): () => void {
 }
 
 export async function signIn(): Promise<void> {
-  const redirect = new URL('.', window.location.href)
+  const redirect = new URL(window.location.href)
+  redirect.hash = ''
+  redirect.search = ''
+  redirect.pathname = redirect.pathname.replace(/\/index\.html$/, '/').replace(/\/?$/, '/')
   const { error } = await service().auth.signInWithOAuth({ provider: 'github', options: { redirectTo: redirect.href } })
   if (error) throw explain(error, 'Não foi possível iniciar a entrada pelo GitHub.')
 }
