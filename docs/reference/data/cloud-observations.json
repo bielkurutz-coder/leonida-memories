@@ -1,0 +1,110 @@
+{
+  "home": {
+    "grids": [
+      {
+        "columns": "[main-start] 74.3594px [partial-start] 74.3594px 74.3594px 74.3594px 74.3594px 74.3594px [mid] 74.3594px 74.3594px 74.3594px 74.3594px 74.3594px [partial-end] 74.375px [main-end]",
+        "count": 15,
+        "gap": "18px"
+      }
+    ],
+    "headings": [
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "21.4186px",
+        "tag": "H4",
+        "title": "Now Available"
+      },
+      {
+        "family": "ArtDecoBold, \"ArtDecoBold Fallback\"",
+        "size": "15.5771px",
+        "tag": "H5",
+        "title": "Welcome to Leonida"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "21.4186px",
+        "tag": "H4",
+        "title": "Now Available"
+      },
+      {
+        "family": "ArtDecoBold, \"ArtDecoBold Fallback\"",
+        "size": "15.5771px",
+        "tag": "H5",
+        "title": "Welcome to Leonida"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "19.4714px",
+        "tag": "H5",
+        "title": "Plays Best On"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "19.4714px",
+        "tag": "H5",
+        "title": "Plays Best On"
+      }
+    ],
+    "height": 936,
+    "width": 1348
+  },
+  "gallery": {
+    "grids": [
+      {
+        "columns": "353.094px 353.094px 353.094px",
+        "count": 138,
+        "gap": "15.5771px"
+      },
+      {
+        "columns": "353.094px 353.094px 353.094px",
+        "count": 51,
+        "gap": "15.5771px"
+      },
+      {
+        "columns": "353.094px 353.094px 353.094px",
+        "count": 12,
+        "gap": "15.5771px"
+      }
+    ],
+    "headings": [
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "31.1543px",
+        "tag": "H5",
+        "title": "Screenshots138"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "17.5243px",
+        "tag": "H5",
+        "title": "Jason and Lucia 14"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "17.5243px",
+        "tag": "H5",
+        "title": "Jason and Lucia 15"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "17.5243px",
+        "tag": "H5",
+        "title": "Jason and Lucia 16"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "17.5243px",
+        "tag": "H5",
+        "title": "Jason and Lucia 17"
+      },
+      {
+        "family": "ArtDecoMedium, \"ArtDecoMedium Fallback\"",
+        "size": "17.5243px",
+        "tag": "H5",
+        "title": "Jason and Lucia 18"
+      }
+    ],
+    "height": 936,
+    "width": 1348
+  }
+}

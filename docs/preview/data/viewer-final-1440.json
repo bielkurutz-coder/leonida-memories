@@ -1,0 +1,100 @@
+[
+  {
+    "label": "viewer-image",
+    "bounds": [
+      44.796875,
+      18,
+      1350.40625,
+      759.59375
+    ],
+    "visible": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(229, 221, 255)",
+    "fit": "contain",
+    "opacity": "1"
+  },
+  {
+    "label": "Fechar visualizador",
+    "bounds": [
+      1360.8125,
+      36,
+      43.1875,
+      43.1875
+    ],
+    "visible": true,
+    "bg": "rgb(47, 46, 82)",
+    "color": "rgb(173, 181, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Foto anterior",
+    "bounds": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible": false,
+    "bg": "rgb(56, 54, 93)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Próxima foto",
+    "bounds": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible": false,
+    "bg": "rgb(56, 54, 93)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Foto anterior",
+    "bounds": [
+      39.59375,
+      813.609375,
+      50.390625,
+      50.390625
+    ],
+    "visible": true,
+    "bg": "rgb(56, 54, 93)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Próxima foto",
+    "bounds": [
+      98.984375,
+      813.609375,
+      50.390625,
+      50.390625
+    ],
+    "visible": true,
+    "bg": "rgb(67, 63, 106)",
+    "color": "rgb(255, 249, 203)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Baixar original",
+    "bounds": [
+      1170.015625,
+      813.609375,
+      230.390625,
+      50.390625
+    ],
+    "visible": true,
+    "bg": "rgb(255, 178, 198)",
+    "color": "rgb(11, 9, 18)",
+    "fit": "fill",
+    "opacity": "1"
+  }
+]

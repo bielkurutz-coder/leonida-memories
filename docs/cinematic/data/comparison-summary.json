@@ -1,0 +1,330 @@
+{
+  "method": "Comparação de capturas e medidas computadas no Chromium 144.0.7559.96, 1 pixel de imagem por pixel CSS. Visitas 390×844 por toque e passagem separada com mouse para hover. A posição de 65% é a fotografia que passa do pôster ao viewport inteiro. A semelhança visual de conteúdos diferentes não é expressa como porcentagem.",
+  "viewports": {
+    "1440": {
+      "viewport": [
+        1440,
+        900
+      ],
+      "oldTopFoldersY": 632.875,
+      "newTopFoldersY": 2385,
+      "newFirstCardY": 2444.828125,
+      "allCardsBelowFirstViewport": true,
+      "folderCount": 4,
+      "openingMs": {
+        "reference": {
+          "start": 0.0,
+          "middle": 1810.8,
+          "end": 3744.8
+        },
+        "captured": [
+          {
+            "file": "home/home-1440-hero-start.jpg",
+            "method": "compositor frame",
+            "requestedMs": 5,
+            "actualMs": 265.45,
+            "sha256": "eaa9f61c142ed79dd675ad7705633044a1d33d123350669bac1d9a6b7f6e0077"
+          },
+          {
+            "file": "home/home-1440-hero-middle.jpg",
+            "method": "compositor frame",
+            "requestedMs": 1810,
+            "actualMs": 1810.85,
+            "sha256": "cea618a1ac34184f443e914382ed741884cc4ce0973351687f67ed72562b84fd"
+          },
+          {
+            "file": "home/home-1440-hero-end.jpg",
+            "method": "compositor frame",
+            "requestedMs": 3750,
+            "actualMs": 3747.27,
+            "sha256": "390334ce718ac45155548ec85933a7a2584fbff5e11b88cc0f8ad99f212cb189"
+          }
+        ]
+      },
+      "relativeFrameChanges": {
+        "reference": {
+          "startToMidRgbMeanDifference": 40.009,
+          "midToEndRgbMeanDifference": 26.747,
+          "threeDistinctFrames": true,
+          "middleBetweenItsOwnEndpoints": 0.599
+        },
+        "cinematic": {
+          "startToMidRgbMeanDifference": 35.869,
+          "midToEndRgbMeanDifference": 23.226,
+          "threeDistinctFrames": true,
+          "middleBetweenItsOwnEndpoints": 0.607
+        }
+      },
+      "nativeIntroductionPhotoFrame": {
+        "scrollPct": 65,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 900
+        },
+        "objectFit": "cover",
+        "visibleOpacity": 1,
+        "sceneFilled": "true",
+        "fullViewport": true
+      },
+      "scrollSamples": [
+        {
+          "percentage": 0,
+          "actual": 0,
+          "y": 0,
+          "folderSectionTop": 2385,
+          "overflow": 0
+        },
+        {
+          "percentage": 25,
+          "actual": 0.25,
+          "y": 405,
+          "folderSectionTop": 1980,
+          "overflow": 0
+        },
+        {
+          "percentage": 50,
+          "actual": 0.5,
+          "y": 810,
+          "folderSectionTop": 1575,
+          "overflow": 0
+        },
+        {
+          "percentage": 65,
+          "actual": 0.65,
+          "y": 1053,
+          "folderSectionTop": 1332,
+          "overflow": 0
+        },
+        {
+          "percentage": 75,
+          "actual": 0.75,
+          "y": 1215,
+          "folderSectionTop": 1170,
+          "overflow": 0
+        },
+        {
+          "percentage": 100,
+          "actual": 1,
+          "y": 1620,
+          "folderSectionTop": 765,
+          "overflow": 0
+        }
+      ],
+      "reducedMotion": {
+        "animations": [],
+        "visibleTitle": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "skipToFolders": {
+          "focused": "album-folder-heading",
+          "scrollY": 756,
+          "headingTop": 184.71875,
+          "cardTop": 239.828125,
+          "viewport": 900
+        }
+      },
+      "safeArea": {
+        "note": "Insets tested in the phone context"
+      },
+      "touchControlsInsideSimulatedInsets": [],
+      "overflowFreeAtEverySample": true,
+      "nativeAnimationFrameCount": 310,
+      "capturedViewportGalleryChecks": {
+        "passing": 37,
+        "total": 37
+      },
+      "errors": [],
+      "failedResources": [],
+      "buildFiles": {
+        "index.html": "79ab2369e05628f1a52e35f038df0e899d57ef333af34b716c73e146d7ca918c",
+        "index-CL6sLV47.js": "d26d178bfa3b5aaf5d37658e4e17ee63eb739670fa6e4d44cda06e87b17c6da7",
+        "index-CGCCopak.css": "7321e0419a1e3f604d527f32d0b70130086a73c22ea689af83b2179054282b36"
+      }
+    },
+    "390": {
+      "viewport": [
+        390,
+        844
+      ],
+      "oldTopFoldersY": 429.59375,
+      "newTopFoldersY": 2236.59375,
+      "newFirstCardY": 2290.59375,
+      "allCardsBelowFirstViewport": true,
+      "folderCount": 4,
+      "openingMs": {
+        "reference": {
+          "start": 0.0,
+          "middle": 1157.7,
+          "end": 3046.2
+        },
+        "captured": [
+          {
+            "file": "home/home-390-hero-start.jpg",
+            "method": "compositor frame",
+            "requestedMs": 5,
+            "actualMs": 88.99,
+            "sha256": "7b4aee5513471635697202b902cd01c3e63f7dfadc2b9ce413de5dbe2fdfb737"
+          },
+          {
+            "file": "home/home-390-hero-middle.jpg",
+            "method": "compositor frame",
+            "requestedMs": 1160,
+            "actualMs": 1164.33,
+            "sha256": "500ab78cf62df2e1a2f6655fae8297350110468601e50c4f96ea5de1bff7af21"
+          },
+          {
+            "file": "home/home-390-hero-end.jpg",
+            "method": "compositor frame",
+            "requestedMs": 3050,
+            "actualMs": 3045.26,
+            "sha256": "5f2ace451a1a6e1f20229c179c8d4585297f27a4431049aacfc883f55bec0869"
+          }
+        ]
+      },
+      "relativeFrameChanges": {
+        "reference": {
+          "startToMidRgbMeanDifference": 29.315,
+          "midToEndRgbMeanDifference": 29.732,
+          "threeDistinctFrames": true,
+          "middleBetweenItsOwnEndpoints": 0.496
+        },
+        "cinematic": {
+          "startToMidRgbMeanDifference": 23.178,
+          "midToEndRgbMeanDifference": 25.596,
+          "threeDistinctFrames": true,
+          "middleBetweenItsOwnEndpoints": 0.475
+        }
+      },
+      "nativeIntroductionPhotoFrame": {
+        "scrollPct": 65,
+        "box": {
+          "x": 0,
+          "y": 0,
+          "width": 390,
+          "height": 844
+        },
+        "objectFit": "cover",
+        "visibleOpacity": 1,
+        "sceneFilled": "true",
+        "fullViewport": true
+      },
+      "scrollSamples": [
+        {
+          "percentage": 0,
+          "actual": 0,
+          "y": 0,
+          "folderSectionTop": 2236.59375,
+          "overflow": 0
+        },
+        {
+          "percentage": 25,
+          "actual": 0.2502,
+          "y": 380,
+          "folderSectionTop": 1856.59375,
+          "overflow": 0
+        },
+        {
+          "percentage": 50,
+          "actual": 0.5003,
+          "y": 760,
+          "folderSectionTop": 1476.59375,
+          "overflow": 0
+        },
+        {
+          "percentage": 65,
+          "actual": 0.6498,
+          "y": 987,
+          "folderSectionTop": 1249.59375,
+          "overflow": 0
+        },
+        {
+          "percentage": 75,
+          "actual": 0.7498,
+          "y": 1139,
+          "folderSectionTop": 1097.59375,
+          "overflow": 0
+        },
+        {
+          "percentage": 100,
+          "actual": 1,
+          "y": 1519,
+          "folderSectionTop": 717.59375,
+          "overflow": 0
+        }
+      ],
+      "reducedMotion": {
+        "animations": [],
+        "visibleTitle": {
+          "opacity": "1",
+          "transform": "none"
+        },
+        "skipToFolders": {
+          "focused": "album-folder-heading",
+          "scrollY": 709,
+          "headingTop": 176.703125,
+          "cardTop": 222.75,
+          "viewport": 844
+        }
+      },
+      "safeArea": {
+        "insets": "38px 0px 32px",
+        "buttons": [
+          {
+            "label": "Leonida Memories — início",
+            "top": 62.796875,
+            "bottom": 106.796875,
+            "left": 31.1875,
+            "right": 68.234375
+          },
+          {
+            "label": "Abrir menu",
+            "top": 62.796875,
+            "bottom": 106.796875,
+            "left": 318.703125,
+            "right": 362.703125
+          },
+          {
+            "label": "Ir para as pastas",
+            "top": 764,
+            "bottom": 812,
+            "left": 169,
+            "right": 221
+          }
+        ],
+        "viewport": 844,
+        "overflow": 0,
+        "method": "Chromium Emulation.setSafeAreaInsetsOverride for top 38 and bottom 32 CSS px"
+      },
+      "touchControlsInsideSimulatedInsets": [
+        [
+          "Leonida Memories — início",
+          true
+        ],
+        [
+          "Abrir menu",
+          true
+        ],
+        [
+          "Ir para as pastas",
+          true
+        ]
+      ],
+      "overflowFreeAtEverySample": true,
+      "nativeAnimationFrameCount": 303,
+      "capturedViewportGalleryChecks": {
+        "passing": 37,
+        "total": 37
+      },
+      "errors": [],
+      "failedResources": [],
+      "buildFiles": {
+        "index.html": "79ab2369e05628f1a52e35f038df0e899d57ef333af34b716c73e146d7ca918c",
+        "index-CL6sLV47.js": "d26d178bfa3b5aaf5d37658e4e17ee63eb739670fa6e4d44cda06e87b17c6da7",
+        "index-CGCCopak.css": "7321e0419a1e3f604d527f32d0b70130086a73c22ea689af83b2179054282b36"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "file": "home/home-390-walkthrough.mp4",
+  "source": "Unedited native compositor frames of the touchscreen Chromium viewport. The video clock starts when the React hero mounted. Frames were held until the next compositor timestamp at 30 fps, including soft pauses in the scroll. No artificial motion, speed change, edits or added music.",
+  "build": {
+    "index.html": "79ab2369e05628f1a52e35f038df0e899d57ef333af34b716c73e146d7ca918c",
+    "index-CL6sLV47.js": "d26d178bfa3b5aaf5d37658e4e17ee63eb739670fa6e4d44cda06e87b17c6da7",
+    "index-CGCCopak.css": "7321e0419a1e3f604d527f32d0b70130086a73c22ea689af83b2179054282b36"
+  },
+  "compositorFrames": 358,
+  "uniqueFramesUsed": 188,
+  "startFrameMs": 141.07,
+  "lastFrameMs": 9698.57,
+  "wallTimeMs": 10901.5,
+  "bytes": 974921,
+  "sha256": "9bb719839ecd222b5b753901c5b4c2110b31266cb58aa153a2e99640456b8031",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 390,
+        "height": 844,
+        "pix_fmt": "yuvj420p",
+        "r_frame_rate": "30/1",
+        "duration": "10.933333",
+        "nb_frames": "328"
+      }
+    ]
+  }
+}

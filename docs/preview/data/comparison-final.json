@@ -1,0 +1,528 @@
+{
+  "iteration": "final",
+  "chromium": "144.0.7559.96",
+  "captureEnvironment": "The HTML, JavaScript, CSS, embedded fonts and app assets from the production dist directory were served to a real Chromium tab by Playwright context route fulfillment, without a secondary HTTP server. Same-device interaction tests used independent contexts with native mouse or touch.",
+  "buildFiles": {
+    "index.html": "3db75bc9249e11653a1a18e53a4f277bf1d7e1500d3b7aa85d00bf7157626873",
+    "assets/index-Bhs_XM4a.css": "c7381e661cc19a614d0f713f96c14b14e696a1b4d6629489c67c4d9c7fd423b2",
+    "assets/index-Bi9Ld8gs.js": "b216d2ea8b397a1ca3aca201503dcc62a2bda7df50e2a872dc44c34cc583e1a5"
+  },
+  "viewportResults": {
+    "1440": {
+      "gridGeometryToleranceCssPx": 0.125,
+      "matchedChecks": 37,
+      "totalChecks": 37,
+      "cardHover": {
+        "before": {
+          "time": 1191.4000000000233,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(37, 38, 68)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "0.8",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        },
+        "after": {
+          "time": 1777.4000000000233,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(47, 46, 82)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "1",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        }
+      },
+      "categoryHover": {
+        "before": {
+          "time": 1825,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        },
+        "after": {
+          "time": 2402.3000000000466,
+          "color": "rgb(255, 249, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        }
+      },
+      "coverAndFolderList": {
+        "sectionTop": 632.875,
+        "firstCardTop": 692.703125,
+        "maxY": 97
+      },
+      "viewerControls": [
+        {
+          "label": "Fechar visualizador",
+          "official": [
+            1360.8125,
+            36,
+            43.1875,
+            43.1875
+          ],
+          "preview": [
+            1360.8125,
+            36,
+            43.1875,
+            43.1875
+          ],
+          "delta": [
+            0.0,
+            0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(47, 46, 82)",
+          "backgroundPreview": "rgb(47, 46, 82)"
+        },
+        {
+          "label": "Foto anterior",
+          "official": [
+            39.59375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "preview": [
+            39.59375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(56, 54, 93)",
+          "backgroundPreview": "rgb(56, 54, 93)"
+        },
+        {
+          "label": "Próxima foto",
+          "official": [
+            98.984375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "preview": [
+            98.984375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(56, 54, 93)",
+          "backgroundPreview": "rgb(67, 63, 106)"
+        },
+        {
+          "label": "Baixar original",
+          "official": [
+            1170.015625,
+            813.609375,
+            230.390625,
+            50.390625
+          ],
+          "preview": [
+            1170.015625,
+            813.609375,
+            230.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(255, 178, 198)",
+          "backgroundPreview": "rgb(255, 178, 198)"
+        }
+      ],
+      "viewerMotion": {
+        "measuredActiveTimings": [
+          [
+            "viewer-image-open",
+            600,
+            35
+          ],
+          [
+            "viewer-controls-open",
+            600,
+            233
+          ]
+        ],
+        "halfTravelAfterClickMeasuredMs": {
+          "reference": 347.88,
+          "preview": 347.34
+        },
+        "compositorFrames": [
+          {
+            "file": "gallery/1440-viewer-enter-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 86.03,
+            "actualMs": 88.12,
+            "sha256": "fa34a234d6f51f2f2985926f8a5f8a7a7f2411772b8b2dbc21fb7da89d51b171"
+          },
+          {
+            "file": "gallery/1440-viewer-enter-mid.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 358.23,
+            "actualMs": 356.1,
+            "sha256": "42f6065f9c334a9752e9ab0e84c116a6ec00ac1365a44abb0697ec7c751dc5b0"
+          },
+          {
+            "file": "gallery/1440-viewer-next-loading.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 105.65,
+            "actualMs": 104.68,
+            "sha256": "2805c1a3169782175090bba10aaf1c01648802a8947a8dd5484ed41bf26a47ed"
+          },
+          {
+            "file": "home/home-1440-hero-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 12,
+            "actualMs": 19.02,
+            "sha256": "1613e15b541e8997b8997a58c7e4ef6ad0f0daa26331746e1fdd05d53f29a642"
+          },
+          {
+            "file": "home/home-1440-hero-middle.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 200,
+            "actualMs": 193.6,
+            "sha256": "8000c79640585091218393b011f9d576bdb6889347d83a5a6b474ea859119238"
+          },
+          {
+            "file": "home/home-1440-hero-end.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 1345,
+            "actualMs": 1244.39,
+            "sha256": "6d43df75f4bb41d74fa7a8a4c5e587921cfc6662b3fd81e4b87fd83bf319b9c6"
+          }
+        ]
+      },
+      "viewerBackground": {
+        "official": {
+          "size": [
+            1440,
+            900
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        },
+        "preview": {
+          "size": [
+            1440,
+            900
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "captureCrosswalk": {
+        "equivalent": [
+          "gallery/1440-top.jpg",
+          "gallery/1440-main-group-start.jpg",
+          "gallery/1440-main-group-mid.jpg",
+          "gallery/1440-main-group-end.jpg",
+          "gallery/1440-hover-card.jpg",
+          "gallery/1440-hover-nav.jpg",
+          "gallery/1440-viewer-enter-start.jpg",
+          "gallery/1440-viewer-enter-mid.jpg",
+          "gallery/1440-viewer-open.jpg",
+          "gallery/1440-viewer-next-loading.jpg",
+          "gallery/1440-viewer-next.jpg",
+          "home/home-1440-hero-start.jpg",
+          "home/home-1440-hero-middle.jpg",
+          "home/home-1440-hero-end.jpg",
+          "home/home-1440-top.jpg",
+          "home/home-1440-gallery-start.jpg",
+          "home/home-1440-gallery-middle.jpg",
+          "home/home-1440-gallery-end.jpg",
+          "home/home-1440-nav-hover.jpg",
+          "home/home-1440-nav-open.jpg",
+          "home/home-1440-nav-link-hover.jpg"
+        ],
+        "albumOnly": [
+          "management/1440-rest.jpg",
+          "management/1440-open.jpg",
+          "management/1440-selection.jpg"
+        ]
+      },
+      "pageErrors": [],
+      "horizontalOverflow": 0
+    },
+    "390": {
+      "gridGeometryToleranceCssPx": 0.125,
+      "matchedChecks": 37,
+      "totalChecks": 37,
+      "cardHover": {
+        "before": {
+          "time": 674.5,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(37, 38, 68)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "0.8",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        },
+        "after": {
+          "time": 1267.6000000000931,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(47, 46, 82)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "1",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        }
+      },
+      "categoryHover": {
+        "before": {
+          "time": 1297.6000000000931,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        },
+        "after": {
+          "time": 1874.1000000000931,
+          "color": "rgb(255, 249, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        }
+      },
+      "coverAndFolderList": {
+        "sectionTop": 429.59375,
+        "firstCardTop": 483.59375,
+        "maxY": 30
+      },
+      "viewerControls": [
+        {
+          "label": "Fechar visualizador",
+          "official": [
+            319.8125,
+            23.390625,
+            46.796875,
+            46.796875
+          ],
+          "preview": [
+            319.8125,
+            23.390625,
+            46.796875,
+            46.796875
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(47, 46, 82)",
+          "backgroundPreview": "rgb(47, 46, 82)"
+        },
+        {
+          "label": "Foto anterior",
+          "official": [
+            0,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "preview": [
+            0,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "delta": [
+            0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgba(0, 0, 0, 0)",
+          "backgroundPreview": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "label": "Próxima foto",
+          "official": [
+            335.40625,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "preview": [
+            335.40625,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgba(0, 0, 0, 0)",
+          "backgroundPreview": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "label": "Baixar original",
+          "official": [
+            23.390625,
+            773.8125,
+            343.21875,
+            46.796875
+          ],
+          "preview": [
+            23.390625,
+            773.8125,
+            343.21875,
+            46.796875
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(255, 178, 198)",
+          "backgroundPreview": "rgb(255, 178, 198)"
+        }
+      ],
+      "viewerMotion": {
+        "measuredActiveTimings": [
+          [
+            "viewer-image-open",
+            600,
+            58
+          ],
+          [
+            "viewer-controls-open",
+            600,
+            256
+          ]
+        ],
+        "halfTravelAfterClickMeasuredMs": {
+          "reference": 372.57,
+          "preview": 372.43
+        },
+        "compositorFrames": [
+          {
+            "file": "gallery/390-viewer-enter-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 89.92,
+            "actualMs": 102.86,
+            "sha256": "5a3d6a61b977dfc1a35a7b511dcdcf14071154c73a398ecd1772dd99ceac4bb3"
+          },
+          {
+            "file": "gallery/390-viewer-enter-mid.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 371.99,
+            "actualMs": 369.54,
+            "sha256": "af51c5e64d986a9c665068fba33ee59f3793d36b0faef1b623de9dc5e422559b"
+          },
+          {
+            "file": "gallery/390-viewer-next-loading.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 27.04,
+            "actualMs": 20.43,
+            "sha256": "619143114afae2432c84c803839202b5f9e6b3e6c9f73adb51e9c7bd98b929b0"
+          },
+          {
+            "file": "home/home-390-hero-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 12,
+            "actualMs": 20.91,
+            "sha256": "3e50dd6c94ac17428ef5936bd42923bfa90c3aa8ef15233ad2f49243e6c891b6"
+          },
+          {
+            "file": "home/home-390-hero-middle.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 200,
+            "actualMs": 202.47,
+            "sha256": "3595ea9ca169ef81e8855432b44d3c40b929d6a37a22414877ac413d8293d63c"
+          },
+          {
+            "file": "home/home-390-hero-end.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 1345,
+            "actualMs": 1236.56,
+            "sha256": "be5baedfb40a0322d9a00ca88ad64c0210c2b35b632dd0a13ced93778659838b"
+          }
+        ]
+      },
+      "viewerBackground": {
+        "official": {
+          "size": [
+            390,
+            844
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        },
+        "preview": {
+          "size": [
+            390,
+            844
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "captureCrosswalk": {
+        "equivalent": [
+          "gallery/390-top.jpg",
+          "gallery/390-main-group-start.jpg",
+          "gallery/390-main-group-mid.jpg",
+          "gallery/390-main-group-end.jpg",
+          "gallery/390-hover-card.jpg",
+          "gallery/390-hover-nav.jpg",
+          "gallery/390-viewer-enter-start.jpg",
+          "gallery/390-viewer-enter-mid.jpg",
+          "gallery/390-viewer-open.jpg",
+          "gallery/390-viewer-next-loading.jpg",
+          "gallery/390-viewer-next.jpg",
+          "home/home-390-hero-start.jpg",
+          "home/home-390-hero-middle.jpg",
+          "home/home-390-hero-end.jpg",
+          "home/home-390-top.jpg",
+          "home/home-390-gallery-start.jpg",
+          "home/home-390-gallery-middle.jpg",
+          "home/home-390-gallery-end.jpg",
+          "home/home-390-nav-hover.jpg",
+          "home/home-390-nav-open.jpg",
+          "home/home-390-nav-link-hover.jpg"
+        ],
+        "albumOnly": [
+          "management/390-rest.jpg",
+          "management/390-open.jpg",
+          "management/390-selection.jpg"
+        ]
+      },
+      "pageErrors": [],
+      "horizontalOverflow": 0
+    }
+  }
+}

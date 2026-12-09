@@ -1,0 +1,664 @@
+{
+  "state": {
+    "fontStatus": "loaded",
+    "faces": [
+      {
+        "family": "ArtDecoRegular",
+        "status": "loaded"
+      },
+      {
+        "family": "ArtDecoMedium",
+        "status": "loaded"
+      },
+      {
+        "family": "ArtDecoBold",
+        "status": "unloaded"
+      },
+      {
+        "family": "ArtDecoCondensedBold",
+        "status": "loaded"
+      },
+      {
+        "family": "ArtDecoCondensedHeavy",
+        "status": "unloaded"
+      }
+    ],
+    "viewport": [
+      1440,
+      900,
+      1
+    ],
+    "horizontalOverflow": 0,
+    "cardCount": 9,
+    "coarse": false,
+    "hover": true,
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.7559.96 Safari/537.36"
+  },
+  "buildSha256": "3db75bc9249e11653a1a18e53a4f277bf1d7e1500d3b7aa85d00bf7157626873",
+  "referenceFile": "../../reference/data/gallery-anatomy.json",
+  "actual": {
+    "grid": {
+      "selector": ".album-photo-grid",
+      "bounds": {
+        "x": 187.1875,
+        "y": 228.9375,
+        "width": 1065.625,
+        "height": 872.203125
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "overflow": "visible",
+        "gap": "14.4px",
+        "gridTemplateColumns": "345.609px 345.609px 345.625px",
+        "padding": "0px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "tile": {
+      "selector": ".album-photo-card",
+      "bounds": {
+        "x": 187.1875,
+        "y": 228.9375,
+        "width": 345.609375,
+        "height": 281.140625
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgb(37, 38, 68)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "borderRadius": "12.6px",
+        "overflow": "hidden",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "relative",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "background-color 0.5s ease-in-out",
+        "animation": "none"
+      }
+    },
+    "thumbnail": {
+      "selector": ".album-photo-frame img",
+      "bounds": {
+        "x": 187.1875,
+        "y": 228.9375,
+        "width": 345.609375,
+        "height": 194.390625
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "overflow": "clip",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "aspectRatio": "auto",
+        "objectFit": "contain",
+        "position": "static",
+        "opacity": "0.8",
+        "transform": "none",
+        "transition": "opacity 0.5s ease-in-out",
+        "animation": "none"
+      }
+    },
+    "thumbnailFrame": {
+      "selector": ".album-photo-frame",
+      "bounds": {
+        "x": 187.1875,
+        "y": 228.9375,
+        "width": 345.609375,
+        "height": 194.390625
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgb(0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "borderRadius": "12.6px 12.6px 0px 0px",
+        "overflow": "hidden",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "aspectRatio": "16 / 9",
+        "objectFit": "fill",
+        "position": "relative",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "caption": {
+      "selector": ".album-photo-name",
+      "bounds": {
+        "x": 203.375,
+        "y": 444.921875,
+        "width": 313.234375,
+        "height": 21.0625
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16.2px",
+        "fontWeight": "500",
+        "lineHeight": "21.06px",
+        "letterSpacing": "-0.243px",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "overflow": "hidden",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "captionFrame": {
+      "selector": ".album-photo-text",
+      "bounds": {
+        "x": 187.1875,
+        "y": 423.328125,
+        "width": 345.609375,
+        "height": 86.734375
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "16px",
+        "fontWeight": "500",
+        "lineHeight": "normal",
+        "letterSpacing": "normal",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "overflow": "visible",
+        "gap": "3.6px",
+        "gridTemplateColumns": "none",
+        "padding": "21.6px 16.2px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "sectionHeading": {
+      "selector": "#album-folder-title",
+      "bounds": {
+        "x": 187.1875,
+        "y": 172.796875,
+        "width": 218.6875,
+        "height": 34.546875
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "28.8px",
+        "fontWeight": "500",
+        "lineHeight": "34.56px",
+        "letterSpacing": "-0.288px",
+        "textTransform": "none",
+        "borderRadius": "0px",
+        "overflow": "visible",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "category": {
+      "selector": ".album-tabs button:not([aria-current])",
+      "bounds": {
+        "x": 672.8125,
+        "y": 36,
+        "width": 82.109375,
+        "height": 46.796875
+      },
+      "style": {
+        "color": "rgb(255, 255, 255)",
+        "backgroundColor": "rgba(0, 0, 0, 0)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "14.4px",
+        "fontWeight": "500",
+        "lineHeight": "20.16px",
+        "letterSpacing": "-0.216px",
+        "textTransform": "none",
+        "borderRadius": "1000px",
+        "overflow": "hidden",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "0px 21.6px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    },
+    "token": {
+      "selector": ".album-photo-count",
+      "bounds": {
+        "x": 416.671875,
+        "y": 178.375,
+        "width": 20.703125,
+        "height": 23.375
+      },
+      "style": {
+        "color": "rgb(229, 221, 255)",
+        "backgroundColor": "rgb(56, 54, 93)",
+        "backgroundImage": "none",
+        "fontFamily": "ArtDecoCondensedBold, ArtDecoMedium, system-ui, sans-serif",
+        "fontSize": "12.6px",
+        "fontWeight": "700",
+        "lineHeight": "12.6px",
+        "letterSpacing": "0.315px",
+        "textTransform": "none",
+        "borderRadius": "4px",
+        "overflow": "visible",
+        "gap": "normal",
+        "gridTemplateColumns": "none",
+        "padding": "5.4px 7.2px",
+        "aspectRatio": "auto",
+        "objectFit": "fill",
+        "position": "static",
+        "opacity": "1",
+        "transform": "none",
+        "transition": "all",
+        "animation": "none"
+      }
+    }
+  },
+  "measurements": [
+    {
+      "element": "grid",
+      "property": "gap",
+      "reference": "14.4px",
+      "preview": "14.4px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "grid",
+      "property": "gridTemplateColumns",
+      "reference": "345.609px 345.609px 345.625px",
+      "preview": "345.609px 345.609px 345.625px",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "tile",
+      "property": "borderRadius",
+      "reference": "12.6px",
+      "preview": "12.6px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "tile",
+      "property": "backgroundColor",
+      "reference": "rgb(37, 38, 68)",
+      "preview": "rgb(37, 38, 68)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "thumbnail",
+      "property": "objectFit",
+      "reference": "contain",
+      "preview": "contain",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "caption",
+      "property": "color",
+      "reference": "rgb(229, 221, 255)",
+      "preview": "rgb(229, 221, 255)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "caption",
+      "property": "fontSize",
+      "reference": "16.2px",
+      "preview": "16.2px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "caption",
+      "property": "lineHeight",
+      "reference": "21.06px",
+      "preview": "21.06px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "caption",
+      "property": "letterSpacing",
+      "reference": "-0.243px",
+      "preview": "-0.243px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "captionFrame",
+      "property": "gap",
+      "reference": "3.6px",
+      "preview": "3.6px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "captionFrame",
+      "property": "padding",
+      "reference": "21.6px 16.2px",
+      "preview": "21.6px 16.2px",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "color",
+      "reference": "rgb(229, 221, 255)",
+      "preview": "rgb(229, 221, 255)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "fontSize",
+      "reference": "28.8px",
+      "preview": "28.8px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "lineHeight",
+      "reference": "34.56px",
+      "preview": "34.56px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "letterSpacing",
+      "reference": "-0.288px",
+      "preview": "-0.288px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "category",
+      "property": "fontSize",
+      "reference": "14.4px",
+      "preview": "14.4px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "category",
+      "property": "lineHeight",
+      "reference": "20.16px",
+      "preview": "20.16px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "category",
+      "property": "color",
+      "reference": "rgb(255, 255, 255)",
+      "preview": "rgb(255, 255, 255)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "token",
+      "property": "fontSize",
+      "reference": "12.6px",
+      "preview": "12.6px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "token",
+      "property": "lineHeight",
+      "reference": "12.6px",
+      "preview": "12.6px",
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "token",
+      "property": "color",
+      "reference": "rgb(229, 221, 255)",
+      "preview": "rgb(229, 221, 255)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "token",
+      "property": "backgroundColor",
+      "reference": "rgb(56, 54, 93)",
+      "preview": "rgb(56, 54, 93)",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "grid",
+      "property": "x",
+      "reference": 187.1875,
+      "preview": 187.1875,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "grid",
+      "property": "y",
+      "reference": 228.9375,
+      "preview": 228.9375,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "grid",
+      "property": "width",
+      "reference": 1065.625,
+      "preview": 1065.625,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "tile",
+      "property": "width",
+      "reference": 345.609375,
+      "preview": 345.609375,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "tile",
+      "property": "height",
+      "reference": 281.140625,
+      "preview": 281.140625,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "thumbnailFrame",
+      "property": "width",
+      "reference": 345.609375,
+      "preview": 345.609375,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "thumbnailFrame",
+      "property": "height",
+      "reference": 194.390625,
+      "preview": 194.390625,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "captionFrame",
+      "property": "height",
+      "reference": 86.734375,
+      "preview": 86.734375,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "caption",
+      "property": "height",
+      "reference": 21.0625,
+      "preview": 21.0625,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "y",
+      "reference": 172.796875,
+      "preview": 172.796875,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "category",
+      "property": "height",
+      "reference": 46.796875,
+      "preview": 46.796875,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "token",
+      "property": "height",
+      "reference": 23.375,
+      "preview": 23.375,
+      "delta": 0.0,
+      "withinTolerance": true,
+      "scope": "geometry"
+    },
+    {
+      "element": "caption",
+      "property": "first font family",
+      "reference": "ArtDecoMedium",
+      "preview": "ArtDecoMedium",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "category",
+      "property": "first font family",
+      "reference": "ArtDecoMedium",
+      "preview": "ArtDecoMedium",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    },
+    {
+      "element": "sectionHeading",
+      "property": "first font family",
+      "reference": "ArtDecoMedium",
+      "preview": "ArtDecoMedium",
+      "delta": null,
+      "withinTolerance": true,
+      "scope": "style"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+@font-face { font-family: 'ArtDecoRegular'; src: url('../docs/reference/assets/fonts/GTAArtDeco_Regular-s.p.0imfurdf3f-dg.woff') format('woff'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'ArtDecoMedium'; src: url('../docs/reference/assets/fonts/GTAArtDeco_Medium-s.p.0doalxf~3yos..woff') format('woff'); font-style: normal; font-weight: 500; font-display: swap; }
+@font-face { font-family: 'ArtDecoBold'; src: url('../docs/reference/assets/fonts/GTAArtDeco_Bold-s.p.0yn5.wm39fg.l.woff') format('woff'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'ArtDecoCondensedBold'; src: url('../docs/reference/assets/fonts/GTAArtDeco_CondensedBold-s.p.0t9aeh4uj8z9q.woff') format('woff'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'ArtDecoCondensedHeavy'; src: url('../docs/reference/assets/fonts/GTAArtDeco_CondensedHeavy-s.p.0ggau.atpfhca.woff') format('woff'); font-style: normal; font-weight: 900; font-display: swap; }
+:root {
+  font-family: ArtDecoRegular, Arial, sans-serif;
+  color: #e5ddff;
+  background: #111117;
+  color-scheme: dark;
+  font-synthesis: none;
+  -webkit-tap-highlight-color: transparent;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 280px; min-height: 100svh; }
+button, input, select, textarea { font: inherit; }
+button, a, input, textarea, select { -webkit-tap-highlight-color: transparent; }
+button { cursor: pointer; color: inherit; }
+button:disabled { cursor: default; }
+button, h1, h2, h3, p, figure { margin: 0; }
+button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible, textarea:focus-visible {
+  outline: 2px solid #fff9cb; outline-offset: 3px;
+}
+::selection { background: #ffb2c6; color: #111117; }
+#root { min-height: 100svh; }
+[hidden] { display: none !important; }

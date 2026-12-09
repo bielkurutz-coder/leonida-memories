@@ -1,0 +1,260 @@
+{
+  "method": "Source identifiers and version assignments in scripts directly referenced by the routes. A source identifier does not establish an active runtime instance.",
+  "modules": [
+    {
+      "file": "assets/scripts/0qf74j-1u2ec~.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0qf74j-1u2ec~.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0jwxlcfahz_9x.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0jwxlcfahz_9x.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger",
+        "Lenis"
+      ],
+      "versionAssignments": {
+        "Lenis": "1.3.17"
+      }
+    },
+    {
+      "file": "assets/scripts/0c7qw4uou-ea6.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0c7qw4uou-ea6.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/05ssqp1_qnu7d.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/05ssqp1_qnu7d.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0j~0kuqxe5bhb.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0j~0kuqxe5bhb.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0j0wkf7i2seuf.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0j0wkf7i2seuf.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {
+        "GSAP": "3.12.5"
+      }
+    },
+    {
+      "file": "assets/scripts/0ib7u3m3jjc5k.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0ib7u3m3jjc5k.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0t~se6972~tcl.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0t~se6972~tcl.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0vs4i87s49vwc.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0vs4i87s49vwc.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/13ufjlpwvfyrx.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/13ufjlpwvfyrx.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0poj3w90spim_.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0poj3w90spim_.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/01pk-5vzo8k3h.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/01pk-5vzo8k3h.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/1866l568t~qwh.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/1866l568t~qwh.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger",
+        "Lenis"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/02--rk5z9-1mq.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/02--rk5z9-1mq.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/15j48k1d4b8t4.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/15j48k1d4b8t4.js",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0ddan4vgayiia.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0ddan4vgayiia.js",
+      "pages": [
+        "home"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0w8y.0-_su_p-.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0w8y.0-_su_p-.js",
+      "pages": [
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP",
+        "ScrollTrigger"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/124x4c.h3vsud.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/124x4c.h3vsud.js",
+      "pages": [
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/0y29.z3.ai_kw.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/0y29.z3.ai_kw.js",
+      "pages": [
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/172uafb7unsir.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/172uafb7unsir.js",
+      "pages": [
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    },
+    {
+      "file": "assets/scripts/04qc70ot~zifh.js",
+      "url": "https://www.rockstargames.com/VI/_next/static/chunks/04qc70ot~zifh.js",
+      "pages": [
+        "gallery"
+      ],
+      "sourceIdentifiers": [
+        "GSAP"
+      ],
+      "versionAssignments": {}
+    }
+  ]
+}

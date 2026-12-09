@@ -1,0 +1,233 @@
+{
+  "scope": "Static album preview. All edits are in-memory.",
+  "resolvedRegressions": [
+    {
+      "interaction": "Download the original, then press Escape",
+      "before": "In both viewports, disabling the download control moved focus to the page body and the viewer ignored Escape.",
+      "after": "Keyboard focus stays in the viewer and Escape restores focus to the originating thumbnail."
+    }
+  ],
+  "build": [
+    "index-Bi9Ld8gs.js"
+  ],
+  "assetDelivery": "Playwright route to Vite production build",
+  "browser": "Chromium 144.0.7559.96",
+  "checks": [
+    {
+      "name": "Reduced-motion viewer and keyboard close",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Mixed upload, invalid file handling and retry",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Browser back and mobile arrow taps",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Visitor permissions and four-folder navigation",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Viewer keyboard controls, focus trap and scroll restoration",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Photo ordering",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Edit simulation, menu keyboard controls and visitor return",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Create, rename and delete an empty folder",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Move two photos, cancel deletion, delete one, move contents when deleting a folder",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Upload two files, edit caption, download exact original, set cover, move and restore automatic cover",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Delete last occupied folder with a new destination",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Preview resets on reload",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Grid columns, viewport overflow, organizer boundaries and selection bar",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "passed": true
+    },
+    {
+      "name": "Reduced-motion viewer and keyboard close",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Mixed upload, invalid file handling and retry",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Browser back and mobile arrow taps",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Visitor permissions and four-folder navigation",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Viewer keyboard controls, focus trap and scroll restoration",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Photo ordering",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Edit simulation, menu keyboard controls and visitor return",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Create, rename and delete an empty folder",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Move two photos, cancel deletion, delete one, move contents when deleting a folder",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Upload two files, edit caption, download exact original, set cover, move and restore automatic cover",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Delete last occupied folder with a new destination",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Preview resets on reload",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    },
+    {
+      "name": "Grid columns, viewport overflow, organizer boundaries and selection bar",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "passed": true
+    }
+  ],
+  "pageErrors": [],
+  "consoleErrors": [],
+  "failedResources": [],
+  "passed": true,
+  "assetSha256": {
+    "index-Bhs_XM4a.css": "c7381e661cc19a614d0f713f96c14b14e696a1b4d6629489c67c4d9c7fd423b2",
+    "index-Bi9Ld8gs.js": "b216d2ea8b397a1ca3aca201503dcc62a2bda7df50e2a872dc44c34cc583e1a5"
+  }
+}

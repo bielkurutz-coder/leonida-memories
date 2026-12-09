@@ -1,0 +1,311 @@
+{
+  "url": "https://www.rockstargames.com/VI/media/screenshots",
+  "groups": [
+    138,
+    51,
+    12
+  ],
+  "units": "CSS pixels and milliseconds. Device pixel ratio 1. Both runs loaded the live page over HTTPS; no animation clock or stylesheet override.",
+  "interactions": {
+    "cardHover": {
+      "status": "measured",
+      "durationMs": 500,
+      "easing": "ease-in-out",
+      "photoOpacity": [
+        0.8,
+        1
+      ],
+      "backgroundRgb": [
+        [
+          37,
+          38,
+          68
+        ],
+        [
+          47,
+          46,
+          82
+        ]
+      ]
+    },
+    "categoryHover": {
+      "status": "measured",
+      "category": "Videos",
+      "colorRgb": [
+        [
+          255,
+          255,
+          255
+        ],
+        [
+          255,
+          249,
+          203
+        ]
+      ],
+      "transitionMs": 0,
+      "note": "The 200 ms color transition reported for a different header button is not this category link."
+    },
+    "openViewer": {
+      "status": "measured",
+      "implementation": "GSAP timeline from loaded media component 0y29.z3.ai_kw.js, matched to the dialog DOM and sampled transforms",
+      "durationMs": 600,
+      "easing": "power4.inOut",
+      "properties": [
+        "x",
+        "y",
+        "width",
+        "height",
+        "borderRadius",
+        "transform",
+        "opacity"
+      ],
+      "controlsOffsetMs": 198,
+      "controlsDurationMs": 600,
+      "controlsEasing": "power4.inOut",
+      "method": "Sampled rendered positions, opacity and WAAPI lists at requestAnimationFrame cadence; compositor filmstrips time-stamped relative to a captured click. See .json.gz Chromium timeline for animation, paint and compositing."
+    },
+    "nextViewer": {
+      "status": "observed",
+      "interaction": "Immediate item change within the same viewer. A blurred placeholder was visible during the transfer/decode in both runs. No position or opacity tween of the photo was observed on Next. Its loading interval is network-dependent."
+    },
+    "groupEntry": {
+      "status": "measured",
+      "behavior": "Groups move with the document scroll. No independent timeline or change to the section element transform/opacity during sampled entry. Transient hover and unrelated controls may appear in the page-wide WAAPI lists."
+    }
+  },
+  "widths": {
+    "1440": {
+      "viewport": [
+        1440,
+        900,
+        1
+      ],
+      "pointerTest": {
+        "hover": true,
+        "coarse": false,
+        "separateMouseContext": false
+      },
+      "scrollSampleCount": 72,
+      "traceEventCount": 36643,
+      "filmstripSelection": [
+        {
+          "file": "1440-viewer-enter-start.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-open",
+          "msAfterClick": 86.03
+        },
+        {
+          "file": "1440-viewer-enter-mid.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-open",
+          "msAfterClick": 358.23
+        },
+        {
+          "file": "1440-viewer-next-loading.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-next",
+          "msAfterClick": 105.65
+        }
+      ],
+      "captures": [
+        {
+          "file": "1440-footer-end.jpg",
+          "sha256": "e8cd8c9fb452747217563978af192df37e0775885693a08b1109ee2f12348220"
+        },
+        {
+          "file": "1440-footer-mid.jpg",
+          "sha256": "4366f9f3fc629c4885af91a3d92f525f5753c1d917365326cb0725e92c9d5deb"
+        },
+        {
+          "file": "1440-footer-start.jpg",
+          "sha256": "475a6318d6f2b48885d182e9287ea0a911d7c49fc65f78ecdf7df11c8aa03ad6"
+        },
+        {
+          "file": "1440-hover-card.jpg",
+          "sha256": "8520e9848e96065bf86ab713012700e644ae16f996c5afa00679986dc8dd93d7"
+        },
+        {
+          "file": "1440-hover-nav.jpg",
+          "sha256": "0038afb569b4f699eaa6f98742e2ce23e2c25c9dac80a7462c3c43cd377f7566"
+        },
+        {
+          "file": "1440-main-group-end.jpg",
+          "sha256": "ef4706ab96432648a58a4dbfb713654c88993ba96ca894cdb8623940ab964580"
+        },
+        {
+          "file": "1440-main-group-mid.jpg",
+          "sha256": "e26fe91db5b99465574438dfbbf8201ea5cf49cde49da46092332e04342c5d90"
+        },
+        {
+          "file": "1440-main-group-start.jpg",
+          "sha256": "f5a59089cb689bd559904d3d46a1b164483cb345a6b450be5b902783e7e948d6"
+        },
+        {
+          "file": "1440-top.jpg",
+          "sha256": "d0cae1d66c3c137f1a663a90c3b91e5e31565c82f22a492c975e9cd4110f1e16"
+        },
+        {
+          "file": "1440-ultimate-group-end.jpg",
+          "sha256": "f76798cfe286725af78d432a58e88d54988b671729020539bedcdd0819d8451d"
+        },
+        {
+          "file": "1440-ultimate-group-mid.jpg",
+          "sha256": "5ecefed6b33322144e7a325309daa63523de9be4850846c5fb92906403566554"
+        },
+        {
+          "file": "1440-ultimate-group-start.jpg",
+          "sha256": "2206cd693136cf57a1e257881af4a5873eda07801ccb596ca4130c9d429c3835"
+        },
+        {
+          "file": "1440-viewer-enter-mid.jpg",
+          "sha256": "3cb0134c1077ac7f551783a950c916376e623f9e770c8d331e35fa3083414efe"
+        },
+        {
+          "file": "1440-viewer-enter-start.jpg",
+          "sha256": "10cf02e049f59542300defe2372a9bbd1dc1c262925db6a0c13019f1e57882b7"
+        },
+        {
+          "file": "1440-viewer-next-loading.jpg",
+          "sha256": "08924ddd6f0fdfe0c81384744111e29ea0a5c7ba069b59fe87cb1652e4a47ff5"
+        },
+        {
+          "file": "1440-viewer-next.jpg",
+          "sha256": "d240dbac0474f1893509c98d97ead5b1058b5ebdbeec666bbd945c4e575a8d5c"
+        },
+        {
+          "file": "1440-viewer-open.jpg",
+          "sha256": "71e268cab0da2e05811893cc666767f4e2dc4a7c702cc5dfbd1a9befbf712a8d"
+        },
+        {
+          "file": "1440-vintage-group-end.jpg",
+          "sha256": "2c67625cb525d892d26ca9aeb3f43ed9b5304dcee90ac1d844e14bbcd2dd2769"
+        },
+        {
+          "file": "1440-vintage-group-mid.jpg",
+          "sha256": "98553709d127cc05f07f2f42632aa743f95304f39504317a0c44214c1f91d972"
+        },
+        {
+          "file": "1440-vintage-group-start.jpg",
+          "sha256": "16a9cf54ee1ffb00e0a16b566f20d7b137188814c8cd99c24ef3e7998a9ed663"
+        }
+      ]
+    },
+    "390": {
+      "viewport": [
+        390,
+        844,
+        1
+      ],
+      "pointerTest": {
+        "hover": true,
+        "coarse": false,
+        "separateMouseContext": true
+      },
+      "scrollSampleCount": 69,
+      "traceEventCount": 31797,
+      "filmstripSelection": [
+        {
+          "file": "390-viewer-enter-start.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-open",
+          "msAfterClick": 89.92
+        },
+        {
+          "file": "390-viewer-enter-mid.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-open",
+          "msAfterClick": 371.99
+        },
+        {
+          "file": "390-viewer-next-loading.jpg",
+          "source": "Chrome DevTools Protocol compositor filmstrip, unedited",
+          "trigger": "viewer-next",
+          "msAfterClick": 27.04
+        }
+      ],
+      "captures": [
+        {
+          "file": "390-footer-end.jpg",
+          "sha256": "8aa37189acc4f17bd861ab9a75ce68ce64e61b4614a088d3068c473cff92f8cb"
+        },
+        {
+          "file": "390-footer-mid.jpg",
+          "sha256": "01f7d9ca0018e87b10c8c64ede1c398791695f34ac6869a1e6b35ab7bd658b7e"
+        },
+        {
+          "file": "390-footer-start.jpg",
+          "sha256": "396979a4db5279c2080b5d461fefde6fc7a2da7b64838f9b988cbe316a3276ce"
+        },
+        {
+          "file": "390-hover-card.jpg",
+          "sha256": "51fc3ecb082b2160b2c33dfb0f16cf00725797b5f4136157a985bc1ffa60655d"
+        },
+        {
+          "file": "390-hover-nav.jpg",
+          "sha256": "08ceacb50035f83c8e0a4868869aa3047351cf97c479c522689a5acee7e49948"
+        },
+        {
+          "file": "390-main-group-end.jpg",
+          "sha256": "31ac1dc94b6a630f4a3d0c155b031f99807cc9255c2533383e0d0bbc012ebaf6"
+        },
+        {
+          "file": "390-main-group-mid.jpg",
+          "sha256": "dea590a7631218e4a6bf44b1e37730701dd2a482e5572d2742082987e2523a32"
+        },
+        {
+          "file": "390-main-group-start.jpg",
+          "sha256": "88481c94e6d2d1eac716bdbcfe14356eea26d57796ff4638c6373ff15d908d2d"
+        },
+        {
+          "file": "390-top.jpg",
+          "sha256": "05332dfad5f58b637cec92ed1406012c54221b442876582c98027a25f11fd805"
+        },
+        {
+          "file": "390-ultimate-group-end.jpg",
+          "sha256": "99e3925d588e99697566331580c12c1ba47e2797e7d85e40633199b849c94928"
+        },
+        {
+          "file": "390-ultimate-group-mid.jpg",
+          "sha256": "891f8a12250a67efa76e48b0c8c6de0d46c951c6df5542aadea00ba42a3b3f12"
+        },
+        {
+          "file": "390-ultimate-group-start.jpg",
+          "sha256": "bb1fc72e7378259f35b69e38f2fd1f4e2c3becbeebd6da2e4e673822cc0752c7"
+        },
+        {
+          "file": "390-viewer-enter-mid.jpg",
+          "sha256": "082c66548dcae95cfb2110d23b075bb6f618e6517b90a94d3fe6efb3cab75f15"
+        },
+        {
+          "file": "390-viewer-enter-start.jpg",
+          "sha256": "0f72e13d800e4e749c3a58e21ab1cf9dac6cae664889546a77703bcf245c9962"
+        },
+        {
+          "file": "390-viewer-next-loading.jpg",
+          "sha256": "f407ff323ad73eea373d6089e448592b9b81d3132e1efacc6c5235cb702c3692"
+        },
+        {
+          "file": "390-viewer-next.jpg",
+          "sha256": "55644af4181d9dcefa1302929b891187c96b4acb951c6eacf43ff219b4fa615c"
+        },
+        {
+          "file": "390-viewer-open.jpg",
+          "sha256": "1f39ae46e2e16694f65ed1db770de235c6747cca433735f59b83f3c919c23f31"
+        },
+        {
+          "file": "390-vintage-group-end.jpg",
+          "sha256": "73d62190eb7345099ef04d06c1cbb9e1f1dbe9bf3a17c83b78a7a53e7588ebac"
+        },
+        {
+          "file": "390-vintage-group-mid.jpg",
+          "sha256": "3e3d0dd88bd8be9d2298ec8338dbe3801d055a2f037b917a8e5d489f0bf29a7d"
+        },
+        {
+          "file": "390-vintage-group-start.jpg",
+          "sha256": "31345c3509f471c9900c408d943b71dabfe50c323481b1b6325607539897ec0e"
+        }
+      ]
+    }
+  }
+}

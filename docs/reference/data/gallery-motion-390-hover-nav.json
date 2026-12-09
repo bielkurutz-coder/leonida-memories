@@ -1,0 +1,463 @@
+{
+ "format": "Frame node pairs refer to nodes and styles by index. Page performance clock uses milliseconds. Animation fields originate from WAAPI.",
+ "sampling": {
+  "phase": "hover-nav",
+  "start": 11982.5,
+  "origin": 1796817815753.2,
+  "event": 12023.5,
+  "frames": [
+   {
+    "time": 11990.20000000007,
+    "rafTimestamp": 11989.5,
+    "nodes": [
+     [
+      0,
+      0
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12006.5,
+    "rafTimestamp": 12006.1,
+    "nodes": [
+     [
+      0,
+      0
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12024.5,
+    "rafTimestamp": 12022.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12039.900000000023,
+    "rafTimestamp": 12039.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12057,
+    "rafTimestamp": 12056.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12073.099999999977,
+    "rafTimestamp": 12072.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12089.800000000047,
+    "rafTimestamp": 12089.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12106.599999999977,
+    "rafTimestamp": 12106.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12123.20000000007,
+    "rafTimestamp": 12122.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12139.800000000047,
+    "rafTimestamp": 12139.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12156.400000000023,
+    "rafTimestamp": 12156.2,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12173,
+    "rafTimestamp": 12172.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12231.70000000007,
+    "rafTimestamp": 12189.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12237.800000000047,
+    "rafTimestamp": 12222.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12240,
+    "rafTimestamp": 12239.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12308.900000000023,
+    "rafTimestamp": 12256.2,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12348.20000000007,
+    "rafTimestamp": 12306.2,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12349.5,
+    "rafTimestamp": 12339.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12358.5,
+    "rafTimestamp": 12356.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12373.20000000007,
+    "rafTimestamp": 12372.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12389.800000000047,
+    "rafTimestamp": 12389.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12406.5,
+    "rafTimestamp": 12406.2,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12424.400000000023,
+    "rafTimestamp": 12422.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12444.800000000047,
+    "rafTimestamp": 12439.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12456.599999999977,
+    "rafTimestamp": 12456.2,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12473.400000000023,
+    "rafTimestamp": 12472.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12490,
+    "rafTimestamp": 12489.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12507.099999999977,
+    "rafTimestamp": 12506.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12523.300000000047,
+    "rafTimestamp": 12522.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12543.800000000047,
+    "rafTimestamp": 12539.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12556.70000000007,
+    "rafTimestamp": 12556.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12577,
+    "rafTimestamp": 12572.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12589.900000000023,
+    "rafTimestamp": 12589.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12606.599999999977,
+    "rafTimestamp": 12606.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12623.300000000047,
+    "rafTimestamp": 12622.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12639.900000000023,
+    "rafTimestamp": 12639.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12656.70000000007,
+    "rafTimestamp": 12656.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 12673.900000000023,
+    "rafTimestamp": 12672.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   }
+  ],
+  "nodes": {
+   "0": {
+    "selector": "nav:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(2)",
+    "tag": "a",
+    "label": null,
+    "src": null
+   }
+  },
+  "styles": [
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 249, 203)",
+    "borderColor": "rgb(255, 249, 203)"
+   }
+  ],
+  "eventType": "pointerover",
+  "eventTarget": "nav:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(2)",
+  "cancel": true
+ },
+ "filmstrip": {}
+}

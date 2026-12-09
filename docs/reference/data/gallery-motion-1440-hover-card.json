@@ -1,0 +1,3374 @@
+{
+ "format": "Frame node pairs refer to nodes and styles by index. Page performance clock uses milliseconds. Animation fields originate from WAAPI.",
+ "sampling": {
+  "phase": "hover-card",
+  "start": 22039.400000000023,
+  "origin": 1796817794939.7,
+  "event": 22088,
+  "frames": [
+   {
+    "time": 22053.900000000023,
+    "rafTimestamp": 22053.4,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22070.300000000047,
+    "rafTimestamp": 22070.1,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22088.800000000047,
+    "rafTimestamp": 22086.7,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      2
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 0,
+      "progress": 0,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 0,
+      "progress": 0,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22104,
+    "rafTimestamp": 22103.4,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      6
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 16.663000000029626,
+      "progress": 0.002130134476364093,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 16.663000000029626,
+      "progress": 0.002130134476364093,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22120.400000000023,
+    "rafTimestamp": 22120.1,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      7
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 33.363000000029785,
+      "progress": 0.008662810932459247,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 33.363000000029785,
+      "progress": 0.008662810932459247,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22137.20000000007,
+    "rafTimestamp": 22136.7,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      8
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 49.96300000003018,
+      "progress": 0.01969269909441114,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 49.96300000003018,
+      "progress": 0.01969269909441114,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22153.800000000047,
+    "rafTimestamp": 22153.4,
+    "nodes": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      9
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 66.66300000003034,
+      "progress": 0.03550599977516998,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 66.66300000003034,
+      "progress": 0.03550599977516998,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22170.300000000047,
+    "rafTimestamp": 22170,
+    "nodes": [
+     [
+      0,
+      10
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      11
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 83.26300000003073,
+      "progress": 0.05603352015643706,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 83.26300000003073,
+      "progress": 0.05603352015643706,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22187.100000000093,
+    "rafTimestamp": 22186.8,
+    "nodes": [
+     [
+      0,
+      12
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      13
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 100.06300000003066,
+      "progress": 0.08176570654465132,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 100.06300000003066,
+      "progress": 0.08176570654465132,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22203.70000000007,
+    "rafTimestamp": 22203.4,
+    "nodes": [
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      15
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 116.6630000000275,
+      "progress": 0.11210228100210241,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 116.6630000000275,
+      "progress": 0.11210228100210241,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22220.300000000047,
+    "rafTimestamp": 22220,
+    "nodes": [
+     [
+      0,
+      14
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      16
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 133.2630000000279,
+      "progress": 0.1472523592487496,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 133.2630000000279,
+      "progress": 0.1472523592487496,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22237,
+    "rafTimestamp": 22236.7,
+    "nodes": [
+     [
+      0,
+      17
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      18
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 149.96300000002805,
+      "progress": 0.18730214344240753,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 149.96300000002805,
+      "progress": 0.18730214344240753,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22256.100000000093,
+    "rafTimestamp": 22253.4,
+    "nodes": [
+     [
+      0,
+      19
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      20
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 166.6630000000282,
+      "progress": 0.2317645606065815,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 166.6630000000282,
+      "progress": 0.2317645606065815,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22270.300000000047,
+    "rafTimestamp": 22270.1,
+    "nodes": [
+     [
+      0,
+      21
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      22
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 183.36300000002836,
+      "progress": 0.28021466816487706,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 183.36300000002836,
+      "progress": 0.28021466816487706,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22287,
+    "rafTimestamp": 22286.7,
+    "nodes": [
+     [
+      0,
+      23
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      24
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 199.96300000002876,
+      "progress": 0.33176566279320846,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 199.96300000002876,
+      "progress": 0.33176566279320846,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22303.900000000023,
+    "rafTimestamp": 22303.4,
+    "nodes": [
+     [
+      0,
+      25
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      26
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 216.66300000002892,
+      "progress": 0.3863350263870073,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 216.66300000002892,
+      "progress": 0.3863350263870073,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22320.800000000047,
+    "rafTimestamp": 22320.1,
+    "nodes": [
+     [
+      0,
+      27
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      28
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 233.36300000002907,
+      "progress": 0.4427926532131186,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 233.36300000002907,
+      "progress": 0.4427926532131186,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22337.300000000047,
+    "rafTimestamp": 22336.7,
+    "nodes": [
+     [
+      0,
+      29
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      30
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 249.96300000002947,
+      "progress": 0.49987241379498754,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 249.96300000002947,
+      "progress": 0.49987241379498754,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22354,
+    "rafTimestamp": 22353.4,
+    "nodes": [
+     [
+      0,
+      31
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      32
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 266.6630000000296,
+      "progress": 0.5572962443725185,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 266.6630000000296,
+      "progress": 0.5572962443725185,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22370.800000000047,
+    "rafTimestamp": 22370.1,
+    "nodes": [
+     [
+      0,
+      33
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      34
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 283.3630000000298,
+      "progress": 0.6137516285520201,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 283.3630000000298,
+      "progress": 0.6137516285520201,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22387.300000000047,
+    "rafTimestamp": 22386.7,
+    "nodes": [
+     [
+      0,
+      35
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      36
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 299.9630000000302,
+      "progress": 0.6679979559435216,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 299.9630000000302,
+      "progress": 0.6679979559435216,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22403.900000000023,
+    "rafTimestamp": 22403.4,
+    "nodes": [
+     [
+      0,
+      37
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      38
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 316.66300000003037,
+      "progress": 0.7198635874658206,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 316.66300000003037,
+      "progress": 0.7198635874658206,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22420.70000000007,
+    "rafTimestamp": 22420,
+    "nodes": [
+     [
+      0,
+      39
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      40
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 333.26300000003073,
+      "progress": 0.7680291804140291,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 333.26300000003073,
+      "progress": 0.7680291804140291,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22437.100000000093,
+    "rafTimestamp": 22436.8,
+    "nodes": [
+     [
+      0,
+      41
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      42
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 350.0630000000307,
+      "progress": 0.8127637312645356,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 350.0630000000307,
+      "progress": 0.8127637312645356,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22453.900000000023,
+    "rafTimestamp": 22453.4,
+    "nodes": [
+     [
+      0,
+      43
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      44
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 366.6630000000275,
+      "progress": 0.8525803799653281,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 366.6630000000275,
+      "progress": 0.8525803799653281,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22470.400000000023,
+    "rafTimestamp": 22470.1,
+    "nodes": [
+     [
+      0,
+      43
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      45
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 383.3630000000277,
+      "progress": 0.8879490269389831,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 383.3630000000277,
+      "progress": 0.8879490269389831,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22487.900000000023,
+    "rafTimestamp": 22486.7,
+    "nodes": [
+     [
+      0,
+      46
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      47
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 399.96300000002805,
+      "progress": 0.9182779862297131,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 399.96300000002805,
+      "progress": 0.9182779862297131,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22504,
+    "rafTimestamp": 22503.4,
+    "nodes": [
+     [
+      0,
+      48
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      49
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 416.6630000000282,
+      "progress": 0.9438641057498359,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 416.6630000000282,
+      "progress": 0.9438641057498359,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22521,
+    "rafTimestamp": 22520,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      51
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 433.26300000002857,
+      "progress": 0.9644132054425568,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 433.26300000002857,
+      "progress": 0.9644132054425568,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22537.400000000023,
+    "rafTimestamp": 22536.7,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      52
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 449.9630000000287,
+      "progress": 0.9802477687607394,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 449.9630000000287,
+      "progress": 0.9802477687607394,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22554.20000000007,
+    "rafTimestamp": 22553.4,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      53
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 466.6630000000289,
+      "progress": 0.9913508743953279,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 466.6630000000289,
+      "progress": 0.9913508743953279,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22573.5,
+    "rafTimestamp": 22570,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      54
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 483.2630000000293,
+      "progress": 0.9978507642656405,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 483.2630000000293,
+      "progress": 0.9978507642656405,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22587.70000000007,
+    "rafTimestamp": 22586.7,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": [
+     {
+      "name": "background-color",
+      "target": "#_R_60canpfknqspfivb_",
+      "time": 499.96300000002947,
+      "progress": 0.9999999896519609,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "backgroundColor": "rgb(37, 38, 68)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "backgroundColor": "rgb(47, 46, 82)"
+       }
+      ]
+     },
+     {
+      "name": "opacity",
+      "target": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+      "time": 499.96300000002947,
+      "progress": 0.9999999896519609,
+      "delay": 0,
+      "duration": 500,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "opacity": "0.8"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "opacity": "1"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 22605,
+    "rafTimestamp": 22603.4,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22622.70000000007,
+    "rafTimestamp": 22620,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22638,
+    "rafTimestamp": 22636.7,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22654.100000000093,
+    "rafTimestamp": 22653.4,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22670.5,
+    "rafTimestamp": 22670,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22687.100000000093,
+    "rafTimestamp": 22686.7,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22703.70000000007,
+    "rafTimestamp": 22703.4,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22720.300000000047,
+    "rafTimestamp": 22720.1,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 22737.100000000093,
+    "rafTimestamp": 22736.7,
+    "nodes": [
+     [
+      0,
+      50
+     ],
+     [
+      1,
+      1
+     ],
+     [
+      2,
+      55
+     ],
+     [
+      3,
+      3
+     ],
+     [
+      4,
+      4
+     ],
+     [
+      5,
+      5
+     ]
+    ],
+    "animations": []
+   }
+  ],
+  "nodes": {
+   "0": {
+    "selector": "#_R_60canpfknqspfivb_",
+    "tag": "button",
+    "label": "Open download dialog - Jason and Lucia 14 - 1 size",
+    "src": null
+   },
+   "1": {
+    "selector": "#_R_60canpfknqspfivb_>div:nth-of-type(1)",
+    "tag": "div",
+    "label": null,
+    "src": null
+   },
+   "2": {
+    "selector": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+    "tag": "img",
+    "label": null,
+    "src": "https://www.rockstargames.com/VI/_next/static/media/Jason_and_Lucia_14.10e7v.06pcm_t.jpg?akim=1&imdensity=1&imwidth=360"
+   },
+   "3": {
+    "selector": "#_R_60canpfknqspfivb_>div:nth-of-type(2)",
+    "tag": "div",
+    "label": null,
+    "src": null
+   },
+   "4": {
+    "selector": "#_R_60canpfknqspfivb_>div:nth-of-type(2)>h5:nth-of-type(1)",
+    "tag": "h5",
+    "label": null,
+    "src": null
+   },
+   "5": {
+    "selector": "#_R_60canpfknqspfivb_>div:nth-of-type(2)>p:nth-of-type(1)",
+    "tag": "p",
+    "label": null,
+    "src": null
+   }
+  },
+  "styles": [
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(37, 38, 68)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.8,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(229, 221, 255)",
+    "borderColor": "rgb(229, 221, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(217, 209, 246)",
+    "borderColor": "rgb(217, 209, 246)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.800426,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.801733,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.803939,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.807101,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(38, 38, 69)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.811207,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(38, 39, 69)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.816353,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(38, 39, 70)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.82242,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.82945,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(39, 39, 71)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.83746,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(39, 40, 71)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.846353,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(40, 40, 72)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.856043,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(40, 41, 73)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.866353,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(41, 41, 73)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.877267,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(41, 42, 74)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.888559,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(42, 42, 75)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.899974,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(43, 42, 76)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.911459,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(43, 43, 77)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.92275,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(44, 43, 77)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.9336,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(44, 44, 78)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.943973,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(45, 44, 79)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.953606,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(45, 45, 79)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.962553,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(46, 45, 80)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.970516,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.97759,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(46, 45, 81)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.983656,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(46, 46, 81)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.988773,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgb(47, 46, 82)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.992883,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.99605,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.99827,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 0.99957,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgba(0, 0, 0, 0)",
+    "borderColor": "rgba(0, 0, 0, 0)"
+   }
+  ],
+  "eventType": "pointerover",
+  "eventTarget": "#_R_60canpfknqspfivb_>div:nth-of-type(1)>img:nth-of-type(1)",
+  "cancel": true
+ },
+ "filmstrip": {}
+}

@@ -1,0 +1,858 @@
+{
+  "scope": "168 capturas com viewport controlado da Fase 1. O nome e a largura são conservados ao parear estados. As capturas suplementares sem largura controlada pertencem à verificação no navegador integrado.",
+  "referenceRoot": "../../reference/",
+  "previewRoot": "../",
+  "referenceCount": 168,
+  "pairedCount": 42,
+  "outOfScopeCount": 126,
+  "albumOnly": [
+    "management/1440-open.jpg",
+    "management/1440-rest.jpg",
+    "management/1440-selection.jpg",
+    "management/390-open.jpg",
+    "management/390-rest.jpg",
+    "management/390-selection.jpg"
+  ],
+  "captures": [
+    {
+      "reference": "home/home-1440-artwork-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-1440-artwork-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-1440-artwork-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-1440-editions-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-editions-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-editions-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-editions-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-editions-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-editions-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-1440-explore-end.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-1440-explore-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-1440-explore-start.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-1440-extended-look-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-1440-extended-look-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-1440-extended-look-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-1440-footer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-1440-footer-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-1440-footer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-1440-gallery-end.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-gallery-end.jpg"
+    },
+    {
+      "reference": "home/home-1440-gallery-middle.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-gallery-middle.jpg"
+    },
+    {
+      "reference": "home/home-1440-gallery-start.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-gallery-start.jpg"
+    },
+    {
+      "reference": "home/home-1440-hero-end.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-hero-end.jpg"
+    },
+    {
+      "reference": "home/home-1440-hero-middle.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-hero-middle.jpg"
+    },
+    {
+      "reference": "home/home-1440-hero-start.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-hero-start.jpg"
+    },
+    {
+      "reference": "home/home-1440-introduction-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-introduction-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-introduction-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-introduction-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-introduction-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-introduction-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-1440-launch-trailer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-1440-launch-trailer-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-1440-launch-trailer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-1440-merchandise-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-1440-merchandise-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-1440-merchandise-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-1440-music-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-1440-music-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-1440-music-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-1440-nav-hover.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-nav-hover.jpg"
+    },
+    {
+      "reference": "home/home-1440-nav-link-hover.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-nav-link-hover.jpg"
+    },
+    {
+      "reference": "home/home-1440-nav-open.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-nav-open.jpg"
+    },
+    {
+      "reference": "home/home-1440-news-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-1440-news-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-1440-news-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-1440-places-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-1440-places-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-1440-places-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-1440-shop-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-1440-shop-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-1440-shop-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-1440-top.jpg",
+      "status": "paired",
+      "preview": "home/home-1440-top.jpg"
+    },
+    {
+      "reference": "home/home-1440-trailers-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-trailers-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-trailers-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-trailers-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-trailers-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-trailers-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-1440-ultimate-edition-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-1440-ultimate-edition-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-1440-ultimate-edition-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-1440-vintage-pack-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "home/home-1440-vintage-pack-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "home/home-1440-vintage-pack-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "home/home-390-artwork-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-390-artwork-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-390-artwork-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção usa um mosaico e pastas de fotografias; a seção de arte promocional é específica da referência."
+    },
+    {
+      "reference": "home/home-390-editions-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-editions-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-editions-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-editions-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-editions-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-editions-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta e as quatro pastas substituem a apresentação promocional das edições do jogo."
+    },
+    {
+      "reference": "home/home-390-explore-end.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-390-explore-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-390-explore-start.jpg",
+      "status": "out-of-scope",
+      "reason": "As quatro pastas do álbum substituem as seções promocionais de exploração de Leonida."
+    },
+    {
+      "reference": "home/home-390-extended-look-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-390-extended-look-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-390-extended-look-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O vídeo promocional é substituído pela capa curta e lista de pastas."
+    },
+    {
+      "reference": "home/home-390-footer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-390-footer-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-390-footer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O álbum encerra a página com a lista de pastas; o rodapé corporativo da Rockstar não integra o escopo da capa."
+    },
+    {
+      "reference": "home/home-390-gallery-end.jpg",
+      "status": "paired",
+      "preview": "home/home-390-gallery-end.jpg"
+    },
+    {
+      "reference": "home/home-390-gallery-middle.jpg",
+      "status": "paired",
+      "preview": "home/home-390-gallery-middle.jpg"
+    },
+    {
+      "reference": "home/home-390-gallery-start.jpg",
+      "status": "paired",
+      "preview": "home/home-390-gallery-start.jpg"
+    },
+    {
+      "reference": "home/home-390-hero-end.jpg",
+      "status": "paired",
+      "preview": "home/home-390-hero-end.jpg"
+    },
+    {
+      "reference": "home/home-390-hero-middle.jpg",
+      "status": "paired",
+      "preview": "home/home-390-hero-middle.jpg"
+    },
+    {
+      "reference": "home/home-390-hero-start.jpg",
+      "status": "paired",
+      "preview": "home/home-390-hero-start.jpg"
+    },
+    {
+      "reference": "home/home-390-introduction-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-introduction-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-introduction-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-introduction-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-introduction-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-introduction-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O texto editorial e suas cenas ilustradas são substituídos pela capa curta da coleção."
+    },
+    {
+      "reference": "home/home-390-launch-trailer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-390-launch-trailer-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-390-launch-trailer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta da coleção substitui a apresentação do trailer de lançamento."
+    },
+    {
+      "reference": "home/home-390-merchandise-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-390-merchandise-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-390-merchandise-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A venda de produtos pertence à loja oficial e fica fora das telas do álbum."
+    },
+    {
+      "reference": "home/home-390-music-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-390-music-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-390-music-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A coleção de fotografias tem quatro pastas iniciais; a promoção de música pertence ao site oficial."
+    },
+    {
+      "reference": "home/home-390-nav-hover.jpg",
+      "status": "paired",
+      "preview": "home/home-390-nav-hover.jpg"
+    },
+    {
+      "reference": "home/home-390-nav-link-hover.jpg",
+      "status": "paired",
+      "preview": "home/home-390-nav-link-hover.jpg"
+    },
+    {
+      "reference": "home/home-390-nav-open.jpg",
+      "status": "paired",
+      "preview": "home/home-390-nav-open.jpg"
+    },
+    {
+      "reference": "home/home-390-news-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-390-news-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-390-news-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A capa curta do álbum termina nas pastas, sem seção de notícias da Rockstar."
+    },
+    {
+      "reference": "home/home-390-places-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-390-places-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-390-places-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A navegação entre pastas substitui a apresentação de locais do jogo."
+    },
+    {
+      "reference": "home/home-390-shop-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-390-shop-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-390-shop-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A loja e seus produtos são conteúdo da campanha promocional."
+    },
+    {
+      "reference": "home/home-390-top.jpg",
+      "status": "paired",
+      "preview": "home/home-390-top.jpg"
+    },
+    {
+      "reference": "home/home-390-trailers-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-trailers-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-trailers-scene-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-trailers-scene-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-trailers-scene-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-trailers-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Os destaques de trailers e as cenas fixas de vídeo pertencem à campanha comercial do jogo."
+    },
+    {
+      "reference": "home/home-390-ultimate-edition-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-390-ultimate-edition-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-390-ultimate-edition-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A edição Ultimate é conteúdo de venda do jogo."
+    },
+    {
+      "reference": "home/home-390-vintage-pack-end.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "home/home-390-vintage-pack-middle.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "home/home-390-vintage-pack-start.jpg",
+      "status": "out-of-scope",
+      "reason": "O pacote Vintage é conteúdo promocional da Rockstar."
+    },
+    {
+      "reference": "gallery/1440-footer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/1440-footer-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/1440-footer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/1440-hover-card.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-hover-card.jpg"
+    },
+    {
+      "reference": "gallery/1440-hover-nav.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-hover-nav.jpg"
+    },
+    {
+      "reference": "gallery/1440-main-group-end.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-main-group-end.jpg"
+    },
+    {
+      "reference": "gallery/1440-main-group-mid.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-main-group-mid.jpg"
+    },
+    {
+      "reference": "gallery/1440-main-group-start.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-main-group-start.jpg"
+    },
+    {
+      "reference": "gallery/1440-top.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-top.jpg"
+    },
+    {
+      "reference": "gallery/1440-ultimate-group-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/1440-ultimate-group-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/1440-ultimate-group-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/1440-viewer-enter-mid.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-viewer-enter-mid.jpg"
+    },
+    {
+      "reference": "gallery/1440-viewer-enter-start.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-viewer-enter-start.jpg"
+    },
+    {
+      "reference": "gallery/1440-viewer-next-loading.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-viewer-next-loading.jpg"
+    },
+    {
+      "reference": "gallery/1440-viewer-next.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-viewer-next.jpg"
+    },
+    {
+      "reference": "gallery/1440-viewer-open.jpg",
+      "status": "paired",
+      "preview": "gallery/1440-viewer-open.jpg"
+    },
+    {
+      "reference": "gallery/1440-vintage-group-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/1440-vintage-group-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/1440-vintage-group-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-footer-end.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/390-footer-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/390-footer-start.jpg",
+      "status": "out-of-scope",
+      "reason": "A tela da pasta termina na grade do álbum. O rodapé corporativo do catálogo oficial é específico da Rockstar."
+    },
+    {
+      "reference": "gallery/390-hover-card.jpg",
+      "status": "paired",
+      "preview": "gallery/390-hover-card.jpg"
+    },
+    {
+      "reference": "gallery/390-hover-nav.jpg",
+      "status": "paired",
+      "preview": "gallery/390-hover-nav.jpg"
+    },
+    {
+      "reference": "gallery/390-main-group-end.jpg",
+      "status": "paired",
+      "preview": "gallery/390-main-group-end.jpg"
+    },
+    {
+      "reference": "gallery/390-main-group-mid.jpg",
+      "status": "paired",
+      "preview": "gallery/390-main-group-mid.jpg"
+    },
+    {
+      "reference": "gallery/390-main-group-start.jpg",
+      "status": "paired",
+      "preview": "gallery/390-main-group-start.jpg"
+    },
+    {
+      "reference": "gallery/390-top.jpg",
+      "status": "paired",
+      "preview": "gallery/390-top.jpg"
+    },
+    {
+      "reference": "gallery/390-ultimate-group-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-ultimate-group-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-ultimate-group-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Ultimate pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-viewer-enter-mid.jpg",
+      "status": "paired",
+      "preview": "gallery/390-viewer-enter-mid.jpg"
+    },
+    {
+      "reference": "gallery/390-viewer-enter-start.jpg",
+      "status": "paired",
+      "preview": "gallery/390-viewer-enter-start.jpg"
+    },
+    {
+      "reference": "gallery/390-viewer-next-loading.jpg",
+      "status": "paired",
+      "preview": "gallery/390-viewer-next-loading.jpg"
+    },
+    {
+      "reference": "gallery/390-viewer-next.jpg",
+      "status": "paired",
+      "preview": "gallery/390-viewer-next.jpg"
+    },
+    {
+      "reference": "gallery/390-viewer-open.jpg",
+      "status": "paired",
+      "preview": "gallery/390-viewer-open.jpg"
+    },
+    {
+      "reference": "gallery/390-vintage-group-end.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-vintage-group-mid.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    },
+    {
+      "reference": "gallery/390-vintage-group-start.jpg",
+      "status": "out-of-scope",
+      "reason": "Cada URL de pasta exibe uma coleção; o agrupamento Vintage pertence ao catálogo comercial original."
+    }
+  ]
+}

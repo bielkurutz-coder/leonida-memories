@@ -1,0 +1,771 @@
+{
+ "format": "Frame node pairs refer to nodes and styles by index. Page performance clock uses milliseconds. Animation fields originate from WAAPI.",
+ "sampling": {
+  "phase": "hover-nav",
+  "start": 21272.20000000007,
+  "origin": 1796817794939.7,
+  "event": 21320.900000000023,
+  "frames": [
+   {
+    "time": 21287.5,
+    "rafTimestamp": 21286.8,
+    "nodes": [
+     [
+      0,
+      0
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 16.70000000000016,
+      "progress": 0.013660152900601403,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21304.20000000007,
+    "rafTimestamp": 21303.4,
+    "nodes": [
+     [
+      0,
+      0
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 33.30000000000055,
+      "progress": 0.056015545520703355,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21324.400000000023,
+    "rafTimestamp": 21320.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 50.00000000000071,
+      "progress": 0.12916193104729176,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21337.300000000047,
+    "rafTimestamp": 21336.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 66.70000000000087,
+      "progress": 0.2320070623783212,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21354.600000000093,
+    "rafTimestamp": 21353.5,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 83.40000000000103,
+      "progress": 0.3593714902880098,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21371.100000000093,
+    "rafTimestamp": 21370.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 100.00000000000142,
+      "progress": 0.5000000000000123,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21387.20000000007,
+    "rafTimestamp": 21386.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 116.60000000000181,
+      "progress": 0.6406285097120136,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21403.800000000047,
+    "rafTimestamp": 21403.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 133.30000000000197,
+      "progress": 0.7679929376216985,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21420.400000000023,
+    "rafTimestamp": 21420.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 150.00000000000213,
+      "progress": 0.8708380689527233,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21437,
+    "rafTimestamp": 21436.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 166.7000000000023,
+      "progress": 0.9439844544793065,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21453.70000000007,
+    "rafTimestamp": 21453.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": [
+     {
+      "name": "color",
+      "target": "nav:nth-of-type(1)>div:nth-of-type(1)>button:nth-of-type(1)",
+      "time": 183.29999999999913,
+      "progress": 0.9863398470993975,
+      "delay": 0,
+      "duration": 200,
+      "easing": "ease-in-out",
+      "iterations": 1,
+      "state": "running",
+      "frames": [
+       {
+        "offset": 0,
+        "easing": "linear",
+        "color": "rgb(255, 249, 203)"
+       },
+       {
+        "offset": 1,
+        "easing": "linear",
+        "color": "rgb(255, 255, 255)"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "time": 21470.5,
+    "rafTimestamp": 21470.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21487,
+    "rafTimestamp": 21486.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21503.600000000093,
+    "rafTimestamp": 21503.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21520.20000000007,
+    "rafTimestamp": 21520.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21536.900000000023,
+    "rafTimestamp": 21536.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21553.600000000093,
+    "rafTimestamp": 21553.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21570.300000000047,
+    "rafTimestamp": 21570.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21587,
+    "rafTimestamp": 21586.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21603.600000000093,
+    "rafTimestamp": 21603.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21620.400000000023,
+    "rafTimestamp": 21620,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21637.100000000093,
+    "rafTimestamp": 21636.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21653.70000000007,
+    "rafTimestamp": 21653.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21670.300000000047,
+    "rafTimestamp": 21670.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21687.100000000093,
+    "rafTimestamp": 21686.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21703.70000000007,
+    "rafTimestamp": 21703.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21720.400000000023,
+    "rafTimestamp": 21720.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21737.100000000093,
+    "rafTimestamp": 21736.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21753.70000000007,
+    "rafTimestamp": 21753.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21770.300000000047,
+    "rafTimestamp": 21770.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21786.900000000023,
+    "rafTimestamp": 21786.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21803.600000000093,
+    "rafTimestamp": 21803.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21820.300000000047,
+    "rafTimestamp": 21820.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21837,
+    "rafTimestamp": 21836.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21853.600000000093,
+    "rafTimestamp": 21853.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21870.400000000023,
+    "rafTimestamp": 21870.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21887,
+    "rafTimestamp": 21886.7,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21903.600000000093,
+    "rafTimestamp": 21903.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21920.20000000007,
+    "rafTimestamp": 21920,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21936.900000000023,
+    "rafTimestamp": 21936.8,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21953.800000000047,
+    "rafTimestamp": 21953.4,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   },
+   {
+    "time": 21972.20000000007,
+    "rafTimestamp": 21970.1,
+    "nodes": [
+     [
+      0,
+      1
+     ]
+    ],
+    "animations": []
+   }
+  ],
+  "nodes": {
+   "0": {
+    "selector": "nav:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(2)",
+    "tag": "a",
+    "label": null,
+    "src": null
+   }
+  },
+  "styles": [
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "borderColor": "rgb(255, 255, 255)"
+   },
+   {
+    "transform": "none",
+    "opacity": 1,
+    "filter": "none",
+    "scale": "none",
+    "translate": "none",
+    "background": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 249, 203)",
+    "borderColor": "rgb(255, 249, 203)"
+   }
+  ],
+  "eventType": "pointerover",
+  "eventTarget": "nav:nth-of-type(2)>div:nth-of-type(1)>div:nth-of-type(1)>div:nth-of-type(1)>a:nth-of-type(2)",
+  "cancel": true
+ },
+ "filmstrip": {}
+}

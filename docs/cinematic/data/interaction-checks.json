@@ -1,0 +1,179 @@
+{
+  "scope": "In-memory cinematic design preview",
+  "browser": "Chromium 144.0.7559.96",
+  "assetDelivery": "Playwright routed the local Vite production output directly to Chromium; assets were snapshotted before both test runs.",
+  "assetSha256": {
+    "assets/index-CGCCopak.css": "7321e0419a1e3f604d527f32d0b70130086a73c22ea689af83b2179054282b36",
+    "assets/index-CL6sLV47.js": "d26d178bfa3b5aaf5d37658e4e17ee63eb739670fa6e4d44cda06e87b17c6da7",
+    "index.html": "79ab2369e05628f1a52e35f038df0e899d57ef333af34b716c73e146d7ca918c"
+  },
+  "checked": 26,
+  "passed": 26,
+  "ok": true,
+  "results": [
+    {
+      "browser": "144.0.7559.96",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": [
+        {
+          "name": "Native forward and reverse scrolling through the cover; folders below the fold",
+          "passed": true,
+          "measurements": {
+            "input": "mouse wheel",
+            "forwardProgress": 0.1975,
+            "reverseProgress": 0.0864,
+            "forwardY": 320,
+            "reverseY": 140,
+            "fullBleedPhoto": {
+              "x": 0,
+              "y": 0,
+              "width": 1440,
+              "height": 900,
+              "progress": 0.6302
+            }
+          }
+        },
+        {
+          "name": "Chevron, history restoration of the folder list and home from the album mark",
+          "passed": true,
+          "measurements": {
+            "listBeforeOpenY": 2205,
+            "listAfterBrowserBackY": 2205,
+            "homeAfterBrandY": 0
+          }
+        },
+        {
+          "name": "Chevron via Tab/Enter and native keyboard scrolling",
+          "passed": true
+        },
+        {
+          "name": "Reduced-motion cover, instant skip and keyboard focus",
+          "passed": true
+        },
+        {
+          "name": "Folder navigation and reachability in guest mode, photo sorting",
+          "passed": true
+        },
+        {
+          "name": "Viewer: keyboard arrows, focus, Escape, history and mobile controls",
+          "passed": true
+        },
+        {
+          "name": "Create, rename, cancel deletion and delete an empty folder",
+          "passed": true
+        },
+        {
+          "name": "Select two photos, move, cancel deletion, delete one and transfer folder contents",
+          "passed": true
+        },
+        {
+          "name": "Empty album, last occupied folder protection, reload and four-folder restoration",
+          "passed": true
+        },
+        {
+          "name": "Feature photo, exact download and reimport, move, retained caption and automatic fallback",
+          "passed": true
+        },
+        {
+          "name": "Reduced-motion viewer and keyboard navigation",
+          "passed": true
+        },
+        {
+          "name": "Responsive gallery columns, no overflow and menu keyboard navigation",
+          "passed": true
+        },
+        {
+          "name": "Mixed upload, invalid format and retry",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "failedResponses": []
+    },
+    {
+      "browser": "144.0.7559.96",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "name": "Native forward and reverse scrolling through the cover; folders below the fold",
+          "passed": true,
+          "measurements": {
+            "input": "native touch",
+            "forwardProgress": 0.1797,
+            "reverseProgress": 0.0928,
+            "forwardY": 273,
+            "reverseY": 141,
+            "fullBleedPhoto": {
+              "x": 0,
+              "y": 0,
+              "width": 390,
+              "height": 844,
+              "progress": 0.63
+            }
+          }
+        },
+        {
+          "name": "Chevron, history restoration of the folder list and home from the album mark",
+          "passed": true,
+          "measurements": {
+            "listBeforeOpenY": 2068,
+            "listAfterBrowserBackY": 2068,
+            "homeAfterBrandY": 0
+          }
+        },
+        {
+          "name": "Chevron via Tab/Enter and native keyboard scrolling",
+          "passed": true
+        },
+        {
+          "name": "Reduced-motion cover, instant skip and keyboard focus",
+          "passed": true
+        },
+        {
+          "name": "Folder navigation and reachability in guest mode, photo sorting",
+          "passed": true
+        },
+        {
+          "name": "Viewer: keyboard arrows, focus, Escape, history and mobile controls",
+          "passed": true
+        },
+        {
+          "name": "Create, rename, cancel deletion and delete an empty folder",
+          "passed": true
+        },
+        {
+          "name": "Select two photos, move, cancel deletion, delete one and transfer folder contents",
+          "passed": true
+        },
+        {
+          "name": "Empty album, last occupied folder protection, reload and four-folder restoration",
+          "passed": true
+        },
+        {
+          "name": "Feature photo, exact download and reimport, move, retained caption and automatic fallback",
+          "passed": true
+        },
+        {
+          "name": "Reduced-motion viewer and keyboard navigation",
+          "passed": true
+        },
+        {
+          "name": "Responsive gallery columns, no overflow and menu keyboard navigation",
+          "passed": true
+        },
+        {
+          "name": "Mixed upload, invalid format and retry",
+          "passed": true
+        }
+      ],
+      "errors": [],
+      "failedResponses": []
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "viewport": [
+    390,
+    844
+  ],
+  "chromium": "144.0.7559.96",
+  "build": {
+    "index.html": "228edb7018955eb40d629d933e09cdda47e091eafb2d320e61d5f60a718c416a",
+    "index-CiH_bjtL.js": "27888053e1a7d2dd2e82774fcc8cfa9c38042852e1d51f14e449ecf2ec607f7a",
+    "index-D62a1tVa.css": "095e6fc179eb439a9e51e3c667be5552a96941be8d1cd035371fcb9580abd7e3"
+  },
+  "source": "Production dist/ bytes supplied by Playwright request routing; unmodified browser, CSS, clock and resources. Native touch at 390 and separate mouse for hover.",
+  "captures": [
+    {
+      "file": "home/home-390-hero-start.jpg",
+      "method": "compositor frame",
+      "requestedMs": 5,
+      "actualMs": 54.54,
+      "sha256": "360875328aa773d0050963b3d5a7884e8f0022aa1782cc10352c668594ef9dea"
+    },
+    {
+      "file": "home/home-390-hero-middle.jpg",
+      "method": "compositor frame",
+      "requestedMs": 1160,
+      "actualMs": 1165.95,
+      "sha256": "bd336531a718e354e8636469a693cb5656bdefefe5d1114f6032c489e38c0ce8"
+    },
+    {
+      "file": "home/home-390-hero-end.jpg",
+      "method": "compositor frame",
+      "requestedMs": 3050,
+      "actualMs": 3053.12,
+      "sha256": "312b089bf501c307d53b2e52d30cb9d1ad578487bc34bef27dcb35ce129a243a"
+    },
+    {
+      "file": "home/home-390-top.jpg",
+      "method": "screenshot",
+      "performanceMs": 3596.1999999999534,
+      "y": 0,
+      "coarse": true,
+      "hover": false,
+      "sha256": "6d1e6bf0ca10752e8a2454197eed5449055a80b24092629740121e122f66741d"
+    },
+    {
+      "file": "home/home-390-scroll-000.jpg",
+      "method": "screenshot",
+      "performanceMs": 3660.5999999999767,
+      "y": 0,
+      "coarse": true,
+      "hover": false,
+      "requestedPercent": 0,
+      "observedProgress": 0,
+      "sha256": "6d1e6bf0ca10752e8a2454197eed5449055a80b24092629740121e122f66741d"
+    },
+    {
+      "file": "home/home-390-scroll-025.jpg",
+      "method": "screenshot",
+      "performanceMs": 3781.0999999999767,
+      "y": 112,
+      "coarse": true,
+      "hover": false,
+      "requestedPercent": 25,
+      "observedProgress": 0.2506,
+      "sha256": "5fd2eb431e9bfd3837825792062e4ae41e7437f07aa330f14e0d9b10d6bdce12"
+    },
+    {
+      "file": "home/home-390-scroll-050.jpg",
+      "method": "screenshot",
+      "performanceMs": 3893.9000000000233,
+      "y": 224,
+      "coarse": true,
+      "hover": false,
+      "requestedPercent": 50,
+      "observedProgress": 0.5011,
+      "sha256": "dfe38c18f58c09d5365c48d865b7c63c3a3b39e5e4a03b81c765188d104cd1a1"
+    },
+    {
+      "file": "home/home-390-scroll-075.jpg",
+      "method": "screenshot",
+      "performanceMs": 4012.1999999999534,
+      "y": 335,
+      "coarse": true,
+      "hover": false,
+      "requestedPercent": 75,
+      "observedProgress": 0.7494,
+      "sha256": "dc9f4603609cf50904b9a252b015ebf02bdb41c6d6eecd6f9ee998c2f022a294"
+    },
+    {
+      "file": "home/home-390-scroll-100.jpg",
+      "method": "screenshot",
+      "performanceMs": 4130.5,
+      "y": 447,
+      "coarse": true,
+      "hover": false,
+      "requestedPercent": 100,
+      "observedProgress": 1,
+      "sha256": "35225f4497b5dc51b04981eb99ffa5a62d5793d431f3402bb087831727891f39"
+    },
+    {
+      "file": "home/home-390-folders.jpg",
+      "method": "screenshot",
+      "performanceMs": 4374.199999999953,
+      "y": 751,
+      "coarse": true,
+      "hover": false,
+      "sha256": "7d2f9652dd314b48ffd9c65f00e01b22c19534b4810b813e11479794d72e7087"
+    },
+    {
+      "file": "home/home-390-nav-hover.jpg",
+      "method": "screenshot",
+      "performanceMs": 4640.79999999993,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "702294b91c2f0af28a234dca04212f53d440ebf57f45a7d1ea47776f6af8dd18"
+    },
+    {
+      "file": "home/home-390-nav-open.jpg",
+      "method": "screenshot",
+      "performanceMs": 10043.79999999993,
+      "y": 0,
+      "coarse": true,
+      "hover": false,
+      "sha256": "ac0d48aa9f7421d51bd31110c786068d7442b4b9ffc584e1ffa4a73ccf08092d"
+    },
+    {
+      "file": "home/home-390-nav-link-hover.jpg",
+      "method": "screenshot",
+      "performanceMs": 6021,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "227032471e0a6e7a3ab7a2429957cab7d5e5aed402d7063ac22e0c8b9a9e903f"
+    }
+  ],
+  "errors": [],
+  "failedResources": []
+}

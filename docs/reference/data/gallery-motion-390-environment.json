@@ -1,0 +1,38 @@
+{
+ "viewport": [
+  390,
+  844,
+  1
+ ],
+ "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/144.0.7559.96 Safari/537.36",
+ "fonts": "loaded",
+ "coarse": true,
+ "hover": false,
+ "documentHeight": 60506,
+ "groups": [
+  {
+   "name": "main-group",
+   "y": 124.796875,
+   "height": 40595,
+   "photoCount": 138
+  },
+  {
+   "name": "ultimate-group",
+   "y": 40797.875,
+   "height": 15054,
+   "photoCount": 51
+  },
+  {
+   "name": "vintage-group",
+   "y": 55929.75,
+   "height": 3709,
+   "photoCount": 12
+  },
+  {
+   "name": "footer",
+   "y": 59716.3125,
+   "height": 711,
+   "photoCount": 0
+  }
+ ]
+}

@@ -1,0 +1,245 @@
+{
+  "viewport": [
+    1440,
+    900
+  ],
+  "chromium": "144.0.7559.96",
+  "build": {
+    "index.html": "79ab2369e05628f1a52e35f038df0e899d57ef333af34b716c73e146d7ca918c",
+    "index-CL6sLV47.js": "d26d178bfa3b5aaf5d37658e4e17ee63eb739670fa6e4d44cda06e87b17c6da7",
+    "index-CGCCopak.css": "7321e0419a1e3f604d527f32d0b70130086a73c22ea689af83b2179054282b36"
+  },
+  "source": "Production dist/ bytes supplied by Playwright request routing; unmodified browser, CSS, clock and resources. Native touch at 390 and separate mouse for hover.",
+  "captures": [
+    {
+      "file": "home/home-1440-hero-start.jpg",
+      "method": "compositor frame",
+      "requestedMs": 5,
+      "actualMs": 265.45,
+      "sha256": "eaa9f61c142ed79dd675ad7705633044a1d33d123350669bac1d9a6b7f6e0077"
+    },
+    {
+      "file": "home/home-1440-hero-middle.jpg",
+      "method": "compositor frame",
+      "requestedMs": 1810,
+      "actualMs": 1810.85,
+      "sha256": "cea618a1ac34184f443e914382ed741884cc4ce0973351687f67ed72562b84fd"
+    },
+    {
+      "file": "home/home-1440-hero-end.jpg",
+      "method": "compositor frame",
+      "requestedMs": 3750,
+      "actualMs": 3747.27,
+      "sha256": "390334ce718ac45155548ec85933a7a2584fbff5e11b88cc0f8ad99f212cb189"
+    },
+    {
+      "file": "home/home-1440-top.jpg",
+      "method": "screenshot",
+      "performanceMs": 4810.399999999907,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "554d6f4ea7c0bc9343953b743e6a93a22df3d480c82dd35e72975759afc0c9a7"
+    },
+    {
+      "file": "home/home-1440-scroll-000.jpg",
+      "method": "screenshot",
+      "performanceMs": 4941.699999999953,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 0,
+      "observedProgress": 0,
+      "sha256": "554d6f4ea7c0bc9343953b743e6a93a22df3d480c82dd35e72975759afc0c9a7"
+    },
+    {
+      "file": "home/home-1440-scroll-025.jpg",
+      "method": "screenshot",
+      "performanceMs": 5261.199999999953,
+      "y": 405,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 25,
+      "observedProgress": 0.25,
+      "sha256": "0fbcf6d8d92b3047f7b83b3fdeaf69e9a3ba8ecb70c303a030702a632f72dc7d"
+    },
+    {
+      "file": "home/home-1440-scroll-050.jpg",
+      "method": "screenshot",
+      "performanceMs": 5868.699999999953,
+      "y": 810,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 50,
+      "observedProgress": 0.5,
+      "sha256": "d473c7f6ab5f6165891fc8274574f878c578201f03ca62f1f8a8be06b15ebee6"
+    },
+    {
+      "file": "home/home-1440-scroll-065.jpg",
+      "method": "screenshot",
+      "performanceMs": 6309,
+      "y": 1053,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 65,
+      "observedProgress": 0.65,
+      "sha256": "d473c7f6ab5f6165891fc8274574f878c578201f03ca62f1f8a8be06b15ebee6"
+    },
+    {
+      "file": "home/home-1440-scroll-075.jpg",
+      "method": "screenshot",
+      "performanceMs": 6629.5,
+      "y": 1215,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 75,
+      "observedProgress": 0.75,
+      "sha256": "d473c7f6ab5f6165891fc8274574f878c578201f03ca62f1f8a8be06b15ebee6"
+    },
+    {
+      "file": "home/home-1440-scroll-100.jpg",
+      "method": "screenshot",
+      "performanceMs": 7001.699999999953,
+      "y": 1620,
+      "coarse": false,
+      "hover": true,
+      "requestedPercent": 100,
+      "observedProgress": 1,
+      "sha256": "778292d6e9f17e29365dee332a21dc3f05930aaaed942c4cfebbc043ace71275"
+    },
+    {
+      "file": "home/home-1440-introduction-scene-middle.jpg",
+      "method": "same capture as the 65% scroll position",
+      "reference": "home/home-1440-introduction-scene-middle.jpg",
+      "sha256": "d473c7f6ab5f6165891fc8274574f878c578201f03ca62f1f8a8be06b15ebee6"
+    },
+    {
+      "file": "home/home-1440-folders.jpg",
+      "method": "screenshot",
+      "performanceMs": 7392.199999999953,
+      "y": 2205,
+      "coarse": false,
+      "hover": true,
+      "sha256": "c81ce643c307ba6b61174a5abf344b5e6c358dbbf3010242bb5f683ad17eba08"
+    },
+    {
+      "file": "home/home-1440-nav-hover.jpg",
+      "method": "screenshot",
+      "performanceMs": 9159.699999999953,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "270908efd67aa68d13ecc6f948cbd58b30b7ca5f95df48a2d19ad1c54b65ec94"
+    },
+    {
+      "file": "home/home-1440-nav-open.jpg",
+      "method": "screenshot",
+      "performanceMs": 9825.699999999953,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "533ee4b4cd3c80993cc7b1726a1db6066eb34ea57eed6d8c4a8345989fcb589d"
+    },
+    {
+      "file": "home/home-1440-nav-link-hover.jpg",
+      "method": "screenshot",
+      "performanceMs": 10263.600000000093,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "d23bfe12f0363bb9c180eb0cc1c28b10b52d61ad45f87f02130f58d79c7b0de5"
+    },
+    {
+      "file": "gallery/1440-top.jpg",
+      "method": "screenshot",
+      "performanceMs": 458.60000000009313,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "f3aed34cf77e1dc7779074c3a0001bd03d3ae5a1a92d0ab323001d64a817c469"
+    },
+    {
+      "file": "gallery/1440-hover-card.jpg",
+      "method": "screenshot",
+      "performanceMs": 1489.1999999999534,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "7403fb242ad084d00b8ee518de21dde553689312b09f7d191d95578d2207fde5"
+    },
+    {
+      "file": "gallery/1440-hover-nav.jpg",
+      "method": "screenshot",
+      "performanceMs": 1976.8000000000466,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "pointer": "mouse",
+      "sha256": "94539c2b91ad68483b4e7e1821f0887eef190988992ab402210e18a22511bdfc"
+    },
+    {
+      "file": "gallery/1440-viewer-enter-start.jpg",
+      "method": "compositor frame",
+      "requestedMs": 90,
+      "actualMs": 82.64,
+      "sha256": "4134fb10af961f2a149edf5c19bdd9df386458e9df1441ddaf94c0107f5672d1"
+    },
+    {
+      "file": "gallery/1440-viewer-enter-mid.jpg",
+      "method": "compositor frame",
+      "requestedMs": 358,
+      "actualMs": 362.87,
+      "sha256": "8f044a67d611ec4d71255e695847ee49ac2b22eb379ff1b33e3e297388d8c5f8"
+    },
+    {
+      "file": "gallery/1440-viewer-open.jpg",
+      "method": "screenshot",
+      "performanceMs": 3126.899999999907,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "c4bdbbea5fa13dac22974338528e4b058717f404b69051e211353a3cb7ad5ab3"
+    },
+    {
+      "file": "gallery/1440-viewer-next.jpg",
+      "method": "screenshot",
+      "performanceMs": 3792.3000000000466,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "83a8cf0742f0d0ace1c0aec816ee0fd0ee857abe0cd2e88ef510f8271dc82b5c"
+    },
+    {
+      "file": "management/1440-rest.jpg",
+      "method": "screenshot",
+      "performanceMs": 143.5,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "053a9ed6a66f1b6ff936c9422fc08e0aa8a676981895abbad14b1d5c63af0e5d"
+    },
+    {
+      "file": "management/1440-open.jpg",
+      "method": "screenshot",
+      "performanceMs": 481.5,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "82ccb749e89a9db454326fe5ff5ea65dec3e183bdb83ec9ed1c9bb1314be88e8"
+    },
+    {
+      "file": "management/1440-selection.jpg",
+      "method": "screenshot",
+      "performanceMs": 809.3000000000466,
+      "y": 0,
+      "coarse": false,
+      "hover": true,
+      "sha256": "9fc00b19019108f71160bd90018f1fbfa9afc4e742650755b703d2b8dd5bf387"
+    }
+  ],
+  "errors": [],
+  "failedResources": []
+}

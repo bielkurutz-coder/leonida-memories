@@ -1,0 +1,530 @@
+{
+  "iteration": "first",
+  "chromium": "144.0.7559.96",
+  "captureEnvironment": "The HTML, JavaScript, CSS, embedded fonts and app assets from the production dist directory were served to a real Chromium tab by Playwright context route fulfillment, without a secondary HTTP server. Same-device interaction tests used independent contexts with native mouse or touch.",
+  "buildFiles": {
+    "index.html": "c3ddb0679c579981d5d8e3bc290e06264e964e8bd10ab2d30eb50b4575adb28a"
+  },
+  "viewportResults": {
+    "1440": {
+      "gridGeometryToleranceCssPx": 0.125,
+      "matchedChecks": 37,
+      "totalChecks": 37,
+      "cardHover": {
+        "before": {
+          "time": 1113.3999999999069,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(37, 38, 68)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "0.8",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        },
+        "after": {
+          "time": 1707.5,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(47, 46, 82)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "1",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        }
+      },
+      "categoryHover": {
+        "before": {
+          "time": 1768.1999999999534,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        },
+        "after": {
+          "time": 2343.0999999999767,
+          "color": "rgb(255, 249, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        }
+      },
+      "coverAndFolderList": {
+        "sectionTop": 632.875,
+        "firstCardTop": 692.703125,
+        "maxY": 97
+      },
+      "viewerControls": [
+        {
+          "label": "Fechar visualizador",
+          "official": [
+            1360.8125,
+            36,
+            43.1875,
+            43.1875
+          ],
+          "preview": [
+            1360,
+            36,
+            44,
+            44
+          ],
+          "delta": [
+            -0.812,
+            0,
+            0.812,
+            0.812
+          ],
+          "backgroundOfficial": "rgb(47, 46, 82)",
+          "backgroundPreview": "rgb(48, 45, 80)"
+        },
+        {
+          "label": "Foto anterior",
+          "official": [
+            39.59375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "preview": [
+            39.59375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(56, 54, 93)",
+          "backgroundPreview": "rgb(56, 54, 93)"
+        },
+        {
+          "label": "Próxima foto",
+          "official": [
+            98.984375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "preview": [
+            98.984375,
+            813.609375,
+            50.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(56, 54, 93)",
+          "backgroundPreview": "rgb(67, 63, 106)"
+        },
+        {
+          "label": "Baixar original",
+          "official": [
+            1170.015625,
+            813.609375,
+            230.390625,
+            50.390625
+          ],
+          "preview": [
+            1170.015625,
+            813.609375,
+            230.390625,
+            50.390625
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(255, 178, 198)",
+          "backgroundPreview": "rgb(255, 178, 198)"
+        }
+      ],
+      "viewerMotion": {
+        "measuredActiveTimings": [
+          [
+            "viewer-image-open",
+            600,
+            0
+          ],
+          [
+            "viewer-controls-open",
+            600,
+            198
+          ]
+        ],
+        "halfTravelAfterClickMeasuredMs": {
+          "reference": 347.88,
+          "preview": 313.01
+        },
+        "compositorFrames": [
+          {
+            "file": "gallery/1440-viewer-enter-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 86.03,
+            "actualMs": 87.12,
+            "sha256": "d1ebc8ade60594877976b9e88184733b98ede539a9845110641e5fe72fee5d49"
+          },
+          {
+            "file": "gallery/1440-viewer-enter-mid.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 358.23,
+            "actualMs": 359.11,
+            "sha256": "57e2ec0128b2ec8535e99e967b4d616b36ccbaabee01f231cc02aa4041bc4ae3"
+          },
+          {
+            "file": "gallery/1440-viewer-next-loading.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 105.65,
+            "actualMs": 103.4,
+            "sha256": "66824beb5da227a665bc664549cb7192d1a34fd31a515f11183c25c4f85cb18e"
+          },
+          {
+            "file": "home/home-1440-hero-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 12,
+            "actualMs": 10.95,
+            "sha256": "6881f1befa2cec2ed59d98abb3b535f16b3c00246a802f58a6bdbc3fbf935bca"
+          },
+          {
+            "file": "home/home-1440-hero-middle.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 200,
+            "actualMs": 204.49,
+            "sha256": "b5b515a8d895ee28a7ccb75391cf3be84315010d72fcf3cf21c14cf6fb0b27c8"
+          },
+          {
+            "file": "home/home-1440-hero-end.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 1345,
+            "actualMs": 1338.1,
+            "sha256": "6d43df75f4bb41d74fa7a8a4c5e587921cfc6662b3fd81e4b87fd83bf319b9c6"
+          }
+        ]
+      },
+      "viewerBackground": {
+        "official": {
+          "size": [
+            1440,
+            900
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        },
+        "preview": {
+          "size": [
+            1440,
+            900
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "captureCrosswalk": {
+        "equivalent": [
+          "gallery/1440-top.jpg",
+          "gallery/1440-main-group-start.jpg",
+          "gallery/1440-main-group-mid.jpg",
+          "gallery/1440-main-group-end.jpg",
+          "gallery/1440-hover-card.jpg",
+          "gallery/1440-hover-nav.jpg",
+          "gallery/1440-viewer-enter-start.jpg",
+          "gallery/1440-viewer-enter-mid.jpg",
+          "gallery/1440-viewer-open.jpg",
+          "gallery/1440-viewer-next-loading.jpg",
+          "gallery/1440-viewer-next.jpg",
+          "home/home-1440-hero-start.jpg",
+          "home/home-1440-hero-middle.jpg",
+          "home/home-1440-hero-end.jpg",
+          "home/home-1440-top.jpg",
+          "home/home-1440-gallery-start.jpg",
+          "home/home-1440-gallery-middle.jpg",
+          "home/home-1440-gallery-end.jpg",
+          "home/home-1440-nav-hover.jpg",
+          "home/home-1440-nav-open.jpg",
+          "home/home-1440-nav-link-hover.jpg"
+        ],
+        "albumOnly": [
+          "management/1440-rest.jpg",
+          "management/1440-open.jpg",
+          "management/1440-selection.jpg"
+        ]
+      },
+      "pageErrors": [],
+      "horizontalOverflow": 0
+    },
+    "390": {
+      "gridGeometryToleranceCssPx": 0.125,
+      "matchedChecks": 37,
+      "totalChecks": 37,
+      "cardHover": {
+        "before": {
+          "time": 679.0999999999767,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(37, 38, 68)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "0.8",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        },
+        "after": {
+          "time": 1261.5999999999767,
+          "color": "rgb(229, 221, 255)",
+          "background": "rgb(47, 46, 82)",
+          "transition": "background-color 0.5s ease-in-out",
+          "imageOpacity": "1",
+          "imageTransition": "opacity 0.5s ease-in-out"
+        }
+      },
+      "categoryHover": {
+        "before": {
+          "time": 1281.5999999999767,
+          "color": "rgb(255, 255, 255)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        },
+        "after": {
+          "time": 1858.7999999999302,
+          "color": "rgb(255, 249, 203)",
+          "background": "rgba(0, 0, 0, 0)",
+          "transition": "all",
+          "imageOpacity": null,
+          "imageTransition": null
+        }
+      },
+      "coverAndFolderList": {
+        "sectionTop": 429.59375,
+        "firstCardTop": 483.59375,
+        "maxY": 30
+      },
+      "viewerControls": [
+        {
+          "label": "Fechar visualizador",
+          "official": [
+            319.8125,
+            23.390625,
+            46.796875,
+            46.796875
+          ],
+          "preview": [
+            319.8125,
+            23.390625,
+            46.796875,
+            46.796875
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(47, 46, 82)",
+          "backgroundPreview": "rgb(48, 45, 80)"
+        },
+        {
+          "label": "Foto anterior",
+          "official": [
+            0,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "preview": [
+            4.28125,
+            398.6015625,
+            46.796875,
+            46.796875
+          ],
+          "delta": [
+            4.281,
+            3.898,
+            -7.797,
+            -7.797
+          ],
+          "backgroundOfficial": "rgba(0, 0, 0, 0)",
+          "backgroundPreview": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "label": "Próxima foto",
+          "official": [
+            335.40625,
+            394.703125,
+            54.59375,
+            54.59375
+          ],
+          "preview": [
+            338.921875,
+            398.6015625,
+            46.796875,
+            46.796875
+          ],
+          "delta": [
+            3.516,
+            3.898,
+            -7.797,
+            -7.797
+          ],
+          "backgroundOfficial": "rgba(0, 0, 0, 0)",
+          "backgroundPreview": "rgba(0, 0, 0, 0)"
+        },
+        {
+          "label": "Baixar original",
+          "official": [
+            23.390625,
+            773.8125,
+            343.21875,
+            46.796875
+          ],
+          "preview": [
+            23.390625,
+            773.8125,
+            343.21875,
+            46.796875
+          ],
+          "delta": [
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "backgroundOfficial": "rgb(255, 178, 198)",
+          "backgroundPreview": "rgb(255, 178, 198)"
+        }
+      ],
+      "viewerMotion": {
+        "measuredActiveTimings": [
+          [
+            "viewer-image-open",
+            600,
+            0
+          ],
+          [
+            "viewer-controls-open",
+            600,
+            198
+          ]
+        ],
+        "halfTravelAfterClickMeasuredMs": {
+          "reference": 372.57,
+          "preview": 314.23
+        },
+        "compositorFrames": [
+          {
+            "file": "gallery/390-viewer-enter-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 89.92,
+            "actualMs": 105.95,
+            "sha256": "ca148995a693299c60fec72791275be3eeb4a97a9eccaa027c4efc52f72a2409"
+          },
+          {
+            "file": "gallery/390-viewer-enter-mid.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 371.99,
+            "actualMs": 366.17,
+            "sha256": "7d6846a612f9c70f74a1d1d06e10bef7c6ff93f0cad985768e41d374f216de4d"
+          },
+          {
+            "file": "gallery/390-viewer-next-loading.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 27.04,
+            "actualMs": 18.89,
+            "sha256": "6e77fe0d73963ddac9655b84debb2781a954566095b76df4784d69b0df4461b8"
+          },
+          {
+            "file": "home/home-390-hero-start.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 12,
+            "actualMs": 14.2,
+            "sha256": "95a937fd1287170c50dbd4cd120bf7f90d0c2585a18966b9282f68b9e5a4e3ba"
+          },
+          {
+            "file": "home/home-390-hero-middle.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 200,
+            "actualMs": 202.06,
+            "sha256": "3595ea9ca169ef81e8855432b44d3c40b929d6a37a22414877ac413d8293d63c"
+          },
+          {
+            "file": "home/home-390-hero-end.jpg",
+            "source": "Chromium compositor frame",
+            "targetMs": 1345,
+            "actualMs": 1236.06,
+            "sha256": "be5baedfb40a0322d9a00ca88ad64c0210c2b35b632dd0a13ced93778659838b"
+          }
+        ]
+      },
+      "viewerBackground": {
+        "official": {
+          "size": [
+            390,
+            844
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        },
+        "preview": {
+          "size": [
+            390,
+            844
+          ],
+          "upperLeftRGB": [
+            8,
+            8,
+            16
+          ]
+        }
+      },
+      "captureCrosswalk": {
+        "equivalent": [
+          "gallery/390-top.jpg",
+          "gallery/390-main-group-start.jpg",
+          "gallery/390-main-group-mid.jpg",
+          "gallery/390-main-group-end.jpg",
+          "gallery/390-hover-card.jpg",
+          "gallery/390-hover-nav.jpg",
+          "gallery/390-viewer-enter-start.jpg",
+          "gallery/390-viewer-enter-mid.jpg",
+          "gallery/390-viewer-open.jpg",
+          "gallery/390-viewer-next-loading.jpg",
+          "gallery/390-viewer-next.jpg",
+          "home/home-390-hero-start.jpg",
+          "home/home-390-hero-middle.jpg",
+          "home/home-390-hero-end.jpg",
+          "home/home-390-top.jpg",
+          "home/home-390-gallery-start.jpg",
+          "home/home-390-gallery-middle.jpg",
+          "home/home-390-gallery-end.jpg",
+          "home/home-390-nav-hover.jpg",
+          "home/home-390-nav-open.jpg",
+          "home/home-390-nav-link-hover.jpg"
+        ],
+        "albumOnly": [
+          "management/390-rest.jpg",
+          "management/390-open.jpg",
+          "management/390-selection.jpg"
+        ]
+      },
+      "pageErrors": [],
+      "horizontalOverflow": 0
+    }
+  },
+  "bundleNames": [
+    "assets/index-D9ng_vQY.js",
+    "assets/index-B6Wicd3f.css"
+  ]
+}

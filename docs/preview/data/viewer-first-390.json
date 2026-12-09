@@ -1,0 +1,100 @@
+[
+  {
+    "label": "viewer-image",
+    "bounds": [
+      0,
+      312.3125,
+      390,
+      219.375
+    ],
+    "visible": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(229, 221, 255)",
+    "fit": "contain",
+    "opacity": "1"
+  },
+  {
+    "label": "Fechar visualizador",
+    "bounds": [
+      319.8125,
+      23.390625,
+      46.796875,
+      46.796875
+    ],
+    "visible": true,
+    "bg": "rgb(48, 45, 80)",
+    "color": "rgb(173, 181, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Foto anterior",
+    "bounds": [
+      4.28125,
+      398.6015625,
+      46.796875,
+      46.796875
+    ],
+    "visible": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Próxima foto",
+    "bounds": [
+      338.921875,
+      398.6015625,
+      46.796875,
+      46.796875
+    ],
+    "visible": true,
+    "bg": "rgba(0, 0, 0, 0)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Foto anterior",
+    "bounds": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible": false,
+    "bg": "rgb(56, 54, 93)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Próxima foto",
+    "bounds": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "visible": false,
+    "bg": "rgb(56, 54, 93)",
+    "color": "rgb(255, 255, 255)",
+    "fit": "fill",
+    "opacity": "1"
+  },
+  {
+    "label": "Baixar original",
+    "bounds": [
+      23.390625,
+      773.8125,
+      343.21875,
+      46.796875
+    ],
+    "visible": true,
+    "bg": "rgb(255, 178, 198)",
+    "color": "rgb(11, 9, 18)",
+    "fit": "fill",
+    "opacity": "1"
+  }
+]

@@ -1,0 +1,494 @@
+{
+  "resources": [
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/GTAArtDeco_Regular-s.p.0imfurdf3f-dg.woff",
+      "file": "assets/fonts/GTAArtDeco_Regular-s.p.0imfurdf3f-dg.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "ArtDecoRegular"
+      ],
+      "bytes": 59580,
+      "sha256": "497851c4eecc120f1329112cb50057a8445c19d80a308a3a20d271fa60dfbaa3"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/GTAArtDeco_Medium-s.p.0doalxf~3yos..woff",
+      "file": "assets/fonts/GTAArtDeco_Medium-s.p.0doalxf~3yos..woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "ArtDecoMedium"
+      ],
+      "bytes": 61004,
+      "sha256": "f8cf0a8d2d0baa8984280a740b8ca6589e0d245fe93b751acaf188d56a598b7c"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/GTAArtDeco_Bold-s.p.0yn5.wm39fg.l.woff",
+      "file": "assets/fonts/GTAArtDeco_Bold-s.p.0yn5.wm39fg.l.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "ArtDecoBold"
+      ],
+      "bytes": 60568,
+      "sha256": "c81f81f439608e03f041f1c655c9a51e1c0363b6c3f743937f938bbdd68c982a"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/GTAArtDeco_CondensedBold-s.p.0t9aeh4uj8z9q.woff",
+      "file": "assets/fonts/GTAArtDeco_CondensedBold-s.p.0t9aeh4uj8z9q.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "ArtDecoCondensedBold"
+      ],
+      "bytes": 58116,
+      "sha256": "ff0fbae40a08a1ea627c9ee093aea1af5c6bff738fb3f29ade9a1275eebfb212"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/GTAArtDeco_CondensedHeavy-s.p.0ggau.atpfhca.woff",
+      "file": "assets/fonts/GTAArtDeco_CondensedHeavy-s.p.0ggau.atpfhca.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "ArtDecoCondensedHeavy"
+      ],
+      "bytes": 56540,
+      "sha256": "7366660f26fce108b941386b7464049cbf8b4417dba984d504ac958aa7a94427"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_JP_500-s.046_.49l2c-am.woff",
+      "file": "assets/fonts/Noto_Sans_JP_500-s.046_.49l2c-am.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansJpMedium"
+      ],
+      "bytes": 1909052,
+      "sha256": "54938d77db3fefd568c2ee98768a8961b02129699c1afb118ba85aeb4e9aa7dc"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_JP_700-s.07rddsslwswq_.woff",
+      "file": "assets/fonts/Noto_Sans_JP_700-s.07rddsslwswq_.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansJpBold"
+      ],
+      "bytes": 1951748,
+      "sha256": "e57b8e2a1657b1bd423df74eeaae9574934064b843e3325892d657038e37deba"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_JP_900-s.07wrk__o5etmo.woff",
+      "file": "assets/fonts/Noto_Sans_JP_900-s.07wrk__o5etmo.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansJpBlack"
+      ],
+      "bytes": 2015972,
+      "sha256": "9c0a45103cbe4b5f678c57f23d40fd4eb75ae0f69d0c379420beef0f9a4ca880"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_KR_500-s.0veo0o59.en21.woff",
+      "file": "assets/fonts/Noto_Sans_KR_500-s.0veo0o59.en21.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansKrMedium"
+      ],
+      "bytes": 287904,
+      "sha256": "d7221572b70a57dab9eafeb98bb3acda858d50a03ec5306cc2ae5e98228a1049"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_KR_700-s.11ke8_bvd~ex7.woff",
+      "file": "assets/fonts/Noto_Sans_KR_700-s.11ke8_bvd~ex7.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansKrBold"
+      ],
+      "bytes": 296376,
+      "sha256": "961ecdb8c955b7e40c4986d1306db79bce52fb5d7ca2adcaf70f6bf4e774688b"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_KR_900-s.0154z_~46beoz.woff",
+      "file": "assets/fonts/Noto_Sans_KR_900-s.0154z_~46beoz.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansKrBlack"
+      ],
+      "bytes": 299800,
+      "sha256": "3248900da4f361bfdf6427f669d57b3fc7a039528f89bed61ac48948283029cc"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_SC_500-s.0m1pb6vomowrt.woff",
+      "file": "assets/fonts/Noto_Sans_SC_500-s.0m1pb6vomowrt.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansScMedium"
+      ],
+      "bytes": 1832188,
+      "sha256": "1b7ad32e6663d361e84e1434f6fe1169e7bd5cb4a1ede348ef60311b2d9bc579"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_SC_700-s.0_uguf~a26g6~.woff",
+      "file": "assets/fonts/Noto_Sans_SC_700-s.0_uguf~a26g6~.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansScBold"
+      ],
+      "bytes": 1871176,
+      "sha256": "71b385eb3fe6d39278a52722b21d90b16c7604c27e02e5c50188b4976ca18b21"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_SC_900-s.0w4l9co312ly7.woff",
+      "file": "assets/fonts/Noto_Sans_SC_900-s.0w4l9co312ly7.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansScBlack"
+      ],
+      "bytes": 1914564,
+      "sha256": "51b13d939085eaac154905ce89aaa3a5989ac4daa68c978d173368c07dc43ba6"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_TC_500-s.0d-u6_g1saaia.woff",
+      "file": "assets/fonts/Noto_Sans_TC_500-s.0d-u6_g1saaia.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansTcMedium"
+      ],
+      "bytes": 1660344,
+      "sha256": "0df77327df878802554639f16d64df064ed326722c5b3cf8734347b9fc82c913"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_TC_700-s.0vu4j35lp4cj4.woff",
+      "file": "assets/fonts/Noto_Sans_TC_700-s.0vu4j35lp4cj4.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansTcBold"
+      ],
+      "bytes": 1701736,
+      "sha256": "4e64b8bff42e41efbee51d8e27db68e997d9f3aeff82649228910a0ccf256068"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto_Sans_TC_900-s.08vic~dmbii4j.woff",
+      "file": "assets/fonts/Noto_Sans_TC_900-s.08vic~dmbii4j.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "NotoSansTcBlack"
+      ],
+      "bytes": 1756088,
+      "sha256": "26657ce39d6d7d8e18a0253ff35ca6e4ae81ee31a716f5049435468c963e9eee"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/RageItalicStd-s.p.00fd353kbihkf.otf",
+      "file": "assets/fonts/RageItalicStd-s.p.00fd353kbihkf.otf",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "RageItalic"
+      ],
+      "bytes": 64136,
+      "sha256": "326222587b1e07da44cac744ff885ea321c2c0c4474fe71af716649bc79ed0fc"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNowText.0nhiqke.vx_-7.woff",
+      "file": "assets/fonts/HelveticaNowText.0nhiqke.vx_-7.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Now Text\""
+      ],
+      "bytes": 52860,
+      "sha256": "18f288eb7aa04847df53450ded1eba394f6171d74b5849362882b5ec365681b5"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNowTextIt.06gh6ayko8wk~.woff",
+      "file": "assets/fonts/HelveticaNowTextIt.06gh6ayko8wk~.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Now Text\""
+      ],
+      "bytes": 55296,
+      "sha256": "7f50ae6124777f0dba4aa6912359df52b66ed77b71c8febaf96bf197d0167f09"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNowTextBold.09zi9h5iikqkk.woff",
+      "file": "assets/fonts/HelveticaNowTextBold.09zi9h5iikqkk.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Now Text\""
+      ],
+      "bytes": 53980,
+      "sha256": "b78d487ed6d9deaaeff595422c4f57a1d1c5aaa9503a8b1837e3105b82a1a9f3"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNowDisplay.028g~-so_wso..woff",
+      "file": "assets/fonts/HelveticaNowDisplay.028g~-so_wso..woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Now Display\""
+      ],
+      "bytes": 61240,
+      "sha256": "587d00f91f8615c2f725427f0b3beba8ba2e3a5fcf1c33edeac8dc90393b6f3a"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNowDisplayBold.0h928pmc-tkr0.woff",
+      "file": "assets/fonts/HelveticaNowDisplayBold.0h928pmc-tkr0.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Now Display\""
+      ],
+      "bytes": 66344,
+      "sha256": "9ede95e5fc99b3dd547e2f2022099c6c99730aaabc9e417226df0122e659d7f8"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNeueLTW1G-Roman.0u9lnh5zx9uti.woff",
+      "file": "assets/fonts/HelveticaNeueLTW1G-Roman.0u9lnh5zx9uti.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Neue LT W1G\""
+      ],
+      "bytes": 49612,
+      "sha256": "fa611b5d0529636114ce75af953d8eeb610a2d338ebc584629ce9b216ed6b1ae"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNeueLTW1G-It.10em-cz58r_39.woff",
+      "file": "assets/fonts/HelveticaNeueLTW1G-It.10em-cz58r_39.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Neue LT W1G\""
+      ],
+      "bytes": 52376,
+      "sha256": "d7d0527e9a6701fb11ea497c8a15a661d1f3ddb5c85e2b6a652a0f8d39992d1d"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNeueLTW1G-Bd.0batzmlt097x9.woff",
+      "file": "assets/fonts/HelveticaNeueLTW1G-Bd.0batzmlt097x9.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Neue LT W1G\""
+      ],
+      "bytes": 49348,
+      "sha256": "0e9d1f99731aa9b23e0669f0ccccdb4cbc5c48532b879b633894336b9ef204fa"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/HelveticaNeueLTW1G-BdIt.13spiouwuu153.woff",
+      "file": "assets/fonts/HelveticaNeueLTW1G-BdIt.13spiouwuu153.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Helvetica Neue LT W1G\""
+      ],
+      "bytes": 51948,
+      "sha256": "6fb5d06f05a418aa992d205e62e2855b1b4e9f644a02194af1bb4c48ffcf3ca4"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-KR-400.0egzrypmz65g_.woff",
+      "file": "assets/fonts/Noto-Sans-KR-400.0egzrypmz65g_.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans KR\""
+      ],
+      "bytes": 287068,
+      "sha256": "9cda9602cf5fd4b3b80a08b1cefcad4b63148b0e019091594e7bcfa757cf49dd"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-KR-700.11ke8_bvd~ex7.woff",
+      "file": "assets/fonts/Noto-Sans-KR-700.11ke8_bvd~ex7.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans KR\""
+      ],
+      "bytes": 296376,
+      "sha256": "961ecdb8c955b7e40c4986d1306db79bce52fb5d7ca2adcaf70f6bf4e774688b"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-JP-400.17wnhy9r1e67f.woff",
+      "file": "assets/fonts/Noto-Sans-JP-400.17wnhy9r1e67f.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans JP\""
+      ],
+      "bytes": 1886304,
+      "sha256": "af968bfeb7c8bdb5d30800f2d8ed9e12bbdf892c047e969310b365a147a24c6c"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-JP-700.07rddsslwswq_.woff",
+      "file": "assets/fonts/Noto-Sans-JP-700.07rddsslwswq_.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans JP\""
+      ],
+      "bytes": 1951748,
+      "sha256": "e57b8e2a1657b1bd423df74eeaae9574934064b843e3325892d657038e37deba"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-SC-400.0ndixn4s0awb0.woff",
+      "file": "assets/fonts/Noto-Sans-SC-400.0ndixn4s0awb0.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans SC\""
+      ],
+      "bytes": 1816416,
+      "sha256": "0e2de3b291ec5672e4985d1e696574a61c0a87b0ea5faeba149d4919e5fabd9b"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-SC-700.0_uguf~a26g6~.woff",
+      "file": "assets/fonts/Noto-Sans-SC-700.0_uguf~a26g6~.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans SC\""
+      ],
+      "bytes": 1871176,
+      "sha256": "71b385eb3fe6d39278a52722b21d90b16c7604c27e02e5c50188b4976ca18b21"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-TC-400.0ybzvszdcy67y.woff",
+      "file": "assets/fonts/Noto-Sans-TC-400.0ybzvszdcy67y.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans TC\""
+      ],
+      "bytes": 1644288,
+      "sha256": "7457ddc0cb6a2d852906c4276628a94a882ba60b103147ca70b52bb45d09e395"
+    },
+    {
+      "url": "https://www.rockstargames.com/VI/_next/static/media/Noto-Sans-TC-700.0vu4j35lp4cj4.woff",
+      "file": "assets/fonts/Noto-Sans-TC-700.0vu4j35lp4cj4.woff",
+      "category": "fonts",
+      "pages": [
+        "home",
+        "gallery"
+      ],
+      "families": [
+        "\"Noto Sans TC\""
+      ],
+      "bytes": 1701736,
+      "sha256": "4e64b8bff42e41efbee51d8e27db68e997d9f3aeff82649228910a0ccf256068"
+    }
+  ]
+}

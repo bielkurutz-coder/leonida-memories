@@ -1,0 +1,435 @@
+{
+  "method": "XMLSerializer of each inline SVG from the official page HTML, deduplicated by SHA-256",
+  "items": [
+    {
+      "file": "assets/inline-icons/icon-9d6ae5bf90e0.svg",
+      "sha256": "9d6ae5bf90e0495c49fa0ade3f05a3263cc278d75f0888e8354a0438c7d55216",
+      "viewBox": "0 0 46 35",
+      "instances": [
+        {
+          "page": "home",
+          "index": 0,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 0,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-4ceec178e367.svg",
+      "sha256": "4ceec178e3670ada5d7abe28fb8512a7a8a3240959870364cac30abe4388f261",
+      "viewBox": "0 0 93 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 1,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-eab0cb4be444.svg",
+      "sha256": "eab0cb4be444f89d7b141125e29d7ce939ccf457ab6abc9036fd87fd69770f76",
+      "viewBox": "0 0 158 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 2,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-10a4f3376c61.svg",
+      "sha256": "10a4f3376c6129aa18fdfe64c1ccc930c42fe6d9273f2ee466247326e9e66822",
+      "viewBox": "0 0 93 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 3,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-928194fee3c2.svg",
+      "sha256": "928194fee3c2db59f0b73e58973021c057bba9292e902d5bc335e13772366450",
+      "viewBox": "0 0 93 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 4,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-67f960575406.svg",
+      "sha256": "67f960575406f62569cb206c90ea413f27e733fc125702aa5616ec8bcc4718ab",
+      "viewBox": "0 0 158 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 5,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-a25aed492ee2.svg",
+      "sha256": "a25aed492ee2601b3cfaeda401cca761671096a819139b662076bc47269c93ea",
+      "viewBox": "0 0 93 20",
+      "instances": [
+        {
+          "page": "home",
+          "index": 6,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-878d2c2bb098.svg",
+      "sha256": "878d2c2bb0989865320be1df012a1e32775ed687d11e6d8a0d151878d3a0473d",
+      "viewBox": "0 0 34 14",
+      "instances": [
+        {
+          "page": "home",
+          "index": 7,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-a116e8f1790e.svg",
+      "sha256": "a116e8f1790edaf5e51980a7e8e851ce0273215f021c5ec4856119582c664354",
+      "viewBox": "0 0 40 40",
+      "instances": [
+        {
+          "page": "home",
+          "index": 8,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-3576b7a3dab6.svg",
+      "sha256": "3576b7a3dab629310ffe2f993fdb8a09509fa6462e8e06f2a7f02f11e8fab6a4",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "home",
+          "index": 9,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 10,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-eadee993da90.svg",
+      "sha256": "eadee993da90f1a7d659c8c75079f82b03cd63d9e4f6c720474f333d234bfc0b",
+      "viewBox": "0 0 40 40",
+      "instances": [
+        {
+          "page": "home",
+          "index": 11,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 12,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 13,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-8862779164d4.svg",
+      "sha256": "8862779164d4b686865fdd01c6d2672707d442dcff4ff76d5c78fbf5b18f42ec",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "home",
+          "index": 14,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 15,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 16,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 17,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 18,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 19,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 20,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 23,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 24,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-7652cf28abac.svg",
+      "sha256": "7652cf28abac3b8c6fdc26bcb12848dc3cb1f1068dec1d29b6912dce19d6e2d5",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "home",
+          "index": 21,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 25,
+          "label": ""
+        },
+        {
+          "page": "home",
+          "index": 26,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-524bcec985a4.svg",
+      "sha256": "524bcec985a4fd4828e254fe99542fd42d1f8940ad85b74d1492a4abc9129b0e",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "home",
+          "index": 22,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-e13c8e97c998.svg",
+      "sha256": "e13c8e97c9983cd1e2316747135f3589b693cc86cfe522265011ac9f8b546a8c",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "home",
+          "index": 27,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 7,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-f4a6a5e0fe56.svg",
+      "sha256": "f4a6a5e0fe56744b70fc5bf8b06870a5ebabd3b2c753e6a46fb3e9ad282d26af",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 28,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 8,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-89da07e19939.svg",
+      "sha256": "89da07e199393b1a979ed2dca16ee079b634b54732b3c31ce7878575a64be574",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 29,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 9,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-560e6f3177cf.svg",
+      "sha256": "560e6f3177cf7e5866bcb36151a3f861dc7a7bbc481eddb31cf95993ade5f44d",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 30,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 10,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-64f583f34ef8.svg",
+      "sha256": "64f583f34ef877d1ab2bf0f9317a9a440945ce706fcd0c598f29409d16829998",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 31,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 11,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-a3057662dfe5.svg",
+      "sha256": "a3057662dfe5260f5adbecb50ee05fcecbbde26aeceeb9b0525835232504d074",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 32,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 12,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-6e22a5b7ebb2.svg",
+      "sha256": "6e22a5b7ebb22afe5478de27491436d3f849a54ebc346dfb26a68646e15dbd37",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 33,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 13,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-0d9d3c107f1f.svg",
+      "sha256": "0d9d3c107f1f79b8202ba426020f3835a74d1f1cc0ef8594d130e2c9c9dbc2d0",
+      "viewBox": "0 0 16 16",
+      "instances": [
+        {
+          "page": "home",
+          "index": 34,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 14,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-5f761a064aa9.svg",
+      "sha256": "5f761a064aa94f0af0e2611c61c9b4a2c35b0b1cf17accd0e12364601c4d92b5",
+      "viewBox": "0 0 34 14",
+      "instances": [
+        {
+          "page": "home",
+          "index": 35,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-fdbde3c98095.svg",
+      "sha256": "fdbde3c98095b3779ee886bd1f134418d0d0cfc6ca2438f9998effe032eab144",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "gallery",
+          "index": 1,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 3,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 5,
+          "label": ""
+        }
+      ]
+    },
+    {
+      "file": "assets/inline-icons/icon-1fd8b4073db0.svg",
+      "sha256": "1fd8b4073db0fa1a5501ead38aa7701e2aec4361b9a08bcb914133936aa403bc",
+      "viewBox": "0 0 24 24",
+      "instances": [
+        {
+          "page": "gallery",
+          "index": 2,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 4,
+          "label": ""
+        },
+        {
+          "page": "gallery",
+          "index": 6,
+          "label": ""
+        }
+      ]
+    }
+  ]
+}
