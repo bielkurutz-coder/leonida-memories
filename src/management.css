@@ -203,3 +203,4 @@
 @media (prefers-reduced-motion: reduce) {
   .management-trigger, .management-dismiss { transition: none; }
 }
+.management-dialog .management-error { color: #ffc1ce; }

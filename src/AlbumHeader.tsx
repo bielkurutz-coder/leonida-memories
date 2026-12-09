@@ -7,11 +7,13 @@ interface AlbumHeaderProps {
   folderId: string | null
   onFolder: (id: string) => void
   onHome: () => void
+  signedIn: boolean
   owner: boolean
-  onToggleOwner: () => void
+  accountBusy: boolean
+  onAccountAction: () => void
 }
 
-export default function AlbumHeader({ folders, folderId, onFolder, onHome, owner, onToggleOwner }: AlbumHeaderProps) {
+export default function AlbumHeader({ folders, folderId, onFolder, onHome, signedIn, owner, accountBusy, onAccountAction }: AlbumHeaderProps) {
   const [open, setOpen] = useState(false)
   const menuId = useId()
   const menu = useRef<HTMLDivElement>(null)
@@ -80,11 +82,12 @@ export default function AlbumHeader({ folders, folderId, onFolder, onHome, owner
         </button>
         {open && (
           <div id={menuId} className="album-account-panel">
-            <button ref={firstAction} type="button" onClick={() => {
+            {signedIn && !owner && <p className="album-account-role">Sua conta tem acesso de leitura.</p>}
+            <button ref={firstAction} type="button" disabled={accountBusy} onClick={() => {
               setOpen(false)
-              onToggleOwner()
+              onAccountAction()
               trigger.current?.focus()
-            }}>{owner ? 'Voltar ao modo visitante' : 'Entrar no modo de edição'}</button>
+            }}>{signedIn ? 'Sair da conta' : 'Entrar com GitHub'}</button>
           </div>
         )}
       </div>

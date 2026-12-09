@@ -1,10 +1,11 @@
-import { useEffect, useLayoutEffect, useReducer, useRef, useState } from 'react'
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import AlbumHeader from './AlbumHeader'
 import Gallery from './Gallery'
 import Home from './Home'
 import Viewer from './Viewer'
 import { ManagementMenu, SelectionActions } from './Management'
-import { createPreviewAlbum, sortPhotos, updateAlbum, type Command, type Sort } from './model'
+import { sortPhotos, type Album, type Command, type Sort } from './model'
+import { configured, getAccess, getAlbum, onAuthChange, retryCleanup, saveCommand, signIn, signOut } from './cloud'
 
 interface Route { folderId: string | null; photoId: string | null }
 
@@ -17,16 +18,88 @@ function readRoute(): Route {
 }
 
 export default function App() {
-  const [album, dispatch] = useReducer(updateAlbum, null, createPreviewAlbum)
+  const [album, setAlbum] = useState<Album | null>(null)
+  const [catalogError, setCatalogError] = useState(false)
+  const [access, setAccess] = useState<'visitor' | 'reader' | 'owner'>('visitor')
+  const [authError, setAuthError] = useState('')
+  const [cleanupPending, setCleanupPending] = useState(false)
+  const [accountBusy, setAccountBusy] = useState(false)
+  const [cleaning, setCleaning] = useState(false)
+  const loadSequence = useRef(0)
+  const authSequence = useRef(0)
+  const owner = access === 'owner'
   const [route, setRoute] = useState(readRoute)
-  const [owner, setOwner] = useState(() => new URLSearchParams(location.search).get('mode') === 'owner')
   const [sort, setSort] = useState<Sort>('capture')
   const [selecting, setSelecting] = useState(false)
   const [selected, setSelected] = useState<Set<string>>(() => new Set())
   const origin = useRef<HTMLElement | null>(null)
-  const folder = album.folders.find(item => item.id === route.folderId)
-  const photos = folder ? sortPhotos(album.photos.filter(photo => photo.folderId === folder.id), sort) : []
+  const folder = album?.folders.find(item => item.id === route.folderId)
+  const photos = album && folder ? sortPhotos(album.photos.filter(photo => photo.folderId === folder.id), sort) : []
   const active = photos.find(photo => photo.id === route.photoId)
+
+  const reload = useCallback(async () => {
+    const version = ++loadSequence.current
+    try {
+      const latest = await getAlbum()
+      if (loadSequence.current === version) { setAlbum(latest); setCatalogError(false) }
+    } catch {
+      if (loadSequence.current === version) setCatalogError(true)
+    }
+  }, [])
+
+  const refreshAccess = useCallback(async () => {
+    const version = ++authSequence.current
+    try {
+      const role = await getAccess()
+      if (authSequence.current === version) { setAccess(role); setAuthError('') }
+    } catch {
+      if (authSequence.current === version) {
+        setAccess('visitor')
+        setAuthError('Não foi possível verificar sua sessão.')
+      }
+    }
+  }, [])
+
+  const cleanStorage = useCallback(async () => {
+    setCleaning(true)
+    try { await retryCleanup(); setCleanupPending(false) }
+    catch { setCleanupPending(true) }
+    finally { setCleaning(false) }
+  }, [])
+
+  useEffect(() => {
+    if (!configured) return
+    void reload()
+    void refreshAccess()
+    const unsubscribe = onAuthChange(() => void refreshAccess())
+    return () => {
+      loadSequence.current++
+      authSequence.current++
+      unsubscribe()
+    }
+  }, [refreshAccess, reload])
+
+  useEffect(() => {
+    if (owner) void cleanStorage()
+    else { stopSelecting(); setCleanupPending(false) }
+  }, [owner, cleanStorage])
+
+  async function accountAction() {
+    if (accountBusy) return
+    setAccountBusy(true)
+    setAuthError('')
+    try {
+      if (access === 'visitor') {
+        await signIn()
+      } else {
+        await signOut()
+        authSequence.current++
+        setAccess('visitor')
+      }
+    } catch {
+      setAuthError(access === 'visitor' ? 'Não foi possível iniciar a entrada com GitHub.' : 'Não foi possível sair da conta.')
+    } finally { setAccountBusy(false) }
+  }
 
   useEffect(() => {
     const sync = () => setRoute(readRoute())
@@ -50,7 +123,7 @@ export default function App() {
     if (homeReturn) {
       document.querySelector<HTMLButtonElement>(`button.album-folder-card[data-folder-id="${CSS.escape(homeReturn.folderId)}"]`)?.focus({ preventScroll: true })
     }
-  }, [route.folderId])
+  }, [route.folderId, Boolean(album)])
   const lastViewing = useRef(false)
   useLayoutEffect(() => {
     if (lastViewing.current && !active && origin.current?.isConnected) origin.current.focus({preventScroll:true})
@@ -81,25 +154,47 @@ export default function App() {
       return next
     })
   }
-  function change(command: Command) {
-    if (!owner) return
-    dispatch(command)
+  async function change(command: Command) {
+    if (!owner) throw new Error('Entre com a conta proprietária para editar.')
+    await saveCommand(command)
+    // The write is committed even if a later catalog refresh needs a retry.
     if (command.type === 'move' || command.type === 'removePhotos') {
       if (active && command.ids.includes(active.id)) navigate(folder?.id || null, null, true)
       stopSelecting()
     }
     if (command.type === 'removeFolder' && command.id === folder?.id) navigate(null, null, true)
+    if (command.type === 'removePhotos') void cleanStorage()
+    await reload()
+  }
+
+  if (!configured || !album) {
+    const message = !configured ? 'O serviço de fotos ainda não está conectado.'
+      : catalogError ? 'Não foi possível carregar as fotos.' : 'Carregando o álbum…'
+    return <main className="album-load">
+      <h1>Leonida Memories</h1><p role={catalogError ? 'alert' : 'status'}>{message}</p>
+      {configured && catalogError && <button type="button" onClick={() => void reload()}>Tentar novamente</button>}
+    </main>
   }
 
   return <>
+    {catalogError && <div className="album-feedback" role="alert">
+      A exibição do álbum precisa ser atualizada. <button type="button" onClick={() => void reload()}>Atualizar</button>
+    </div>}
+    {authError && <div className="album-feedback" role="alert">{authError}{' '}
+      <button type="button" onClick={() => void refreshAccess()}>Verificar sessão</button>
+    </div>}
+    {cleanupPending && owner && <div className="album-feedback" role="status">
+      Há arquivos pendentes de limpeza no armazenamento.{' '}
+      <button type="button" disabled={cleaning} onClick={() => void cleanStorage()}>Tentar limpeza novamente</button>
+    </div>}
     <div inert={Boolean(active)}>
       <AlbumHeader folders={album.folders} folderId={folder?.id || null} onFolder={id => navigate(id)}
         onHome={() => { navigate(null); window.scrollTo({ top: 0, behavior: 'instant' }) }}
-        owner={owner} onToggleOwner={() => { setOwner(!owner); stopSelecting() }} />
+        signedIn={access !== 'visitor'} owner={owner} accountBusy={accountBusy} onAccountAction={() => void accountAction()} />
       {folder ? <Gallery folder={folder} photos={photos} sort={sort} onSort={setSort}
         onOpen={(id, element) => { origin.current = element; navigate(folder.id, id) }}
         manager={owner && <ManagementMenu key={folder.id} kind="folder" folderId={folder.id} album={album}
-          onCommand={change} onSelectMode={() => setSelecting(true)} />}
+          onCommand={change} onUploadsDone={reload} onSelectMode={() => setSelecting(true)} />}
         selecting={selecting} selected={selected} onSelect={choose}
         selectionBar={owner && selecting && <SelectionActions album={album} folderId={folder.id} selected={selected}
           onCommand={change} onCancel={stopSelecting} />}

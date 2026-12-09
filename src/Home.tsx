@@ -176,7 +176,7 @@ export default function Home({ folders, photos, onFolder, manager }: HomeProps) 
                   aria-label={`${folder.name}, ${count} ${count === 1 ? 'foto' : 'fotos'}`}
                 >
                   <span className={`album-folder-image album-color-${folder.slot ?? 'empty'}`}>
-                    {cover && <img src={cover.src} alt="" loading="lazy" decoding="async" />}
+                    {cover && <img src={cover.thumbnail || cover.src} alt="" loading="lazy" decoding="async" />}
                   </span>
                   <span className="album-folder-caption">
                     <strong>{folder.name}</strong>

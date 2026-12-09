@@ -146,8 +146,7 @@ export default function Viewer({ photos, photoId, folderName, origin, onChange, 
       const url = URL.createObjectURL(blob)
       const link = document.createElement('a')
       link.href = url
-      link.download = blob.type.startsWith('image/svg+xml') && !photo.name.toLowerCase().endsWith('.svg')
-        ? photo.name.replace(/\.[a-z0-9]+$/i, '') + '.svg' : photo.name
+      link.download = photo.name
       document.body.appendChild(link)
       link.click()
       link.remove()

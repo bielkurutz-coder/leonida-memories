@@ -8,6 +8,8 @@
     "build": "tsc --noEmit && vite build"
   },
   "dependencies": {
+    "@supabase/supabase-js": "2.120.0",
+    "exifr": "7.1.3",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },

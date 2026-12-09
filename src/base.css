@@ -24,3 +24,35 @@ button:focus-visible, a:focus-visible, select:focus-visible, input:focus-visible
 ::selection { background: #ffb2c6; color: #111117; }
 #root { min-height: 100svh; }
 [hidden] { display: none !important; }
+.album-load {
+  min-height: 100svh;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 1rem;
+  padding: 2rem;
+  text-align: center;
+  background: linear-gradient(189deg, #1f1f38, #0c0d1b);
+}
+.album-load h1 { font: 700 clamp(2.5rem, 8vw, 5rem)/1 ArtDecoCondensedBold, sans-serif; }
+.album-load p, .album-feedback { font: 400 1rem/1.4 ArtDecoRegular, sans-serif; }
+.album-load button, .album-feedback button {
+  min-height: 40px;
+  padding: 0 1rem;
+  border: 0;
+  border-radius: 999px;
+  background: #38365d;
+  color: #e5ddff;
+}
+.album-feedback {
+  position: relative;
+  z-index: 25;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: .5rem;
+  padding: .5rem 1rem;
+  background: #252644;
+}
+.album-account-role { max-width: 225px; padding: 8px 14px; color: #d9d1f6; font: 400 14px/1.4 ArtDecoRegular, sans-serif; }

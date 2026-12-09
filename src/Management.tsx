@@ -1,12 +1,13 @@
 import { useEffect, useId, useLayoutEffect, useRef, useState } from 'react';
 import type { FormEvent, KeyboardEvent, ReactNode } from 'react';
 import { createPortal } from 'react-dom';
-import type { Album, Command, Photo } from './model';
+import type { Album, Command } from './model';
+import { uploadPhoto } from './cloud';
 import './management.css';
 
 type Action = 'create' | 'rename' | 'upload' | 'select' | 'move' | 'removePhotos' | 'feature' | 'caption' | 'removeFolder';
 type MenuKind = 'home' | 'folder' | 'photo';
-type SendCommand = (command: Command) => void;
+type SendCommand = (command: Command) => Promise<void>;
 
 const titles: Record<Action, string> = {
   create: 'Criar pasta', rename: 'Renomear pasta', upload: 'Adicionar fotos', select: 'Selecionar',
@@ -33,6 +34,7 @@ type ContextProps = {
   album: Album;
   folderId?: string;
   onCommand: SendCommand;
+  onUploadsDone?: () => Promise<void>;
 };
 
 type MenuProps = ContextProps & {
@@ -41,7 +43,7 @@ type MenuProps = ContextProps & {
   onSelectMode?: () => void;
 };
 
-export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onSelectMode }: MenuProps) {
+export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onUploadsDone, onSelectMode }: MenuProps) {
   const [isOpen, setOpen] = useState(false);
   const [action, setAction] = useState<Action | null>(null);
   const [anchor, setAnchor] = useState({ left: 0, top: 0 });
@@ -131,7 +133,7 @@ export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onSe
           onClick={() => choose(item)}>{actionTitle(item, photoId ? 1 : 0)}</button>)}
       </div>, document.body)}
     {action && <OrganizerDialog action={action} album={album} folderId={folderId} ids={photoId ? [photoId] : []}
-      onCommand={onCommand} onClose={() => { setAction(null); returnFocus(); }}/>}
+      onCommand={onCommand} onUploadsDone={onUploadsDone} onClose={() => { setAction(null); returnFocus(); }}/>}
   </>;
 }
 
@@ -149,11 +151,11 @@ export function SelectionActions({ album, folderId, selected, onCommand, onCance
       </div>
     </div>
     {action && <OrganizerDialog action={action} album={album} folderId={folderId} ids={[...selected]}
-      onClose={() => setAction(null)} onCommand={command => { onCommand(command); onCancel(); }}/>}
+      onClose={() => setAction(null)} onCommand={async command => { await onCommand(command); onCancel(); }}/>}
   </>;
 }
 
-function Modal({ title, children, onClose }: { title: string; children: ReactNode; onClose: () => void }) {
+function Modal({ title, children, busy, onClose }: { title: string; children: ReactNode; busy: boolean; onClose: () => void }) {
   const ref = useRef<HTMLDialogElement>(null);
   const titleId = useId();
   useLayoutEffect(() => {
@@ -164,15 +166,15 @@ function Modal({ title, children, onClose }: { title: string; children: ReactNod
   return createPortal(<dialog ref={ref} aria-labelledby={titleId} data-management-layer="" className="management-dialog"
     onClick={event => {
       event.stopPropagation();
-      if (event.target === event.currentTarget) {
+      if (!busy && event.target === event.currentTarget) {
         const r = event.currentTarget.getBoundingClientRect();
         if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) onClose();
       }
     }}
-    onKeyDown={event => event.stopPropagation()} onCancel={event => { event.preventDefault(); event.stopPropagation(); onClose(); }}>
+    onKeyDown={event => event.stopPropagation()} onCancel={event => { event.preventDefault(); event.stopPropagation(); if (!busy) onClose(); }}>
     <div className="management-dialog-heading">
       <h2 id={titleId}>{title}</h2>
-      <button className="management-dismiss" type="button" aria-label="Fechar diálogo" onClick={onClose}>
+      <button className="management-dismiss" disabled={busy} type="button" aria-label="Fechar diálogo" onClick={onClose}>
         <svg aria-hidden="true" width="17" height="17" viewBox="0 0 20 20" stroke="currentColor" strokeWidth="1.7">
           <path d="m4 4 12 12m0-12L4 16"/>
         </svg>
@@ -182,16 +184,20 @@ function Modal({ title, children, onClose }: { title: string; children: ReactNod
   </dialog>, document.body);
 }
 
-function Footer({ label, onClose, disabled, danger }: { label: string; onClose: () => void; disabled?: boolean; danger?: boolean }) {
+function Footer({ label, onClose, disabled, danger, busy = false }: { label: string; onClose: () => void; disabled?: boolean; danger?: boolean; busy?: boolean }) {
   return <div className="management-footer">
-    <button type="button" className="management-secondary" onClick={onClose}>Cancelar</button>
-    <button type="submit" className="management-primary" disabled={disabled} data-danger={danger || undefined}>{label}</button>
+    <button type="button" className="management-secondary" disabled={busy} onClick={onClose}>Cancelar</button>
+    <button type="submit" className="management-primary" disabled={disabled || busy} data-danger={danger || undefined}>{label}</button>
   </div>;
 }
 
 type DialogProps = ContextProps & { action: Action; ids: string[]; onClose: () => void };
 
-function OrganizerDialog({ action, album, folderId, ids, onCommand, onClose }: DialogProps) {
+function OrganizerDialog({ action, album, folderId, ids, onCommand, onUploadsDone, onClose }: DialogProps) {
+  const [saving, setSaving] = useState(false);
+  const [failure, setFailure] = useState('');
+  const submitting = useRef(false);
+  const [newFolderId] = useState(() => crypto.randomUUID());
   const folder = album.folders.find(item => item.id === folderId);
   const photo = album.photos.find(item => item.id === ids[0]);
   const folderPhotos = album.photos.filter(item => item.folderId === folderId);
@@ -207,13 +213,14 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onClose }: D
   const id = useId();
   const fieldId = `${id}-field`;
 
-  function submit(event: FormEvent) {
+  async function submit(event: FormEvent) {
     event.preventDefault();
+    if (submitting.current) return;
     if (hasNameField && !name.trim()) return;
     if (needsDestination && !needsNewFolder && !destinations.some(item => item.id === to)) return;
     let command: Command;
     switch (action) {
-      case 'create': command = { type: 'create', name: name.trim() }; break;
+      case 'create': command = { type: 'create', id: newFolderId, name: name.trim() }; break;
       case 'rename': if (!folder) return; command = { type: 'rename', id: folder.id, name: name.trim() }; break;
       case 'caption': if (!photo) return; command = { type: 'caption', id: photo.id, caption: caption.trim() }; break;
       case 'move': if (!ids.length) return; command = { type: 'move', ids, to }; break;
@@ -225,15 +232,25 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onClose }: D
         break;
       default: return;
     }
-    onCommand(command);
-    onClose();
+    submitting.current = true;
+    setSaving(true);
+    setFailure('');
+    try {
+      await onCommand(command);
+      onClose();
+    } catch (err) {
+      setFailure(err instanceof Error ? err.message : 'A alteração falhou. Tente novamente.');
+    } finally {
+      submitting.current = false;
+      setSaving(false);
+    }
   }
 
   let submitLabel = title;
   if (action === 'rename' || action === 'caption' || action === 'feature') submitLabel = 'Salvar';
   if (action === 'removeFolder' && needsDestination) submitLabel = 'Mover fotos e excluir pasta';
-  return <Modal title={title} onClose={onClose}>
-    {action === 'upload' && folder ? <UploadForm folderId={folder.id} onCommand={onCommand} onClose={onClose}/> :
+  return <Modal title={title} busy={saving} onClose={onClose}>
+    {action === 'upload' && folder ? <UploadForm folderId={folder.id} onUploadsDone={onUploadsDone} onBusy={setSaving} onClose={onClose}/> :
       <form className="management-form" onSubmit={submit}>
         {action === 'removeFolder' && folder && <p>{folderPhotos.length
           ? <>A pasta <strong>{folder.name}</strong> contém {countPhotos(folderPhotos.length)}. {needsNewFolder ? 'Crie uma pasta de destino para guardar as fotos.' : 'Escolha a pasta que vai receber as fotos.'}</>
@@ -241,123 +258,114 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onClose }: D
         {action === 'removePhotos' && <p>Excluir {ids.length === 1 ? <>a foto <strong>{photo?.name}</strong></> : <>as <strong>{countPhotos(ids.length)}</strong> selecionadas</>} definitivamente? O original e as versões de exibição serão apagados.</p>}
         {action === 'move' && <p>{countPhotos(ids.length)} {ids.length === 1 ? 'será movida' : 'serão movidas'} para a pasta que você escolher.</p>}
         {hasNameField && <label htmlFor={fieldId}>{needsNewFolder ? 'Nome da nova pasta de destino' : 'Nome da pasta'}
-          <input id={fieldId} type="text" autoFocus autoComplete="off" value={name} required onChange={event => setName(event.target.value)}/>
+          <input id={fieldId} type="text" disabled={saving} autoFocus autoComplete="off" value={name} required onChange={event => setName(event.target.value)}/>
         </label>}
         {action === 'caption' && <label htmlFor={fieldId}>Legenda de {photo?.name}
-          <textarea id={fieldId} autoFocus rows={3} value={caption} onChange={event => setCaption(event.target.value)}/>
+          <textarea id={fieldId} disabled={saving} autoFocus rows={3} value={caption} onChange={event => setCaption(event.target.value)}/>
         </label>}
         {needsDestination && !needsNewFolder && <label htmlFor={fieldId}>Pasta de destino
-          <select id={fieldId} value={to} required onChange={event => setTo(event.target.value)}>
+          <select id={fieldId} disabled={saving} value={to} required onChange={event => setTo(event.target.value)}>
             <option value="" disabled>Escolha uma pasta</option>
             {destinations.map(item => <option value={item.id} key={item.id}>{item.name}</option>)}
           </select>
         </label>}
-        {action === 'feature' && <fieldset className="management-feature">
+        {action === 'feature' && <fieldset className="management-feature" disabled={saving}>
           <legend>Imagem de capa da pasta</legend>
           <label className="management-auto"><input type="radio" name={id} checked={!feature} onChange={() => setFeature('')}/> Automático · foto mais recente</label>
           <div className="management-feature-list">{folderPhotos.map(item => <label key={item.id}>
             <input type="radio" name={id} checked={feature === item.id} onChange={() => setFeature(item.id)}/>
-            <img src={item.src} alt="" loading="lazy"/><span>{item.name}</span>
+            <img src={item.thumbnail || item.src} alt="" loading="lazy"/><span>{item.name}</span>
           </label>)}</div>
         </fieldset>}
-        <Footer label={submitLabel} onClose={onClose} danger={action === 'removePhotos' || action === 'removeFolder'}
+        {failure && <p className="management-error" role="alert">{failure}</p>}
+        <Footer label={saving ? 'Salvando…' : submitLabel} busy={saving} onClose={onClose} danger={action === 'removePhotos' || action === 'removeFolder'}
           disabled={hasNameField && !name.trim() || needsDestination && !needsNewFolder && !to}/>
       </form>}
   </Modal>;
 }
 
-type UploadResult = { file: File; error?: string; photo?: Photo };
+type UploadItem = {
+  id: string;
+  file: File;
+  state: 'ready' | 'uploading' | 'done' | 'failed';
+  error?: string;
+};
 
-async function preparePhoto(file: File, folderId: string): Promise<UploadResult> {
-  if (file.size > 50_000_000) return { file, error: 'O arquivo ultrapassa 50 MB.' };
-  let url: string | undefined;
-  try {
-    const signature = new Uint8Array(await file.slice(0, 12).arrayBuffer());
-    const matches = (bytes: number[], offset = 0) => bytes.every((byte, index) => signature[index + offset] === byte);
-    const valid = matches([255, 216, 255]) || matches([137, 80, 78, 71, 13, 10, 26, 10])
-      || (matches([82, 73, 70, 70]) && matches([87, 69, 66, 80], 8));
-    if (!valid) return { file, error: 'Escolha um arquivo JPG, PNG ou WebP.' };
-    url = URL.createObjectURL(file);
-    const preview = new Image();
-    preview.src = url;
-    await preview.decode();
-    return { file, photo: { id: crypto.randomUUID(), folderId, name: file.name, caption: '',
-      addedAt: new Date().toISOString(), capturedAt: null, src: url, original: url } };
-  } catch {
-    if (url) URL.revokeObjectURL(url);
-    return { file, error: 'Não foi possível abrir esta imagem.' };
-  }
-}
-
-function UploadForm({ folderId, onCommand, onClose }: { folderId: string; onCommand: SendCommand; onClose: () => void }) {
-  const [results, setResults] = useState<UploadResult[]>([]);
+function UploadForm({ folderId, onUploadsDone, onBusy, onClose }: {
+  folderId: string;
+  onUploadsDone?: () => Promise<void>;
+  onBusy: (value: boolean) => void;
+  onClose: () => void;
+}) {
+  const [items, setItems] = useState<UploadItem[]>([]);
   const [busy, setBusy] = useState(false);
-  const [submitted, setSubmitted] = useState(false);
   const processing = useRef(false);
-  const staged = useRef(new Set<string>());
-  const active = useRef(true);
-  const input = useRef<HTMLInputElement>(null);
+  const mounted = useRef(true);
   const id = useId();
   useEffect(() => {
-    active.current = true;
-    const urls = staged.current;
-    return () => {
-      active.current = false;
-      for (const url of urls) URL.revokeObjectURL(url);
-      urls.clear();
-    };
+    mounted.current = true;
+    return () => { mounted.current = false; };
   }, []);
 
-  async function prepare(files: File[], retryIndex?: number) {
-    if (processing.current || !files.length) return;
+  function patch(item: UploadItem, change: Partial<UploadItem>) {
+    if (mounted.current) setItems(rows => rows.map(row => row.id === item.id ? { ...row, ...change } : row));
+  }
+
+  async function send(batch: UploadItem[]) {
+    if (processing.current || !batch.length) return;
     processing.current = true;
     setBusy(true);
-    const added: UploadResult[] = [];
-    for (const file of files) {
-      const item = await preparePhoto(file, folderId);
-      if (!active.current) {
-        if (item.photo) URL.revokeObjectURL(item.photo.src);
-        break;
+    onBusy(true);
+    const succeeded = new Set<string>();
+    try {
+      for (const item of batch) {
+        if (!mounted.current) break;
+        patch(item, { state: 'uploading', error: undefined });
+        try {
+          await uploadPhoto(folderId, item.file, item.id);
+          succeeded.add(item.id);
+          patch(item, { state: 'done' });
+        } catch (err) {
+          const error = err instanceof Error ? err.message : 'O envio falhou. Tente novamente.';
+          patch(item, { state: 'failed', error });
+        }
       }
-      if (item.photo) staged.current.add(item.photo.src);
-      added.push(item);
+      if (succeeded.size && onUploadsDone) await onUploadsDone();
+      if (mounted.current && items.every(item => item.state === 'done' || succeeded.has(item.id))) onClose();
+    } finally {
+      processing.current = false;
+      if (mounted.current) { setBusy(false); onBusy(false); }
     }
-    if (active.current) {
-      setResults(previous => retryIndex === undefined ? [...previous, ...added]
-        : previous.map((item, index) => index === retryIndex ? added[0] : item));
-      setBusy(false);
-    }
-    processing.current = false;
   }
 
-  const ready = results.flatMap(row => row.photo ? [row.photo] : []);
-  function submit(event: FormEvent) {
-    event.preventDefault();
-    if (busy || submitted || !ready.length) return;
-    onCommand({ type: 'upload', folderId, photos: ready });
-    for (const photo of ready) staged.current.delete(photo.src);
-    setSubmitted(true);
-    if (results.every(item => item.photo)) onClose();
-  }
-
-  return <form className="management-form" onSubmit={submit}>
+  const ready = items.filter(item => item.state === 'ready');
+  const failed = items.filter(item => item.state === 'failed');
+  const done = items.filter(item => item.state === 'done').length;
+  return <form className="management-form" onSubmit={event => { event.preventDefault(); void send(ready); }}>
     <p>JPG, PNG ou WebP. Até 50 MB por foto.</p>
-    {!submitted && <>
-      <input ref={input} id={id} className="management-file-input" type="file" multiple accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
-        aria-label="Escolher arquivos" disabled={busy} onChange={event => {
-          const files = Array.from(event.target.files ?? []);
-          event.target.value = '';
-          void prepare(files);
-        }}/>
-      <label className="management-file-picker" htmlFor={id}>Escolher arquivos</label>
-    </>}
-    <span className="management-upload-status" role="status">{busy ? 'Conferindo arquivos…' : submitted ? `${countPhotos(ready.length)} adicionada${ready.length === 1 ? '' : 's'}.` : ''}</span>
-    {results.length > 0 && <ul className="management-upload-list">{results.map((item, index) => <li key={index}>
+    <input id={id} className="management-file-input" type="file" multiple accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
+      aria-label="Escolher arquivos" disabled={busy} onChange={event => {
+        const additions: UploadItem[] = Array.from(event.currentTarget.files ?? [], file => ({
+          file, id: crypto.randomUUID(), state: 'ready',
+        }));
+        event.currentTarget.value = '';
+        setItems(rows => [...rows, ...additions]);
+      }}/>
+    <label className="management-file-picker" htmlFor={id}>Escolher arquivos</label>
+    {(busy || done > 0) && <span className="management-upload-status" role="status">{busy ? 'Enviando fotos… ' : ''}
+      {done > 0 && `${countPhotos(done)} adicionada${done === 1 ? '' : 's'}.`}
+    </span>}
+    {items.length > 0 && <ul className="management-upload-list">{items.map(item => <li key={item.id}>
       <span>{item.file.name}</span>
-      <small data-error={!!item.error}>{item.error || (submitted ? 'Adicionada' : 'Pronta')}</small>
-      {item.error && !submitted && <button type="button" disabled={busy} onClick={() => void prepare([item.file], index)}>Tentar novamente</button>}
+      <small data-error={item.state === 'failed'}>{item.error || ({
+        ready: 'Pronta', uploading: 'Enviando…', done: 'Adicionada', failed: 'Falha no envio',
+      })[item.state]}</small>
+      {item.state === 'failed' && <button type="button" disabled={busy} onClick={() => void send([item])}>Tentar novamente</button>}
     </li>)}</ul>}
-    {submitted ? <div className="management-footer"><button type="button" className="management-primary" onClick={onClose}>Concluir</button></div>
-      : <Footer label="Adicionar fotos" onClose={onClose} disabled={busy || !ready.length}/>}
+    {failed.length > 0 && ready.length === 0
+      ? <div className="management-footer"><button type="button" className="management-secondary" disabled={busy} onClick={onClose}>Concluir</button>
+        {failed.length > 1 && <button type="button" className="management-primary" disabled={busy} onClick={() => void send(failed)}>Repetir envios com falha</button>}
+      </div>
+      : <Footer label={busy ? 'Enviando…' : 'Adicionar fotos'} onClose={onClose} busy={busy} disabled={!ready.length}/>}
   </form>;
 }

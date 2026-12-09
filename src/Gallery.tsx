@@ -57,7 +57,7 @@ export default function Gallery({ folder, photos, onOpen, manager, selecting, se
                 aria-pressed={selecting ? checked : undefined}
                 onClick={event => { if (selecting) onSelect(photo.id); else onOpen(photo.id, event.currentTarget) }}>
                 <span className="album-photo-frame" data-photo-frame>
-                  <img src={photo.src} alt="" loading="lazy" decoding="async" />
+                  <img src={photo.thumbnail || photo.src} alt="" loading="lazy" decoding="async" />
                   {selecting && <span className="album-check" aria-hidden="true">{checked && (
                     <svg viewBox="0 0 16 16" stroke="currentColor" strokeWidth="2.4" fill="none"><path d="m3 8 3 3 7-7" /></svg>
                   )}</span>}
