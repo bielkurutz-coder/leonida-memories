@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
+import { lazy, Suspense, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react'
 import AlbumHeader from './AlbumHeader'
 import Gallery from './Gallery'
 import Home from './Home'
@@ -6,6 +6,8 @@ import Viewer from './Viewer'
 import { ManagementMenu, SelectionActions } from './Management'
 import { sortPhotos, type Album, type Command, type Sort } from './model'
 import { configured, getAccess, getAlbum, onAuthChange, retryCleanup, saveCommand, signIn, signOut } from './cloud'
+
+const PhotoOrder = lazy(() => import('./PhotoOrder'))
 
 interface Route { folderId: string | null; photoId: string | null }
 
@@ -29,12 +31,17 @@ export default function App() {
   const authSequence = useRef(0)
   const owner = access === 'owner'
   const [route, setRoute] = useState(readRoute)
-  const [sort, setSort] = useState<Sort>('capture')
+  const [sortOverride, setSort] = useState<Sort | null>(null)
+  const [ordering, setOrdering] = useState(false)
   const [selecting, setSelecting] = useState(false)
   const [selected, setSelected] = useState<Set<string>>(() => new Set())
   const origin = useRef<HTMLElement | null>(null)
   const folder = album?.folders.find(item => item.id === route.folderId)
-  const photos = album && folder ? sortPhotos(album.photos.filter(photo => photo.folderId === folder.id), sort) : []
+  const contents = album && folder ? album.photos.filter(photo => photo.folderId === folder.id) : []
+  const hasManualOrder = contents.some(photo => photo.manualPosition !== null)
+  const sort = sortOverride && (sortOverride !== 'manual' || hasManualOrder)
+    ? sortOverride : hasManualOrder ? 'manual' : 'capture'
+  const photos = sortPhotos(contents, sort)
   const active = photos.find(photo => photo.id === route.photoId)
 
   const reload = useCallback(async () => {
@@ -81,7 +88,7 @@ export default function App() {
 
   useEffect(() => {
     if (owner) void cleanStorage()
-    else { stopSelecting(); setCleanupPending(false) }
+    else { stopSelecting(); setOrdering(false); setCleanupPending(false) }
   }, [owner, cleanStorage])
 
   async function accountAction() {
@@ -118,6 +125,8 @@ export default function App() {
   }, [active?.name, folder?.name])
   useLayoutEffect(() => {
     stopSelecting()
+    setOrdering(false)
+    setSort(null)
     const homeReturn = route.folderId === null && history.state?.homeReturn
     window.scrollTo({ top: homeReturn ? homeReturn.y : 0, behavior: 'instant' })
     if (homeReturn) {
@@ -153,6 +162,19 @@ export default function App() {
       else next.add(id)
       return next
     })
+  }
+  function finishOrder() {
+    setOrdering(false)
+    window.scrollTo({ top: 0, behavior: 'instant' })
+    requestAnimationFrame(() => document.getElementById('album-folder-title')?.focus({ preventScroll: true }))
+  }
+  async function saveOrder(ids: string[] | null) {
+    if (!folder) return
+    const expectedIds = sortPhotos(contents, 'manual')
+      .filter(photo => photo.manualPosition !== null).map(photo => photo.id)
+    await change({ type: 'order', folderId: folder.id, ids, expectedIds })
+    setSort(null)
+    finishOrder()
   }
   async function change(command: Command) {
     if (!owner) throw new Error('Entre com a conta proprietária para editar.')
@@ -191,10 +213,15 @@ export default function App() {
       <AlbumHeader folders={album.folders} folderId={folder?.id || null} onFolder={id => navigate(id)}
         onHome={() => { navigate(null); window.scrollTo({ top: 0, behavior: 'instant' }) }}
         signedIn={access !== 'visitor'} owner={owner} accountBusy={accountBusy} onAccountAction={() => void accountAction()} />
-      {folder ? <Gallery folder={folder} photos={photos} sort={sort} onSort={setSort}
+      {folder ? <Gallery folder={folder} photos={photos} sort={sort} onSort={setSort} hasManualOrder={hasManualOrder}
+        orderEditor={owner && ordering && <Suspense fallback={<p role="status">Carregando fotos…</p>}>
+          <PhotoOrder key={folder.id} photos={photos} hasManualOrder={hasManualOrder}
+            onSave={saveOrder} onCancel={() => { finishOrder(); void reload() }} />
+        </Suspense>}
         onOpen={(id, element) => { origin.current = element; navigate(folder.id, id) }}
         manager={owner && <ManagementMenu key={folder.id} kind="folder" folderId={folder.id} album={album}
-          onCommand={change} onUploadsDone={reload} onSelectMode={() => setSelecting(true)} />}
+          onCommand={change} onUploadsDone={reload} onReorder={() => { stopSelecting(); setOrdering(true) }}
+          onSelectMode={() => setSelecting(true)} />}
         selecting={selecting} selected={selected} onSelect={choose}
         selectionBar={owner && selecting && <SelectionActions album={album} folderId={folder.id} selected={selected}
           onCommand={change} onCancel={stopSelecting} />}

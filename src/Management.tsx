@@ -5,18 +5,19 @@ import type { Album, Command } from './model';
 import { uploadPhoto } from './cloud';
 import './management.css';
 
-type Action = 'create' | 'rename' | 'upload' | 'select' | 'move' | 'removePhotos' | 'feature' | 'caption' | 'removeFolder';
+type Action = 'order' | 'pin' | 'unpin' | 'create' | 'rename' | 'upload' | 'select' | 'move' | 'removePhotos' | 'feature' | 'caption' | 'removeFolder';
 type MenuKind = 'home' | 'folder' | 'photo';
 type SendCommand = (command: Command) => Promise<void>;
 
 const titles: Record<Action, string> = {
+  order: 'Reordenar fotos', pin: 'Usar no mosaico', unpin: 'Voltar ao automático',
   create: 'Criar pasta', rename: 'Renomear pasta', upload: 'Adicionar fotos', select: 'Selecionar',
   move: 'Mover fotos', removePhotos: 'Excluir fotos', feature: 'Escolher destaque',
   caption: 'Editar legenda', removeFolder: 'Excluir pasta',
 };
 const actions: Record<MenuKind, Action[]> = {
-  home: ['create'], folder: ['upload', 'select', 'feature', 'rename', 'removeFolder'],
-  photo: ['caption', 'move', 'removePhotos'],
+  home: ['create'], folder: ['upload', 'select', 'order', 'feature', 'rename', 'removeFolder'],
+  photo: ['pin', 'unpin', 'caption', 'move', 'removePhotos'],
 };
 const menuNames: Record<MenuKind, string> = { home: 'Organizar', folder: 'Organizar pasta', photo: 'Organizar foto' };
 
@@ -41,17 +42,25 @@ type MenuProps = ContextProps & {
   kind: MenuKind;
   photoId?: string;
   onSelectMode?: () => void;
+  onReorder?: () => void;
 };
 
-export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onUploadsDone, onSelectMode }: MenuProps) {
+export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onUploadsDone, onSelectMode, onReorder }: MenuProps) {
   const [isOpen, setOpen] = useState(false);
   const [action, setAction] = useState<Action | null>(null);
   const [anchor, setAnchor] = useState({ left: 0, top: 0 });
   const trigger = useRef<HTMLButtonElement>(null);
   const menu = useRef<HTMLDivElement>(null);
   const menuId = useId();
-  const hasPhotos = album.photos.some(photo => photo.folderId === folderId);
-  const available = actions[kind].filter(item => item !== 'select' || onSelectMode);
+  const folder = album.folders.find(item => item.id === folderId);
+  const photos = album.photos.filter(photo => photo.folderId === folderId);
+  const available = actions[kind].filter(item => {
+    if (item === 'select') return onSelectMode;
+    if (item === 'order') return onReorder;
+    if (item === 'pin') return folder?.slot != null && folder.featuredId !== photoId;
+    if (item === 'unpin') return folder?.slot != null && folder.featuredId === photoId;
+    return true;
+  });
   const name = menuNames[kind];
 
   useLayoutEffect(() => {
@@ -110,6 +119,7 @@ export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onUp
     setOpen(false);
     returnFocus();
     if (item === 'select') onSelectMode?.();
+    else if (item === 'order') onReorder?.();
     else setAction(item);
   }
 
@@ -128,9 +138,14 @@ export function ManagementMenu({ kind, album, folderId, photoId, onCommand, onUp
       <div id={menuId} data-management-layer="" role="menu" aria-label={name} className="management-menu"
         ref={menu} style={anchor} onKeyDown={menuKey} onClick={event => event.stopPropagation()}>
         {available.map(item => <button key={item} type="button" role="menuitem" tabIndex={-1}
-          disabled={(item === 'select' && !hasPhotos) || (item === 'move' && album.folders.length < 2)}
+          disabled={(item === 'select' && !photos.length) ||
+            (item === 'order' && photos.length < 2 && !photos.some(photo => photo.manualPosition != null)) ||
+            (item === 'move' && album.folders.length < 2)}
           data-danger={item === 'removeFolder' || item === 'removePhotos' || undefined}
-          onClick={() => choose(item)}>{actionTitle(item, photoId ? 1 : 0)}</button>)}
+          onClick={() => choose(item)}>
+          {actionTitle(item, photoId ? 1 : 0)}
+          {item === 'feature' && folder?.slot != null && <small aria-hidden="true">Mosaico e capa da pasta</small>}
+        </button>)}
       </div>, document.body)}
     {action && <OrganizerDialog action={action} album={album} folderId={folderId} ids={photoId ? [photoId] : []}
       onCommand={onCommand} onUploadsDone={onUploadsDone} onClose={() => { setAction(null); returnFocus(); }}/>}
@@ -225,6 +240,11 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onUploadsDon
       case 'caption': if (!photo) return; command = { type: 'caption', id: photo.id, caption: caption.trim() }; break;
       case 'move': if (!ids.length) return; command = { type: 'move', ids, to }; break;
       case 'removePhotos': if (!ids.length) return; command = { type: 'removePhotos', ids }; break;
+      case 'pin':
+      case 'unpin':
+        if (!photo || folder?.slot == null) return;
+        command = { type: 'feature', folderId: folder.id, id: action === 'pin' ? photo.id : null };
+        break;
       case 'feature': if (!folder) return; command = { type: 'feature', folderId: folder.id, id: feature || null }; break;
       case 'removeFolder':
         if (!folder) return;
@@ -269,8 +289,14 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onUploadsDon
             {destinations.map(item => <option value={item.id} key={item.id}>{item.name}</option>)}
           </select>
         </label>}
+        {(action === 'pin' || action === 'unpin') && photo && folder && <>
+          <img className="management-cover-preview" src={photo.thumbnail || photo.src} alt={photo.name}/>
+          {action === 'pin'
+            ? <p>Esta foto vai representar <strong>{folder.name}</strong> no mosaico de abertura e na capa da pasta, mesmo quando você adicionar outras fotos.</p>
+            : <p>O mosaico e a capa de <strong>{folder.name}</strong> voltarão a mostrar a foto adicionada mais recentemente.</p>}
+        </>}
         {action === 'feature' && <fieldset className="management-feature" disabled={saving}>
-          <legend>Imagem de capa da pasta</legend>
+          <legend>{folder?.slot != null ? 'Mosaico de abertura e capa da pasta' : 'Imagem de capa da pasta'}</legend>
           <label className="management-auto"><input type="radio" name={id} checked={!feature} onChange={() => setFeature('')}/> Automático · foto mais recente</label>
           <div className="management-feature-list">{folderPhotos.map(item => <label key={item.id}>
             <input type="radio" name={id} checked={feature === item.id} onChange={() => setFeature(item.id)}/>

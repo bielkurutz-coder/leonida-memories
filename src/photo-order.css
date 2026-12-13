@@ -1,0 +1,229 @@
+.photo-order {
+  --order-header: calc(64 * var(--album-u));
+  --order-base: #252644;
+  --order-accent: #ffb2c6;
+  --order-radius: clamp(9px, .8vw, 14px);
+  color: #e5ddff;
+  font-family: var(--album-medium);
+}
+
+.photo-order button {
+  appearance: none;
+  border: 0;
+  font: 500 14px/1.2 var(--album-medium);
+}
+
+.photo-order button:focus-visible {
+  outline: 2px solid #fff9cb;
+  outline-offset: 2px;
+}
+
+.photo-order button:disabled { cursor: default; }
+.photo-order-toolbar {
+  position: sticky;
+  top: calc(var(--order-header) + env(safe-area-inset-top, 0px));
+  z-index: 10;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3px 10px;
+  padding: 5px 7px 5px 13px;
+  border: 1px solid #555078;
+  border-radius: 13px;
+  background: #23233ded;
+  backdrop-filter: blur(12px);
+}
+
+.photo-order-toolbar h2 {
+  margin: 0;
+  font: 500 clamp(15px, 1.2vw, 20px)/1.2 var(--album-medium);
+}
+
+.photo-order-actions { display: flex; align-items: center; gap: 4px; margin-left: auto; }
+.photo-order-actions button { border-radius: 999px; min-height: 42px; padding: 0 13px; }
+.photo-order-cancel { background: transparent; color: #e5ddff; }
+.photo-order-save { background: var(--order-accent); color: #201426; }
+.photo-order-actions button:disabled { opacity: .55; }
+.photo-order-notes {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1px 10px;
+  margin: 9px 0 13px;
+  color: #c9c2df;
+}
+.photo-order-notes p { font: 400 14px/1.45 var(--album-regular); margin: 0; }
+.photo-order-notes button {
+  min-height: 36px;
+  padding: 0 2px;
+  background: transparent;
+  text-decoration: underline;
+  text-decoration-color: #847894;
+  text-underline-offset: 3px;
+  color: #e1c8dd;
+}
+.photo-order-error {
+  margin: 8px 0 14px;
+  padding: 10px 12px;
+  border-inline-start: 3px solid var(--order-accent);
+  background: #35273b;
+  color: #ffe1e8;
+  font: 400 15px/1.4 var(--album-regular);
+}
+.photo-order-announcement {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+.photo-order-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 154px), 1fr));
+  gap: clamp(9px, 1vw, 17px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.photo-order-grid li {
+  position: relative;
+  min-width: 0;
+  border-radius: var(--order-radius);
+  background: var(--order-base);
+}
+.photo-order-grid li[data-drop-target] { outline: 2px solid var(--order-accent); outline-offset: 1px; }
+.photo-order-grid li[data-drop-target]::after {
+  content: '';
+  position: absolute;
+  top: 4px;
+  bottom: 4px;
+  width: 4px;
+  border-radius: 4px;
+  background: var(--order-accent);
+  pointer-events: none;
+}
+.photo-order-grid li[data-drop-side="before"]::after { left: -7px; }
+.photo-order-grid li[data-drop-side="after"]::after { right: -7px; }
+.photo-order-image {
+  position: relative;
+  aspect-ratio: 16/10;
+  border-radius: var(--order-radius) var(--order-radius) 0 0;
+  background: #0c0d1b;
+}
+.photo-order-image > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  object-fit: contain;
+  user-select: none;
+}
+.photo-order-position {
+  position: absolute;
+  top: 6px;
+  left: 6px;
+  min-width: 23px;
+  padding: 3px 5px;
+  border-radius: 5px;
+  color: #f5edff;
+  background: #131425dd;
+  text-align: center;
+  font: 700 14px/1.1 ArtDecoCondensedBold, var(--album-medium);
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+}
+.photo-order button.photo-order-grip {
+  position: absolute;
+  top: 2px;
+  right: 2px;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #f4edff;
+  cursor: grab;
+  touch-action: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
+.photo-order-grip::before {
+  content: '';
+  position: absolute;
+  inset: 5px;
+  border: 1px solid #bcb3cb63;
+  border-radius: inherit;
+  background: #181726e6;
+}
+.photo-order-grip svg { position: relative; width: 15px; height: 19px; pointer-events: none; }
+.photo-order-grip:disabled { opacity: .55; }
+.photo-order-grid li[data-dragging] .photo-order-grip { cursor: grabbing; }
+.photo-order-grid li[data-dragging] .photo-order-image > img { opacity: .36; }
+
+.photo-order-label {
+  margin: 9px 10px 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font: 500 14px/1.25 var(--album-medium);
+}
+.photo-order-steps {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 2px;
+  padding: 0 5px 2px;
+}
+.photo-order-steps button {
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  height: 44px;
+  padding: 0;
+  border-radius: 9px;
+  color: #dfd8f6;
+  background: transparent;
+}
+.photo-order-steps button:disabled { color: #817d99; opacity: .58; }
+.photo-order-steps svg { width: 17px; height: 17px; }
+
+.photo-order-floating {
+  position: fixed;
+  z-index: 30;
+  left: 0;
+  top: 0;
+  width: clamp(74px, 9vw, 106px);
+  aspect-ratio: 16/10;
+  overflow: hidden;
+  transform: translate3d(-200vw, -200vh, 0);
+  border: 2px solid var(--order-accent);
+  border-radius: 8px;
+  background: #151525;
+  box-shadow: 0 4px 16px #0a071766;
+  pointer-events: none;
+}
+.photo-order-floating img { display: block; width: 100%; height: 100%; object-fit: contain; }
+
+@media (hover: hover) {
+  .photo-order-cancel:hover, .photo-order-steps button:not(:disabled):hover { background: #373653; }
+  .photo-order-save:not(:disabled):hover { background: #ffd0dc; }
+  .photo-order-grip:not(:disabled):hover::before { background: #38344f; border-color: #ded4e5; }
+}
+
+@media (max-width: 767.98px) {
+  .photo-order { --order-header: calc(48 * var(--album-u)); }
+  .photo-order-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 11px; }
+  .photo-order-toolbar { padding: 3px 4px 3px 9px; gap: 2px 5px; }
+  .photo-order-actions { gap: 0; }
+  .photo-order-actions button { padding-inline: 10px; font-size: 13px; }
+}
+@media (min-width: 520px) and (max-width: 767.98px) {
+  .photo-order-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}

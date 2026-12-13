@@ -19,6 +19,7 @@ const messages: Record<string, string> = {
   'Folder no longer exists': 'A pasta foi excluída. Atualize o álbum para escolher outra.',
   'Destination folder no longer exists': 'A pasta de destino mudou. Atualize o álbum e escolha outra.',
   'Featured photo no longer belongs to this folder': 'A foto já saiu desta pasta. Atualize o álbum antes de escolher o destaque.',
+  'Photo order changed': 'A pasta mudou em outro aparelho. Cancele para atualizar as fotos e tente de novo.',
   'Photo no longer exists': 'A foto já foi excluída. Atualize o álbum.',
   'Some photos no longer exist': 'Uma das fotos selecionadas já foi excluída. Atualize a seleção.',
   'Choose a destination for the photos': 'Escolha uma pasta de destino para as fotos.',
@@ -43,7 +44,7 @@ async function rpc<T>(name: string, args: Record<string, unknown> = {}): Promise
 
 interface Catalog {
   folders: { id: string; name: string; slot: number | null; featured_id: string | null }[]
-  photos: { id: string; folder_id: string; name: string; caption: string; added_at: string; captured_at: string | null }[]
+  photos: { id: string; folder_id: string; name: string; caption: string; added_at: string; captured_at: string | null; manual_position?: number | null }[]
 }
 
 export async function getAlbum(): Promise<Album> {
@@ -54,6 +55,7 @@ export async function getAlbum(): Promise<Album> {
     folders: catalog.folders.map(folder => ({ id: folder.id, name: folder.name, slot: folder.slot, featuredId: folder.featured_id })),
     photos: catalog.photos.map(photo => ({
       id: photo.id, folderId: photo.folder_id, name: photo.name, caption: photo.caption,
+      manualPosition: photo.manual_position ?? null,
       addedAt: new Date(photo.added_at).toISOString(),
       capturedAt: photo.captured_at ? new Date(photo.captured_at).toISOString() : null,
       src: asset(photo.id, 'preview.webp'), thumbnail: asset(photo.id, 'thumbnail.webp'), original: asset(photo.id, 'original'),
@@ -100,6 +102,9 @@ export async function saveCommand(command: Exclude<Command, { type: 'upload' }>)
     case 'create': return rpc('album_create_folder', { p_name: command.name, p_id: command.id })
     case 'rename': return rpc('album_rename_folder', { p_id: command.id, p_name: command.name })
     case 'feature': return rpc('album_set_feature', { p_folder_id: command.folderId, p_photo_id: command.id })
+    case 'order': return rpc('album_set_order', {
+      p_folder_id: command.folderId, p_photo_ids: command.ids, p_expected_ids: command.expectedIds,
+    })
     case 'caption': return rpc('album_set_caption', { p_photo_id: command.id, p_caption: command.caption })
     case 'move': return rpc('album_move_photos', { p_photo_ids: command.ids, p_to: command.to })
     case 'removePhotos': return rpc('album_delete_photos', { p_photo_ids: command.ids })
