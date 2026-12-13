@@ -204,3 +204,19 @@
   .management-trigger, .management-dismiss { transition: none; }
 }
 .management-dialog .management-error { color: #ffc1ce; }
+.management-menu button small {
+  display: block;
+  margin-top: 2px;
+  color: var(--manage-muted);
+  font-size: 12px;
+}
+.management-cover-preview {
+  display: block;
+  width: 100%;
+  max-height: 35dvh;
+  object-fit: contain;
+  border-radius: 9px;
+  background: #111222;
+}
+.management-feature-list label:has(:checked) { color: var(--manage-accent); }
+.management-feature-list label:has(:checked) img { outline: 2px solid var(--manage-accent); }
