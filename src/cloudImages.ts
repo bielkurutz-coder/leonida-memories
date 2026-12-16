@@ -104,15 +104,18 @@ async function rendition(image: HTMLImageElement, maxSide: number, quality: numb
   }
 }
 
-export async function preparePhoto(file: File): Promise<PreparedPhoto> {
+async function withDecodedPhoto<T>(
+  file: File,
+  render: (image: HTMLImageElement, orientation: number, source: Pick<PreparedPhoto, 'original' | 'mime' | 'capturedAt'>) => Promise<T>,
+): Promise<T> {
   const mime = await identify(file)
   const original = file.slice(0, file.size, mime)
   const webp = mime === 'image/webp' ? await readWebp(file) : null
   const { capturedAt, orientation } = await readExif(mime === 'image/webp' ? webp?.exif : original)
   const drawOrientation = webp ? orientation : 1
   const url = URL.createObjectURL(webp?.image ?? original)
+  const image = new Image()
   try {
-    const image = new Image()
     image.src = url
     try {
       await image.decode()
@@ -120,10 +123,26 @@ export async function preparePhoto(file: File): Promise<PreparedPhoto> {
       throw new Error('Não foi possível abrir esta imagem. Confira se o arquivo está íntegro.')
     }
     if (!image.naturalWidth || !image.naturalHeight) throw new Error('A imagem não tem dimensões válidas.')
-    const thumbnail = await rendition(image, 768, 0.82, drawOrientation)
-    const preview = await rendition(image, 2560, 0.9, drawOrientation)
-    return { original, mime, thumbnail, preview, capturedAt }
+    return await render(image, drawOrientation, { original, mime, capturedAt })
   } finally {
+    image.removeAttribute('src')
     URL.revokeObjectURL(url)
   }
+}
+
+// Reuse the small local preview at upload time. Removing the File also releases its cache entry.
+const thumbnails = new WeakMap<File, Blob>()
+
+export async function selectionPreview(file: File): Promise<Blob> {
+  const thumbnail = await withDecodedPhoto(file, (image, orientation) => rendition(image, 768, 0.82, orientation))
+  thumbnails.set(file, thumbnail)
+  return thumbnail
+}
+
+export async function preparePhoto(file: File): Promise<PreparedPhoto> {
+  return withDecodedPhoto(file, async (image, orientation, source) => {
+    const thumbnail = thumbnails.get(file) ?? await rendition(image, 768, 0.82, orientation)
+    const preview = await rendition(image, 2560, 0.9, orientation)
+    return { ...source, thumbnail, preview }
+  })
 }

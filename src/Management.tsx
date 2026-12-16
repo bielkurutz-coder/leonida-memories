@@ -3,6 +3,7 @@ import type { FormEvent, KeyboardEvent, ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import type { Album, Command } from './model';
 import { uploadPhoto } from './cloud';
+import { selectionPreview } from './cloudImages';
 import './management.css';
 
 type Action = 'order' | 'pin' | 'unpin' | 'create' | 'rename' | 'upload' | 'select' | 'move' | 'removePhotos' | 'feature' | 'caption' | 'removeFolder';
@@ -313,9 +314,51 @@ function OrganizerDialog({ action, album, folderId, ids, onCommand, onUploadsDon
 type UploadItem = {
   id: string;
   file: File;
-  state: 'ready' | 'uploading' | 'done' | 'failed';
+  state: 'checking' | 'ready' | 'uploading' | 'done' | 'failed';
+  thumbnail?: Blob;
   error?: string;
 };
+
+function UploadPreview({ item, onRemove, busy }: {
+  item: UploadItem;
+  onRemove: () => void;
+  busy: boolean;
+}) {
+  const [url, setUrl] = useState('');
+  const [expanded, setExpanded] = useState(false);
+  useEffect(() => {
+    if (!item.thumbnail) return;
+    const src = URL.createObjectURL(item.thumbnail);
+    setUrl(src);
+    return () => URL.revokeObjectURL(src);
+  }, [item.thumbnail]);
+
+  const name = item.file.name;
+  const removable = !busy && item.state !== 'done';
+  return <>
+    <div className="upload-picture">
+      {url && <button type="button" aria-label={`Ampliar prévia de ${name}`} disabled={busy}
+        onClick={() => setExpanded(true)}>
+        <img src={url} alt={name} draggable={false}/>
+      </button>}
+      {removable && <button type="button" className="upload-remove" aria-label={`Remover ${name} da seleção`}
+        title="Remover da seleção" onClick={onRemove}>
+        <svg aria-hidden="true" width="16" height="16" viewBox="0 0 20 20" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+          <path d="M5 5l10 10M15 5 5 15"/>
+        </svg>
+      </button>}
+    </div>
+    <span className="upload-name" title={name}>{name}</span>
+    {expanded && <Modal title="Prévia da foto" busy={false} onClose={() => setExpanded(false)}>
+      <img src={url} className="upload-expanded" alt={name}/>
+      <p className="upload-detail">{name}</p>
+      <div className="management-footer">
+        {removable && <button type="button" className="management-secondary" onClick={onRemove}>Remover da seleção</button>}
+        <button type="button" className="management-primary" onClick={() => setExpanded(false)}>Voltar</button>
+      </div>
+    </Modal>}
+  </>;
+}
 
 function UploadForm({ folderId, onUploadsDone, onBusy, onClose }: {
   folderId: string;
@@ -325,6 +368,9 @@ function UploadForm({ folderId, onUploadsDone, onBusy, onClose }: {
 }) {
   const [items, setItems] = useState<UploadItem[]>([]);
   const [busy, setBusy] = useState(false);
+  const [dragging, setDragging] = useState(false);
+  const [errors, setErrors] = useState<string[]>([]);
+  const form = useRef<HTMLFormElement>(null);
   const processing = useRef(false);
   const mounted = useRef(true);
   const id = useId();
@@ -337,8 +383,66 @@ function UploadForm({ folderId, onUploadsDone, onBusy, onClose }: {
     if (mounted.current) setItems(rows => rows.map(row => row.id === item.id ? { ...row, ...change } : row));
   }
 
+  function addFiles(files: FileList | null) {
+    if (processing.current || !files?.length) return;
+    const additions: UploadItem[] = Array.from(files, file => ({
+      file, id: crypto.randomUUID(), state: 'checking',
+    }));
+    setErrors([]);
+    setItems(rows => [...rows, ...additions]);
+  }
+
+  useEffect(() => {
+    const dialog = form.current?.closest('dialog');
+    if (!dialog) return;
+    // A file dropped on the backdrop must not navigate away from the pending selection.
+    const handleDrag = (event: DragEvent) => {
+      const data = event.dataTransfer;
+      if (!data || !data.types.includes('Files')) return;
+      event.preventDefault();
+      const target = event.target as Node;
+      const bounds = dialog.getBoundingClientRect();
+      const inside = target === dialog
+        ? event.clientX >= bounds.left && event.clientX <= bounds.right && event.clientY >= bounds.top && event.clientY <= bounds.bottom
+        : dialog.contains(target);
+      const allowed = inside && !processing.current;
+      if (event.type === 'drop') {
+        setDragging(false);
+        if (allowed) addFiles(data.files);
+      } else if (event.type === 'dragleave') {
+        if (!(event.relatedTarget instanceof Node && dialog.contains(event.relatedTarget))) setDragging(false);
+      } else {
+        data.dropEffect = allowed ? 'copy' : 'none';
+        setDragging(allowed);
+      }
+    };
+    const events = ['dragenter', 'dragover', 'dragleave', 'drop'] as const;
+    events.forEach(event => document.addEventListener(event, handleDrag));
+    return () => events.forEach(event => document.removeEventListener(event, handleDrag));
+  }, []);
+
+  function remove(id: string) {
+    setItems(rows => rows.filter(row => row.id !== id));
+  }
+
+  // Decode one photo at a time, including when more files arrive during review.
+  const checking = items.find(item => item.state === 'checking');
+  useEffect(() => {
+    if (!checking) return;
+    let current = true;
+    selectionPreview(checking.file).then(thumbnail => {
+      if (current) patch(checking, { state: 'ready', thumbnail });
+    }).catch(err => {
+      if (!current) return;
+      remove(checking.id);
+      const reason = err instanceof Error ? err.message : 'Não foi possível abrir esta imagem.';
+      setErrors(previous => [...previous, `${checking.file.name} — ${reason}`]);
+    });
+    return () => { current = false; };
+  }, [checking]);
+
   async function send(batch: UploadItem[]) {
-    if (processing.current || !batch.length) return;
+    if (processing.current || checking || !batch.length) return;
     processing.current = true;
     setBusy(true);
     onBusy(true);
@@ -367,31 +471,48 @@ function UploadForm({ folderId, onUploadsDone, onBusy, onClose }: {
   const ready = items.filter(item => item.state === 'ready');
   const failed = items.filter(item => item.state === 'failed');
   const done = items.filter(item => item.state === 'done').length;
-  return <form className="management-form" onSubmit={event => { event.preventDefault(); void send(ready); }}>
-    <p>JPG, PNG ou WebP. Até 50 MB por foto.</p>
+  const pending = items.length - done;
+  const bytes = items.reduce((sum, item) => sum + (item.state === 'done' ? 0 : item.file.size), 0);
+  const size = (bytes / 1_000_000).toLocaleString('pt-BR', { maximumFractionDigits: 1 });
+  return <form ref={form} className="management-form management-upload"
+    onSubmit={event => { event.preventDefault(); void send(ready); }}>
     <input id={id} className="management-file-input" type="file" multiple accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp"
       aria-label="Escolher arquivos" disabled={busy} onChange={event => {
-        const additions: UploadItem[] = Array.from(event.currentTarget.files ?? [], file => ({
-          file, id: crypto.randomUUID(), state: 'ready',
-        }));
+        addFiles(event.currentTarget.files);
         event.currentTarget.value = '';
-        setItems(rows => [...rows, ...additions]);
       }}/>
-    <label className="management-file-picker" htmlFor={id}>Escolher arquivos</label>
-    {(busy || done > 0) && <span className="management-upload-status" role="status">{busy ? 'Enviando fotos… ' : ''}
-      {done > 0 && `${countPhotos(done)} adicionada${done === 1 ? '' : 's'}.`}
-    </span>}
-    {items.length > 0 && <ul className="management-upload-list">{items.map(item => <li key={item.id}>
-      <span>{item.file.name}</span>
-      <small data-error={item.state === 'failed'}>{item.error || ({
-        ready: 'Pronta', uploading: 'Enviando…', done: 'Adicionada', failed: 'Falha no envio',
-      })[item.state]}</small>
-      {item.state === 'failed' && <button type="button" disabled={busy} onClick={() => void send([item])}>Tentar novamente</button>}
-    </li>)}</ul>}
-    {failed.length > 0 && ready.length === 0
-      ? <div className="management-footer"><button type="button" className="management-secondary" disabled={busy} onClick={onClose}>Concluir</button>
-        {failed.length > 1 && <button type="button" className="management-primary" disabled={busy} onClick={() => void send(failed)}>Repetir envios com falha</button>}
+    <label className="management-file-picker" htmlFor={id} data-dragging={dragging}>
+      <svg aria-hidden="true" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+        strokeWidth="1.65" strokeLinecap="round" strokeLinejoin="round">
+        <path d="M12 15V3m-5 5 5-5 5 5M4 14v4a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3v-4"/>
+      </svg>
+      <span>{dragging ? <strong>Solte as fotos aqui</strong> : <><strong>Escolher arquivos</strong> ou arraste fotos aqui</>}</span>
+      <small>JPG, PNG ou WebP · 50 MB por foto</small>
+    </label>
+    {errors.length > 0 && <div className="management-error upload-errors" role="alert">
+      {errors.map((error, index) => <div key={index}>{error}</div>)}
+    </div>}
+    {items.length > 0 && <div className="upload-review">
+      <div className="management-upload-status" role="status">
+        <span>{busy ? `Enviando fotos… ${done} de ${items.length}` : done > 0
+          ? `${countPhotos(done)} adicionada${done === 1 ? '' : 's'} · ${pending} pendente${pending === 1 ? '' : 's'}`
+          : `${countPhotos(pending)} selecionada${pending === 1 ? '' : 's'}`}</span>
+        {!busy && pending > 0 && <span>{bytes < 1_000_000 ? `${Math.ceil(bytes / 1000)} KB` : `${size} MB`}</span>}
       </div>
-      : <Footer label={busy ? 'Enviando…' : 'Adicionar fotos'} onClose={onClose} busy={busy} disabled={!ready.length}/>}
+      <ul className="management-upload-list">{items.map(item => <li key={item.id}>
+        <UploadPreview item={item} busy={busy} onRemove={() => remove(item.id)}/>
+        {item.state !== 'ready' && <small data-error={item.state === 'failed'}>{item.error || ({
+          checking: 'Preparando…', uploading: 'Enviando…', done: 'Adicionada', failed: 'Falha no envio',
+        })[item.state]}</small>}
+        {item.state === 'failed' && <button type="button" className="upload-retry" disabled={busy || !!checking}
+          onClick={() => void send([item])}>Tentar novamente</button>}
+      </li>)}</ul>
+    </div>}
+    {items.length > 0 && !ready.length && !checking && !busy
+      ? <div className="management-footer"><button type="button" className="management-secondary" onClick={onClose}>Concluir</button>
+        {failed.length > 1 && <button type="button" className="management-primary" onClick={() => void send(failed)}>Repetir envios com falha</button>}
+      </div>
+      : <Footer label={busy ? 'Enviando…' : checking ? 'Preparando…' : 'Adicionar fotos'} onClose={onClose} busy={busy}
+          disabled={!!checking || !ready.length}/>}
   </form>;
 }
