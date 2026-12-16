@@ -134,7 +134,7 @@
 .management-form textarea { resize: vertical; min-height: 82px; }
 .management-footer, .management-selection-actions { display: flex; align-items: center; gap: 8px; }
 .management-footer { justify-content: flex-end; flex-wrap: wrap; margin-top: 4px; }
-.management-primary, .management-secondary, .management-selection button, .management-file-picker {
+.management-primary, .management-secondary, .management-selection button {
   min-height: 42px;
   padding: 9px 15px;
   border: 1px solid var(--manage-stroke);
@@ -146,33 +146,112 @@
 .management-primary { background: var(--manage-ink); border-color: var(--manage-ink); color: #171625; }
 .management-primary[data-danger="true"] { background: var(--manage-accent); border-color: var(--manage-accent); }
 .management-primary:enabled:hover { filter: brightness(1.07); }
-.management-secondary:hover, .management-selection button:enabled:hover, .management-file-picker:hover {
+.management-secondary:hover, .management-selection button:enabled:hover {
   background-color: rgb(229 221 255 / 12%);
 }
-.management-file-picker { justify-self: start; cursor: pointer; }
+.management-dialog:has(.management-upload) { width: min(660px, calc(100% - 36px)); }
+.management-dialog:has(.upload-expanded) { width: min(820px, calc(100% - 24px)); }
+.management-dialog[open]:has(.management-upload), .management-upload, .upload-review {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.management-upload { gap: 15px; }
+.management-upload > :not(.upload-review) { flex-shrink: 0; }
 .management-file-input { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 .management-file-input:focus-visible + .management-file-picker { outline: 2px solid var(--manage-accent); outline-offset: 2px; }
-.management-upload-status:empty { display: none; }
+.management-file-picker {
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  padding: 20px 8px;
+  border: 1px dashed #79758f;
+  border-radius: 12px;
+  background: #26263d;
+  text-align: center;
+  cursor: pointer;
+}
+.management-file-picker strong, .management-file-picker svg { color: var(--manage-accent); }
+.management-file-picker strong { font: 500 1em ArtDecoMedium, sans-serif; }
+.management-file-picker svg { margin-bottom: 4px; }
+.management-file-picker small, .management-upload-list small, .management-upload-status span + span {
+  color: var(--manage-muted);
+  font-size: 13px;
+}
+.management-file-input:disabled + .management-file-picker { cursor: default; opacity: .55; }
+.management-file-input:enabled + .management-file-picker:hover { border-color: var(--manage-ink); }
+.management-upload .management-file-picker[data-dragging="true"] {
+  background: #393047;
+  border: 1px solid var(--manage-accent);
+}
+.upload-errors { max-height: 11dvh; overflow: auto; overflow-wrap: anywhere; font-size: 14px; }
+.management-upload-status { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin: 0 0 10px; }
 .management-upload-list {
   display: grid;
-  gap: 10px;
-  max-height: 30dvh;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px 12px;
+  max-height: 425px;
+  min-height: 90px;
   overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #68657c transparent;
   padding: 0;
   margin: 0;
   list-style: none;
 }
-.management-upload-list li { display: grid; gap: 2px; overflow-wrap: anywhere; }
-.management-upload-list small { color: var(--manage-muted); }
-.management-upload-list small[data-error="true"] { color: var(--manage-accent); }
-.management-upload-list button {
-  justify-self: start;
+.management-upload-list li { min-width: 0; overflow-wrap: anywhere; }
+.management-upload-list li:only-child { grid-column: 1 / -1; }
+.upload-picture { position: relative; aspect-ratio: 16 / 9; border-radius: 9px; background: #111222; }
+.management-upload-list li:only-child .upload-picture { width: 100%; max-height: min(300px, 35dvh); }
+.upload-picture button {
+  display: grid;
+  place-items: center;
+  position: absolute;
+  inset: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  border-radius: inherit;
+}
+.upload-picture button:enabled:first-child { cursor: zoom-in; }
+.upload-picture button:disabled { opacity: 1; }
+.upload-picture button:focus-visible { outline-offset: -2px; }
+.upload-picture img { position: absolute; width: 100%; height: 100%; object-fit: contain; border-radius: inherit; }
+.upload-picture button.upload-remove {
+  inset: 0 0 auto auto;
+  width: 44px;
+  height: 44px;
+  color: white;
+  cursor: pointer;
+}
+.upload-remove svg { box-sizing: content-box; padding: 7px; border-radius: 50%; background: rgb(13 12 27 / 80%); }
+.upload-remove:hover svg, .upload-remove:focus-visible svg { background: var(--manage-accent); color: #171625; }
+.upload-name { display: block; margin-top: 5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
+.upload-expanded { display: block; width: 100%; max-height: 56dvh; object-fit: contain; background: #111222; border-radius: 10px; }
+.upload-detail { margin: 10px 0 18px; color: var(--manage-muted); overflow-wrap: anywhere; }
+.management-upload-list small[data-error="true"] { display: block; color: var(--manage-accent); }
+.management-upload-list .upload-retry {
+  min-height: 40px;
   padding: 7px 0;
   border: 0;
   background: none;
   color: var(--manage-accent);
+  font-size: 14px;
   text-decoration: underline;
   text-underline-offset: 3px;
+}
+@media (max-width: 560px) {
+  .management-upload-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 10px; }
+  .management-file-picker { font-size: 14px; padding-block: 14px; text-wrap: balance; }
+  .management-upload .management-footer button { padding-inline: 12px; }
+}
+@media (max-height: 580px) {
+  .management-dialog:has(.management-upload) { padding: 12px 18px; max-height: 96dvh; }
+  .management-upload { gap: 8px; }
+  .management-file-picker { padding-block: 6px; }
+  .management-file-picker svg { display: none; }
+  .management-upload-list li:only-child .upload-picture { max-height: 27dvh; }
 }
 .management-feature { min-width: 0; margin: 0; padding: 0; border: 0; }
 .management-feature legend { margin-bottom: 8px; padding: 0; }
