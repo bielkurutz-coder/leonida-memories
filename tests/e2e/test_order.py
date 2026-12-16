@@ -38,6 +38,10 @@ def photo_id(n):
     return f"10000000-0000-4000-b000-{n:012d}"
 
 
+def upload_file(name, red=134):
+    return {"name": name, "mimeType": "image/png", "buffer": png(red, 146, 158)}
+
+
 class Catalog:
     """Wire-level responses only; the gallery, dialogs, sorting and DnD are the real app."""
     def __init__(self):
@@ -292,10 +296,8 @@ class PhotoOrderTests(unittest.TestCase):
         page.get_by_role("button", name="Foto anterior").click()
         expect(page.get_by_test_id("viewer-image")).to_have_attribute("src", re.compile(up[0]))
         page.get_by_role("button", name="Fechar visualizador").click()
-        self.menu(page, "Organizar pasta", "Adicionar fotos")
-        dialog = page.get_by_role("dialog", name="Adicionar fotos")
-        dialog.locator('input[type="file"]').set_input_files({"name": "nova-foto.png", "mimeType": "image/png",
-                                                               "buffer": png(134, 146, 158)})
+        dialog = self.open_upload(page)
+        dialog.locator('input[type="file"]').set_input_files(upload_file("nova-foto.png"))
         dialog.get_by_role("button", name="Adicionar fotos").click()
         expect(dialog).to_have_count(0)
         self.assertEqual(self.catalog.photos[-1]["name"], "nova-foto.png")
@@ -313,6 +315,78 @@ class PhotoOrderTests(unittest.TestCase):
 
     def test_mobile_touch_drag_save_reload_and_append(self):
         self.reorder_case(True)
+
+    def open_upload(self, page):
+        self.menu(page, "Organizar pasta", "Adicionar fotos")
+        dialog = page.get_by_role("dialog", name="Adicionar fotos")
+        expect(dialog.get_by_role("button", name="Adicionar fotos")).to_be_disabled()
+        return dialog
+
+    def test_upload_drop_append_and_remove_before_publish(self):
+        page = self.page()
+        dialog = self.open_upload(page)
+        picker = dialog.locator(".management-file-picker")
+        # Playwright dispatches external DataTransfer events and rejects unhandled drops.
+        picker.drop({"files": [upload_file("road.png"), upload_file("bay.png", 45)]})
+        with page.expect_file_chooser() as chooser:
+            picker.click()
+        chooser.value.set_files(upload_file("sunset.png", 205))
+        previews = dialog.locator(".management-upload-list li img")
+        expect(previews).to_have_count(3)
+        for image in previews.all():
+            expect(image).to_be_visible()
+            image.evaluate("img => img.decode()")
+        self.capture(page, "upload-previews")
+        dialog.get_by_role("button", name="Remover bay.png da seleção").click()
+        expect(previews).to_have_count(2)
+        self.assertFalse(self.catalog.reserved)
+        self.assertFalse(self.catalog.uploaded)
+        dialog.get_by_role("button", name="Adicionar fotos").click()
+        expect(dialog).to_have_count(0)
+        self.assertCountEqual([r["p_name"] for r in self.catalog.reserved.values()], ["road.png", "sunset.png"])
+        page.reload()
+        expect(page.get_by_test_id("photo-card")).to_have_count(len(NAMES) + 2)
+        expect(page.get_by_role("button", name="Abrir bay.png")).to_have_count(0)
+
+    def test_upload_mobile_remove_reselect_and_cancel(self):
+        page = self.page(mobile=True)
+        dialog = self.open_upload(page)
+        with page.expect_file_chooser() as chooser:
+            dialog.locator(".management-file-picker").tap()
+        chooser.value.set_files(upload_file("bay.png"))
+        image = dialog.locator(".management-upload-list li img")
+        expect(image).to_be_in_viewport()
+        image.evaluate("img => img.decode()")
+        dialog.get_by_role("button", name="Ampliar prévia de bay.png").tap()
+        expanded = page.get_by_role("dialog", name="Prévia da foto")
+        expect(expanded.get_by_role("img", name="bay.png")).to_be_in_viewport()
+        expanded.get_by_role("button", name="Remover da seleção").tap()
+        expect(expanded).to_have_count(0)
+        expect(image).to_have_count(0)
+        expect(dialog.get_by_role("button", name="Adicionar fotos")).to_be_disabled()
+        dialog.locator('input[type="file"]').set_input_files([upload_file("bay.png"), upload_file("sea.png", 45)])
+        expect(image).to_have_count(2)
+        self.assertTrue(dialog.evaluate("el => el.scrollWidth <= el.clientWidth"))
+        self.capture(page, "upload-previews")
+        dialog.get_by_role("button", name="Cancelar").tap()
+        expect(dialog).to_have_count(0)
+        self.open_upload(page)
+        expect(image).to_have_count(0)
+        self.assertFalse(self.catalog.reserved)
+        self.assertFalse(self.catalog.uploaded)
+
+    def test_upload_mixed_drop_excludes_invalid_file(self):
+        page = self.page()
+        dialog = self.open_upload(page)
+        invalid = {"name": "notes.txt", "mimeType": "text/plain", "buffer": b"not an image"}
+        corrupt = {"name": "broken.jpg", "mimeType": "image/jpeg", "buffer": b"\xff\xd8\xff"}
+        dialog.locator(".management-file-picker").drop({"files": [invalid, upload_file("bay.png"), corrupt]})
+        expect(dialog.get_by_role("alert")).to_contain_text("notes.txt")
+        expect(dialog.get_by_role("alert")).to_contain_text("broken.jpg")
+        expect(dialog.locator(".management-upload-list li img")).to_have_count(1)
+        dialog.get_by_role("button", name="Adicionar fotos").click()
+        expect(dialog).to_have_count(0)
+        self.assertEqual([r["p_name"] for r in self.catalog.reserved.values()], ["bay.png"])
 
     def test_keyboard_move_and_restore_automatic(self):
         page = self.page()
